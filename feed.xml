@@ -6,6 +6,31 @@
     <description>Summaries of longer YouTube videos and podcasts.</description>
     <language>en</language>
     <item>
+      <title>AI Article: The wild world of tech in 2027...</title>
+      <link>https://dataval.tplinkdns.com/article/sPGzM3ktJVE</link>
+      <guid isPermaLink="false">yt-summary-1795940653</guid>
+      <pubDate>Sun, 29 Nov 2026 08:24:13 GMT</pubDate>
+      <description>&lt;div&gt;
+&lt;h2&gt;[LIST · 10] 10 Technology Trends for Developers in 2027&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Premise:&lt;/strong&gt; A guide for software developers on ten critical industry shifts in 2027, covering AI agents, hardware shortages, security risks, and emerging robotics.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Slop Maintainer&lt;/strong&gt; - Junior dev roles vanish as AI generates massive code volumes; engineers now focus on debugging and maintaining AI-generated "slop" for banks and hospitals.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Open Source Slop Apocalypse&lt;/strong&gt; - Maintainers face AI-generated pull requests and monetization loss; projects like Zig and NetBSD ban AI, while Linux estimates 25% of PRs are AI slop.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Disposable Software&lt;/strong&gt; - SaaS subscriptions decline as users build custom, low-cost clones with AI; a specialized CRM can be built for $5/month instead of paying Salesforce thousands.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Zero Dependency Minimalism&lt;/strong&gt; - Developers avoid npm supply chain attacks and hallucinated packages by writing vanilla utilities in JavaScript, Python, or Rust instead of installing dependencies.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;AI Agent Swarms&lt;/strong&gt; - Multi-agent systems coordinate parallel tasks via sub-agents; frameworks like Open Claw and Hermes support workflows that may lead to recursive self-improvement.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Specialized Harnesses&lt;/strong&gt; - As model intelligence plateaus, developers use domain-specific wrappers for law or medicine; tools like Pi offer minimalist alternatives to general-purpose coding agents.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;RAMageddon&lt;/strong&gt; - AI GPU demand causes a RAM shortage; 32GB DDR5 prices jump from under $100 to over $400, and Raspberry Pi 5 prices rise to $385.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Self-Hosting&lt;/strong&gt; - Developers rent VPS instances to host AI-generated apps; Hostinger's KVM 2 plan provides 8GB RAM for $8.79/month, avoiding high hardware costs.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Vulnerability Hunger Games&lt;/strong&gt; - AI models like Claude Mythos and GPT-6 Cyber discover millions of vulnerabilities; maintainers face floods of both real AI-found bugs and fake AI-generated reports.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Humanoid Robots&lt;/strong&gt; - 50,000 humanoids ship in 2026; Tesla builds Optimus, and 1X sells the $20,000 Neo butler, which requires remote human teleoperation for complex tasks.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;&lt;strong&gt;Count check:&lt;/strong&gt; title promises 10, found 10.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Verification:&lt;/strong&gt; Hostinger is a sponsor. Claims about future robot capabilities and specific AI vulnerability counts are attributed to the video's narrative or cited sources.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=sPGzM3ktJVE" target="_blank"&gt;🎥 Watch on YouTube&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;&lt;hr/&gt;&lt;p style="font-size:11px;color:#888;text-align:right;"&gt;&lt;em&gt;⚡ Summarized by Gateway/ytfeed-summarizer • Input: 3,997 tokens • Output: 667 tokens&lt;/em&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>AI Article: Повернення боса Nvidia | Червоний код у Microsoft | Цензура в GTA 6</title>
       <link>https://dataval.tplinkdns.com/article/dbsbchrli7I</link>
       <guid isPermaLink="false">yt-summary-1795779442</guid>
