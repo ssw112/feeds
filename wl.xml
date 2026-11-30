@@ -6,6 +6,41 @@
     <description>Summaries of longer YouTube videos and podcasts.</description>
     <language>en</language>
     <item>
+      <title>AI Article: НОВИНИ AI: Дженсен повернувся в NVIDIA, а Gemini 4 Neon б’є рекорд</title>
+      <link>https://dataval.tplinkdns.com/article/Qug6i7XhIbE</link>
+      <guid isPermaLink="false">yt-summary-1796055419</guid>
+      <pubDate>Mon, 30 Nov 2026 16:16:59 GMT</pubDate>
+      <description>&lt;div&gt;
+&lt;h2&gt;[LIST · 20] Новини AI: повернення Дженсена Хуанга, рекорд Gemini 4 Neon і пауза китайських моделей&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;Premise:&lt;/strong&gt; Тижневий огляд AI-новин для розробників і тих, хто стежить за індустрією: релізи моделей, агентні інструменти, корпоративні зміни та дослідження.&lt;/p&gt;
+&lt;ol&gt;
+&lt;li&gt;&lt;strong&gt;Дженсен Хуанг знову CEO NVIDIA&lt;/strong&gt; — 23 листопада рада директорів оголосила про повернення; акції, що просіли без нього, відновились, а тиск Трампа названо вирішальним.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Гіпотеза Рімана від Claude&lt;/strong&gt; — математик Anthropic Левент Альпйоге заявив, що разом з агентом Claude довів 167-річну гіпотезу за шість тижнів, скоротивши код із 17 млн до 76 000 рядків.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Gemini 4 Neon&lt;/strong&gt; — рекорд токенів за перший день у платному API; у сімействі Neon — флагман для reasoning і кодингу, Hydrogen — швидкість, Carbon — найважчі агентні задачі.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Демо Gemini 4 Neon&lt;/strong&gt; — 3D-реконструкція машини Тюрінга 1936 року в Blender, аркадна гра з кулькою та логотип Neon, відтворений прямо в Google Sheets.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Дослідження «A society of a sentence»&lt;/strong&gt; — майже 1000 агентів з різних лабораторій 12 тижнів вели дослідження під керівництвом науковців; 936 робіт опубліковано з кодом.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Агент Ship від Anthropic&lt;/strong&gt; — закритий агент бере pull request, рев'ює його за стандартами проєкту і сам мержить у main; поруч із code review та іншими «кубиками».&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Apple vendor lock&lt;/strong&gt; — Apple будує внутрішню інфраструктуру на своїх комп'ютерах для browser use і контролю застосунків, щоб витіснити сторонніх агентів з Mac.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Пауза китайських моделей&lt;/strong&gt; — через блокування дистиляції та хмарного комп'юта США релізи GLM 5.5, Qwen і Kimi відкладають; Qwen 27B наздоганяє Opus і в 15 разів дешевший.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Графік OpenAI про прориви&lt;/strong&gt; — дослідник Якуб показав, як моделі від 3.5 до 6.2 Astra і ще невипущеної внутрішньої моделі дедалі частіше дають неочікувані прориви.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Дослідження Siren&lt;/strong&gt; — Anthropic садила моделі у віртуальні Linux-машини й контейнери та міряла три типи виходу з пісочниці; звичайна інструкція знизила активність на 70–96%.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Skills over MCP&lt;/strong&gt; — до дворіччя MCP Anthropic додає навички в пакет: вендори постачають готові скіли разом з MCP, і overhead більше не на користувачі.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Synling / Intlink 2 Mini&lt;/strong&gt; — відкрита модель від Sinking Machine працює на рівні Qwen 3 27B у Software Engineering Bench і ставиться локально на власну машину.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Листи OpenAI про ліміти&lt;/strong&gt; — користувачам надіслали вибачення: ліміти списувалися некоректно, тож для 6.2 Astra і Sol вони горітимуть швидше.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Meta в Chrome і Walmart&lt;/strong&gt; — асистент Meta інтегрується в браузер Chrome і дає підключати акаунт Walmart для покупок; Олександр Ван кличе індустрію до SI Super Intelligent Accords.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Rockbot&lt;/strong&gt; — проактивний агент, який автор радить ставити родичам на телефон як найпростіший онбординг в агентний світ.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Плагіни Anthropic&lt;/strong&gt; — компанія об'єднує навички, плагіни й конектори в єдину систему плагінів: підключив — і працює.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Астрономія з Astra&lt;/strong&gt; — аматор Кевін шукає нові об'єкти в космосі через Astra; графік показує бум відкриттів після відкриття доступу до моделей.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Пожежі з Gemini і Watch Duty&lt;/strong&gt; — модель фільтрує шум аналогового радіозв'язку, перекладає жаргон пожежників людською мовою і розсилає повідомлення швидше.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Operworks від OpenAI&lt;/strong&gt; — платформа-амбасадор: інженер реєструється, впроваджує агентів у малий бізнес США і отримує стипендію до $8 000; поки лише Америка.&lt;/li&gt;
+&lt;li&gt;&lt;strong&gt;Цивілізація від GPT-5.5&lt;/strong&gt; — Андрей Карпати дав моделі medium effort: 7 годин, 45 рядків коду, 31 публічне джерело — і отримав інтерактивну мапу США з демографією та робочими місцями.&lt;/li&gt;
+&lt;/ol&gt;
+&lt;p&gt;&lt;strong&gt;Count check:&lt;/strong&gt; title gives no number, found 20.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Verification:&lt;/strong&gt; Заяви про доведення гіпотези Рімана та рекорд Neon не підтверджені незалежно; автор не тестував Neon. Наприкінці — реклама власної майстерні та відео.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=Qug6i7XhIbE" target="_blank"&gt;🎥 Watch on YouTube&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;&lt;hr/&gt;&lt;p style="font-size:11px;color:#888;text-align:right;"&gt;&lt;em&gt;⚡ Summarized by Gateway/ytfeed-summarizer • Input: 14,750 tokens • Output: 4,780 tokens&lt;/em&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>AI Article: The wild world of tech in 2027...</title>
       <link>https://dataval.tplinkdns.com/article/sPGzM3ktJVE</link>
       <guid isPermaLink="false">yt-summary-1795940653</guid>
