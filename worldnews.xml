@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-01T07:15:55Z</updated>
+  <updated>2026-12-01T07:51:34Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>Bulgaria opens attempted murder probe over football violence in Marseille</title>
+    <id>urn:newsdigest:4710e69d6fe411a30ff8623bce6da6ad4c1f15f6</id>
+    <link href="https://www.aljazeera.com/sports/2026/11/30/bulgaria-opens-attempted-murder-probe-over-football-violence-in-marseille?traffic_source=rss" rel="alternate" />
+    <published>2026-12-01T07:51:34Z</published>
+    <updated>2026-12-01T07:51:34Z</updated>
+    <content type="html">&lt;p&gt;Supporters of Olympique de Marseille and Levski Sofia clashed in the stands during a Europa League match in Marseille, leaving 12 Bulgarian fans injured and hospitalized. Bulgarian authorities have opened an attempted‑murder probe, and UEFA has ordered Marseille to play its next match behind closed doors.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/sports/2026/11/30/bulgaria-opens-attempted-murder-probe-over-football-violence-in-marseille?traffic_source=rss"&gt;Bulgaria opens attempted murder probe over football violence in Marseille&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/sport/20261130-marseille-to-play-behind-closed-doors-in-europa-league-after-levski-sofia-violence-says-uefa"&gt;Marseille to play Europa League match behind closed doors after Levski Sofia violence&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/tv-shows/sports/20261201-marseille-handed-one-match-closed-door-ban-by-uefa-more-sanctions-to-come"&gt;Marseille handed one-match, closed-door ban by UEFA, more sanctions to come&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>UK ministers rule out ban on bosses having sex with staff aged 16 and 17</title>
     <id>urn:newsdigest:df72e7939b234a57e866703d5fb67e7f21679f8f</id>
@@ -76,8 +84,8 @@
     <id>urn:newsdigest:7b20c2df525c507d031492708a22d0f8091a7e14</id>
     <link href="https://www.theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm" rel="alternate" />
     <published>2026-11-30T21:47:41Z</published>
-    <updated>2026-11-30T23:50:08Z</updated>
-    <content type="html">&lt;p&gt;Andy Burnham urged renewed global action on artificial intelligence, saying the technology’s rapid development could cause significant harm, as the UK holds its G20 presidency. Anthropic announced it is delaying the release of its next AI model to complete additional security checks.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm"&gt;Burnham calls for global action on AI to avoid ‘significant harm’&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/economy/2026/11/30/anthropic-delays-ai-model-release-to-focus-on-safer-technology?traffic_source=rss"&gt;Anthropic delays AI model release to focus on safer technology&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1y9ekuq/"&gt;137 points, 11 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1y9ekuq"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
+    <updated>2026-12-01T07:51:34Z</updated>
+    <content type="html">&lt;p&gt;Andy Burnham urged renewed global action on artificial intelligence, saying the technology’s rapid development could cause significant harm, as the UK holds its G20 presidency. Anthropic announced it is delaying the release of its next AI model to complete additional security checks.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/politics/2026/nov/30/andy-burnham-global-action-ai-avoid-significant-harm"&gt;Burnham calls for global action on AI to avoid ‘significant harm’&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/economy/2026/11/30/anthropic-delays-ai-model-release-to-focus-on-safer-technology?traffic_source=rss"&gt;Anthropic delays AI model release to focus on safer technology&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1y9ekuq/"&gt;171 points, 14 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1y9ekuq"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Mahmood’s migration changes will punish exploited care workers, says union chief</title>
@@ -1598,13 +1606,5 @@
     <published>2026-11-25T18:45:07Z</published>
     <updated>2026-11-26T05:37:19Z</updated>
     <content type="html">&lt;p&gt;The United States has shelved proposals to use business deals with Russia as a means to end the war in Ukraine. Indian nationals continue to be drawn into Russia&amp;#x27;s war in Ukraine, according to multiple reports.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;DW: &lt;a href="https://www.dw.com/en/why-indians-are-still-ending-up-in-russia-s-war/a-80048537?maca=en-rss-en-world-4025-rdf"&gt;Why Indians are still ending up in Russia&amp;#x27;s war&lt;/a&gt;&lt;/li&gt;&lt;li&gt;DW: &lt;a href="https://www.dw.com/en/why-indian-nationals-are-still-ending-up-in-russia-s-war-on-ukraine/a-80048537?maca=en-rss-en-world-4025-rdf"&gt;Why Indian nationals are still ending up in Russia&amp;#x27;s war on Ukraine&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://www.reuters.com/world/europe/us-shelves-proposals-use-business-deals-with-russia-end-ukraine-war-ft-reports-2026-11-25/"&gt;US shelves proposals to use business deals with Russia to end Ukraine war, FT reports&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://www.themoscowtimes.com/2026/11/25/us-shelves-plans-for-business-deals-with-russia-to-end-ukraine-war-ft-a94370"&gt;U.S. Shelves Plans for Business Deals With Russia to End Ukraine War&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1y4z6ep/"&gt;632 points, 44 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1y4z6ep"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>The rising cost of Thanksgiving</title>
-    <id>urn:newsdigest:351c3686d2dd4ab10a7ae426e1af749e1a7659ec</id>
-    <link href="https://www.aljazeera.com/video/newsfeed/2026/11/25/the-rising-cost-of-thanksgiving?traffic_source=rss" rel="alternate" />
-    <published>2026-11-25T18:27:30Z</published>
-    <updated>2026-11-26T10:59:26Z</updated>
-    <content type="html">&lt;p&gt;Consumers in the United States are spending more on Thanksgiving food, prompting many to scale back gatherings and travel plans. The higher prices for food, drinks, household goods, and air travel are affecting households across the country. The holiday may look different for some Americans this year.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/video/newsfeed/2026/11/25/the-rising-cost-of-thanksgiving?traffic_source=rss"&gt;The rising cost of Thanksgiving&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/us-news/2026/nov/25/thanksgiving-food-costs-prices"&gt;High prices force many across the US to scale back for Thanksgiving: ‘We can’t afford the food’&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/economy/2026/11/26/thanksgiving-dinner-costs-rise-putting-pressure-on-us-households?traffic_source=rss"&gt;Thanksgiving dinner costs rise, putting pressure on US households&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
