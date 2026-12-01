@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-01T12:15:55Z</updated>
+  <updated>2026-12-01T12:33:12Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>Quebec lawmakers to forgo oath of allegiance to King Charles</title>
+    <id>urn:newsdigest:76d3d1ed11ad798216b143cebdbdc312e30b4de8</id>
+    <link href="https://www.theguardian.com/world/2026/dec/01/quebec-lawmakers-to-forgo-oath-of-allegiance-to-king-charles" rel="alternate" />
+    <published>2026-12-01T12:33:12Z</published>
+    <updated>2026-12-01T12:33:12Z</updated>
+    <content type="html">&lt;p&gt;A Quebec Court of Appeal ruled that the oath of allegiance to King Charles III will remain optional, allowing the province’s newly elected legislators to take their seats in the National Assembly without swearing allegiance. The decision applies to Quebec’s provincial legislature in Canada.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/01/quebec-lawmakers-to-forgo-oath-of-allegiance-to-king-charles"&gt;Quebec lawmakers to forgo oath of allegiance to King Charles&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://globalnews.ca/news/12171675/quebec-court-of-appeal-oath-Canadian court allows Quebec&amp;#x27;s elected representatives to sit in parliament without pledging allegiance to the British monarch-optional/"&gt;Quebec Court of Appeal keeps oath to King optional for now - Montreal&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1y9haj0/"&gt;121 points, 113 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1y9haj0"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Anthropic unveils method to theoretically break post-quantum encryption</title>
     <id>urn:newsdigest:1bd9df3b640d2875835abe42faeb17eb033af420</id>
@@ -44,8 +52,8 @@
     <id>urn:newsdigest:b43147399e17b8752987f5b7fe5e8f83d6b178c6</id>
     <link href="https://www.aljazeera.com/news/2026/11/30/modi-government-advances-bid-to-expand-parliament-set-quota-for-women?traffic_source=rss" rel="alternate" />
     <published>2026-12-01T10:13:17Z</published>
-    <updated>2026-12-01T10:13:17Z</updated>
-    <content type="html">&lt;p&gt;The government of Prime Minister Narendra Modi in India is advancing a proposal to expand the country&amp;#x27;s parliament and establish a quota of reserved seats for women. The initiative seeks a 50 percent increase in parliamentary seats, with the push aimed in part at countering political opposition.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/11/30/modi-government-advances-bid-to-expand-parliament-set-quota-for-women?traffic_source=rss"&gt;Modi government advances bid to expand parliament, set quota for women&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://www.reuters.com/world/india/indias-modi-pushes-parliament-expansion-womens-quota-counter-opposition-2026-11-30/"&gt;India&amp;#x27;s Modi pushes parliament expansion, women&amp;#x27;s quota to counter opposition&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1y9zh2b/"&gt;0 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1y9zh2b"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
+    <updated>2026-12-01T12:33:12Z</updated>
+    <content type="html">&lt;p&gt;The government of Prime Minister Narendra Modi in India is advancing a proposal to expand the country&amp;#x27;s parliament and establish a quota of reserved seats for women. The initiative seeks a 50 percent increase in parliamentary seats, with the push aimed in part at countering political opposition.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/11/30/modi-government-advances-bid-to-expand-parliament-set-quota-for-women?traffic_source=rss"&gt;Modi government advances bid to expand parliament, set quota for women&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://www.reuters.com/world/india/indias-modi-pushes-parliament-expansion-womens-quota-counter-opposition-2026-11-30/"&gt;India&amp;#x27;s Modi pushes parliament expansion, women&amp;#x27;s quota to counter opposition&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1y9zh2b/"&gt;7 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1y9zh2b"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Estonia shuts its border with Russia</title>
@@ -1598,13 +1606,5 @@
     <published>2026-11-26T07:05:18Z</published>
     <updated>2026-11-26T16:34:28Z</updated>
     <content type="html">&lt;p&gt;The Macy’s Thanksgiving Day Parade in New York City has been postponed to Saturday. The change was made because of high winds and heavy rain forecast for Thursday. The event, marking its 100th edition, was originally scheduled for Thursday.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/us-news/2026/nov/25/macys-thanksgiving-day-parade-postponed-weather"&gt;New York City’s Macy’s Thanksgiving Day parade postponed due to weather&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/11/26/storms-push-macys-thanksgiving-day-parade-in-new-york-city-to-saturday?traffic_source=rss"&gt;Storms push Macy’s Thanksgiving Day Parade in New York City to Saturday&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/americas/20261126-powerful-us-storm-forces-historic-postponement-of-thanksgiving-day-parade-in-new-york"&gt;Powerful US storm forces historic postponement of New York&amp;#x27;s Thanksgiving Day Parade&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/us-news/2026/nov/26/storm-thanksgiving-parade-cancellations-severe-weather"&gt;Storms across US disrupt travel and force Thanksgiving parade cancellations&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://www.newstodayusa.com/2026/11/macys-thanksgiving-parade-delayed-by.html"&gt;Macy’s Thanksgiving Parade Delayed by Severe Storm: New York Faces Historic Holiday Disruption&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1y65dgo/"&gt;0 comments (removed)&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1y65dgo"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Andy Taylor, guitarist in Duran Duran, dies aged 65</title>
-    <id>urn:newsdigest:f1c33881ff42a7d96c5fc5736eac078d89707b62</id>
-    <link href="https://www.theguardian.com/music/2026/nov/25/andy-taylor-duran-duran-guitarist-dead" rel="alternate" />
-    <published>2026-11-26T07:05:18Z</published>
-    <updated>2026-11-26T07:05:18Z</updated>
-    <content type="html">&lt;p&gt;Andy Taylor, the guitarist for the British band Duran Duran, died at age 65. He had been diagnosed with prostate cancer in 2018 and passed away after a long battle with the disease.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/music/2026/nov/25/andy-taylor-duran-duran-guitarist-dead"&gt;Andy Taylor, guitarist in Duran Duran, dies aged 65&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/culture/20261125-duran-duran-guitarist-andy-taylor-dies-aged-65"&gt;Duran Duran guitarist Andy Taylor dies aged 65&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
