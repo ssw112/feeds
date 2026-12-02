@@ -6,6 +6,30 @@
     <description>100-word TLDR + 20-word verification of saved YouTube videos.</description>
     <language>en</language>
     <item>
+      <title>The Problem AI Can't Solve</title>
+      <link>https://dataval.tplinkdns.com/tldr/vdqUQYRJLXs</link>
+      <guid isPermaLink="false">yt-tldr-1796202143</guid>
+      <pubDate>Wed, 02 Dec 2026 09:02:23 GMT</pubDate>
+      <description>&lt;div&gt;
+&lt;h2&gt;[AI] P vs NP: Why AI Swarms Cannot Solve This Math Problem&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;TLDR:&lt;/strong&gt; The video explains the P vs NP problem, asking if problems that are easy to verify are also easy to solve. It clarifies that while AI agents can handle approximations, they cannot brute-force this mathematical gap because the complexity grows exponentially, outpacing any increase in computing power. The video notes that 99% of top experts believe P is not NP, meaning some problems remain fundamentally hard. This distinction is critical: if P equals NP, modern encryption would collapse, but if the gap is real, our secrets remain safe. The video argues that this is a race against mathematics, not hardware, and that no amount of AI scaling can bypass the need for a formal proof.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Verification:&lt;/strong&gt; Accurate explanation of P vs NP, Cook-Karp reductions, and Clay Institute prize details. No disinformation detected.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=vdqUQYRJLXs" target="_blank"&gt;🎥 Watch on YouTube&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;&lt;hr/&gt;&lt;p style="font-size:11px;color:#888;text-align:right;"&gt;&lt;em&gt;⚡ Summarized by Gateway/ytfeed-summarizer • Input: 2,719 tokens • Output: 254 tokens&lt;/em&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Why This Text Matters | Pascal’s Pensées and the Human Condition</title>
+      <link>https://dataval.tplinkdns.com/tldr/sd2E88jkNIA</link>
+      <guid isPermaLink="false">yt-tldr-1796201532</guid>
+      <pubDate>Wed, 02 Dec 2026 08:52:12 GMT</pubDate>
+      <description>&lt;div&gt;
+&lt;h2&gt;[CULTURE] Blaise Pascal’s Pensées and the Human Condition&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;TLDR:&lt;/strong&gt; The video explores Blaise Pascal’s unfinished masterpiece, the Pensées, examining his critique of Enlightenment rationalism and his view of the human condition as torn between greatness and wretchedness. Pascal argues that pure reason alone cannot prove God or satisfy human existence; instead, only Christianity’s account of the fall and divine grace makes sense of our deep-seated anxiety, boredom, and longing for truth.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Verification:&lt;/strong&gt; The video accurately presents Pascal’s philosophical arguments and historical context, though it interprets his fragments through a Christian existentialist lens.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=sd2E88jkNIA" target="_blank"&gt;🎥 Watch on YouTube&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;&lt;hr/&gt;&lt;p style="font-size:11px;color:#888;text-align:right;"&gt;&lt;em&gt;⚡ Summarized by Gateway/ytfeed-summarizer • Input: 7,803 tokens • Output: 186 tokens&lt;/em&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Something Is Very Wrong Inside Neptune</title>
       <link>https://dataval.tplinkdns.com/tldr/or7HNFrK3Lg</link>
       <guid isPermaLink="false">yt-tldr-1796200921</guid>
