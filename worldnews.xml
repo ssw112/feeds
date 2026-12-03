@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-03T10:00:55Z</updated>
+  <updated>2026-12-03T10:19:24Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>Nvidia CEO considered hiring suspected Chinese spy for government relations role</title>
+    <id>urn:newsdigest:0e8704a6625285fbf0203770603ce31529dc2a30</id>
+    <link href="https://www.france24.com/en/technology/20261203-nvidia-ceo-considered-hiring-suspected-chinese-spy-for-government-relations-role" rel="alternate" />
+    <published>2026-12-03T10:19:24Z</published>
+    <updated>2026-12-03T10:19:24Z</updated>
+    <content type="html">&lt;p&gt;Senate testimony comes after House lawmakers accused Huang of ‘willful blindness’ to national security concerns Jensen Huang, the CEO of Nvidia, will testify publicly for the first time since he became embroiled in what US intelligence believes to be an international espionage scandal.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/technology/20261203-nvidia-ceo-considered-hiring-suspected-chinese-spy-for-government-relations-role"&gt;Nvidia CEO considered hiring suspected Chinese spy for government relations role&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/technology/2026/dec/03/jensen-huang-testimony-nvidia-china"&gt;Nvidia’s Jensen Huang to be grilled by US lawmakers over affair with alleged Chinese spy&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Live: Saudi Arabia and Houthi rebels accuse each other of missile strikes</title>
     <id>urn:newsdigest:9b8a9c5a41b565d7a39e713a9b98d1fc867b3cba</id>
@@ -293,7 +301,7 @@
     <link href="https://www.aljazeera.com/video/newsfeed/2026/12/2/several-people-killed-in-russian-strike-on-ukraine-bus-station?traffic_source=rss" rel="alternate" />
     <published>2026-12-02T15:32:27Z</published>
     <updated>2026-12-03T00:19:22Z</updated>
-    <content type="html">&lt;p&gt;A Russian strike on a bus station in Kharkiv, Ukraine, has killed at least six people and injured 12 others.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/video/newsfeed/2026/12/2/several-people-killed-in-russian-strike-on-ukraine-bus-station?traffic_source=rss"&gt;Several people killed in Russian strike on Ukraine bus station&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/video/20261202-russian-strike-kills-six-at-kharkiv-bus-station-zelensky-demands-sanctions"&gt;Russian strike kills six at Kharkiv bus station, Zelensky demands sanctions&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://apnews.com/article/russia-ukraine-war-kharkiv-attack-5f9fcd99992f6305a0a738c6a37637cc"&gt;A Russian strike on Kharkiv bus station kills 6 and wounds 12&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1yaux7s/"&gt;606 points, 16 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1yaux7s"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;A Russian strike on a bus station in Kharkiv, Ukraine, has killed at least six people and injured 12 others.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/video/newsfeed/2026/12/2/several-people-killed-in-russian-strike-on-ukraine-bus-station?traffic_source=rss"&gt;Several people killed in Russian strike on Ukraine bus station&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/video/20261202-russian-strike-kills-six-at-kharkiv-bus-station-zelensky-demands-sanctions"&gt;Russian strike kills six at Kharkiv bus station, Zelensky demands sanctions&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://apnews.com/article/russia-ukraine-war-kharkiv-attack-5f9fcd99992f6305a0a738c6a37637cc"&gt;A Russian strike on Kharkiv bus station kills 6 and wounds 12&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1yaux7s/"&gt;651 points, 16 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1yaux7s"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Rubio heads to NATO amid growing frustration over US handling of Ukraine war</title>
@@ -1598,13 +1606,5 @@
     <published>2026-11-27T21:25:48Z</published>
     <updated>2026-11-28T11:13:19Z</updated>
     <content type="html">&lt;p&gt;Dutch authorities seized 26 critically endangered turtles from a passenger&amp;#x27;s luggage bound for Hong Kong. The incident occurred in the Netherlands, though the reports do not specify the exact airport or city.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;DW: &lt;a href="https://www.dw.com/en/dutch-authorities-seize-26-critically-endangered-turtles-from-luggage-of-passenger-bound-for-hong-kong/a-80077824?maca=en-rss-en-world-4025-rdf"&gt;Dutch authorities seize 26 critically endangered turtles from luggage of passenger bound for Hong Kong&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1y6ximf/"&gt;193 points, 12 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1y6ximf"&gt;archive&lt;/a&gt;) | also: &lt;a href="https://www.reddit.com/r/worldnews/comments/1y745vz/"&gt;10 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1y745vz"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Estonia closing land borders with Russia to keep out spies</title>
-    <id>urn:newsdigest:9cb13f367d9b0f1d40383819957e0a1b7e070ebe</id>
-    <link href="https://www.aljazeera.com/video/newsfeed/2026/11/27/estonia-closing-land-borders-with-russia-to-keep-out-spies?traffic_source=rss" rel="alternate" />
-    <published>2026-11-27T20:16:19Z</published>
-    <updated>2026-11-28T10:09:27Z</updated>
-    <content type="html">&lt;p&gt;Estonia is closing its land border crossings with Russia by December 1. The reports differ on the reason for the closure, with one outlet stating the measure is to keep out spies while the other does not specify a motive.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/video/newsfeed/2026/11/27/estonia-closing-land-borders-with-russia-to-keep-out-spies?traffic_source=rss"&gt;Estonia closing land borders with Russia to keep out spies&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://www.euronews.com/2026/11/27/estonia-will-close-border-with-russia-to-secure-europe-foreign-minister-says-during-baku-v"&gt;Estonia confirms closure of border with Russia from 1 December&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1y72mkh/"&gt;5589 points, 97 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1y72mkh"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
   </entry>
 </feed>
