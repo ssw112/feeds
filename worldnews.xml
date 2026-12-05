@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-05T18:52:49Z</updated>
+  <updated>2026-12-05T19:26:59Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>Germany returns thousands of ‘lost’ prehistoric artefacts to Greece</title>
+    <id>urn:newsdigest:511601fe47642756a450e89e7e5aca2741d5d8a6</id>
+    <link href="https://www.theguardian.com/science/2026/dec/05/germany-returns-lost-prehistoric-artefacts-to-greece" rel="alternate" />
+    <published>2026-12-05T19:26:59Z</published>
+    <updated>2026-12-05T19:26:59Z</updated>
+    <content type="html">&lt;p&gt;The German state of Saxony-Anhalt has returned more than 8,000 prehistoric stone age artefacts to Greece. The objects were originally excavated in 1941 by a Nazi archaeologist from a cave near Thebes. The reports differ on whether the items were &amp;quot;lost&amp;quot; or &amp;quot;stolen.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/science/2026/dec/05/germany-returns-lost-prehistoric-artefacts-to-greece"&gt;Germany returns thousands of ‘lost’ prehistoric artefacts to Greece&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1ydplos/"&gt;0 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1ydplos"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Russian drones target people gathering round Christmas tree in Zaporizhzhia</title>
     <id>urn:newsdigest:cc97271c106b4e064e448eb2307b01528dbb1a83</id>
@@ -156,8 +164,8 @@
     <id>urn:newsdigest:2a71af2928bcf4ac0877e53ed8cc853220cce156</id>
     <link href="https://www.theguardian.com/world/2026/dec/04/french-police-arrest-climate-academic-andreas-malm" rel="alternate" />
     <published>2026-12-05T07:12:32Z</published>
-    <updated>2026-12-05T11:33:44Z</updated>
-    <content type="html">&lt;p&gt;French authorities have detained Swedish climate academic and activist Andreas Malm in Paris. Reports differ on whether Malm was arrested or expelled from the country.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/04/french-police-arrest-climate-academic-andreas-malm"&gt;French police arrest climate academic Andreas Malm&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1yd9ny4/"&gt;248 points, 59 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1yd9ny4"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
+    <updated>2026-12-05T19:26:59Z</updated>
+    <content type="html">&lt;p&gt;French authorities have detained Swedish climate academic and activist Andreas Malm in Paris. Reports differ on whether Malm was arrested or expelled from the country.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/04/french-police-arrest-climate-academic-andreas-malm"&gt;French police arrest climate academic Andreas Malm&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1yd9ny4/"&gt;419 points, 86 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1yd9ny4"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Christine Lagarde elected to head WEF in Davos, as ECB stint wraps up</title>
@@ -1598,13 +1606,5 @@
     <published>2026-12-01T07:15:55Z</published>
     <updated>2026-12-01T07:15:55Z</updated>
     <content type="html">&lt;p&gt;The United States issued a warning to American companies operating in China, citing a deterioration in the investment climate due to recent Beijing decrees. The advisory, released Monday, advises firms to be concerned about elevated risks. The warning highlights the impact of new policies on business operations in China.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/us-news/2026/nov/30/trump-officials-china-risks"&gt;Trump officials warn US companies of China risks amid Nvidia scandal&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/economy/2026/11/30/us-warns-of-significant-deterioration-in-chinas-investment-climate?traffic_source=rss"&gt;US warns of ‘significant deterioration in China’s investment climate’&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>Federal judge pauses planned firing-squad execution of Fort Hood shooter</title>
-    <id>urn:newsdigest:b63cf440beb5ed55b73de2a2a97de04cad745bb9</id>
-    <link href="https://www.theguardian.com/us-news/2026/nov/30/federal-judge-pauses-firing-squad-execution-fort-hood-shooter" rel="alternate" />
-    <published>2026-12-01T07:15:55Z</published>
-    <updated>2026-12-01T11:06:06Z</updated>
-    <content type="html">&lt;p&gt;A federal judge in Kansas temporarily halted the planned firing squad execution of Nidal Hasan, the former U.S. Army psychiatrist convicted of killing 13 people at Fort Hood, Texas, in 2009. Hasan is expected to file a habeas corpus petition citing unlawful command influence. The decision was issued on Monday.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/us-news/2026/nov/30/federal-judge-pauses-firing-squad-execution-fort-hood-shooter"&gt;Federal judge pauses planned firing-squad execution of Fort Hood shooter&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/americas/20261130-judge-fort-hood-nidal-hasan-firing-squad-execution"&gt;Judge temporarily halts Fort Hood Nidal Hasan&amp;#x27;s firing squad execution&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/11/30/us-judge-temporarily-halts-execution-of-fort-hood-shooter-nidal-hasan?traffic_source=rss"&gt;US judge temporarily halts execution of Fort Hood shooter Nidal Hasan&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/video/20261201-us-postpones-execution-of-fort-hood-shooter-nidal-hasan"&gt;US postpones execution of Fort Hood shooter Nidal Hasan&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
