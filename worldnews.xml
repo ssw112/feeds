@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-07T10:56:53Z</updated>
+  <updated>2026-12-07T11:13:55Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>Nearly 5 million under tornado watch in US amid severe weather in south</title>
+    <id>urn:newsdigest:04ebf07f43eb10bacabafd83f93f85684f8fd619</id>
+    <link href="https://www.theguardian.com/us-news/2026/dec/06/tornado-arkansas-storms-south" rel="alternate" />
+    <published>2026-12-07T11:13:55Z</published>
+    <updated>2026-12-07T11:13:55Z</updated>
+    <content type="html">&lt;p&gt;A tornado struck Siloam Springs, Arkansas, damaging buildings and injuring people. The tornado was part of a severe weather outbreak that placed nearly 5 million people under tornado watch across the southern United States.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/us-news/2026/dec/06/tornado-arkansas-storms-south"&gt;Nearly 5 million under tornado watch in US amid severe weather in south&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/video/20261207-twister-tears-through-arkansas-as-us-south-hit-by-multiple-tornadoes"&gt;Twister tears through Arkansas as US south hit by multiple tornadoes&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>South Korea’s LG battery plants hit by cyberattack: What we know</title>
     <id>urn:newsdigest:2d304c887e24c9e5e60289c1382fd7251f4f3a9f</id>
@@ -1598,13 +1606,5 @@
     <published>2026-12-02T08:11:41Z</published>
     <updated>2026-12-02T17:01:47Z</updated>
     <content type="html">&lt;p&gt;The Papua New Guinea parliament voted 81 to 25 to reject the ratification of a 2019 referendum in which Bougainville residents voted for independence. This decision ends the autonomous region&amp;#x27;s bid to secede from the country and become a new nation.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/02/png-rejects-bougainville-independence-bid-referendum-vote"&gt;Papua New Guinea rejects Bougainville’s bid for independence in ‘defining moment’ for Pacific nation&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/2/papua-new-guinea-rejects-bougainvilles-bid-for-independence?traffic_source=rss"&gt;Papua New Guinea rejects Bougainville’s bid for independence&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://www.abc.net.au/news/2026-12-02/papua-new-guinea-votes-down-bougainville-independence-bid/107447306"&gt;Papua New Guinea rejects Bougainville&amp;#x27;s bid to become world&amp;#x27;s newest country&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1yamztf/"&gt;983 points, 64 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1yamztf"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Argentina loses bid to stop Falkland oil drilling</title>
-    <id>urn:newsdigest:74f13608b82bfff0010f8c8798d9df231905e1cb</id>
-    <link href="https://www.aljazeera.com/video/newsfeed/2026/11/29/argentina-loses-bid-to-stop-falkland-oil-drilling?traffic_source=rss" rel="alternate" />
-    <published>2026-12-02T07:00:39Z</published>
-    <updated>2026-12-02T07:00:39Z</updated>
-    <content type="html">&lt;p&gt;An international tribunal rejected Argentina&amp;#x27;s request to halt oil drilling near the disputed Falkland Islands. The project is described as US‑Israeli in one report and UK‑backed in another.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/video/newsfeed/2026/11/29/argentina-loses-bid-to-stop-falkland-oil-drilling?traffic_source=rss"&gt;Argentina loses bid to stop Falkland oil drilling&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://www.cnn.com/2026/11/28/americas/argentina-falklands-uk-oil-drilling-rejected-intl"&gt;Argentina loses bid to halt UK-backed oil exploration near contested Falkland Islands&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1yapnjg/"&gt;1 comment (removed)&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1yapnjg"&gt;archive&lt;/a&gt;) | also: &lt;a href="https://www.reddit.com/r/worldnews/comments/1yapqle/"&gt;1 comment&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1yapqle"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
   </entry>
 </feed>
