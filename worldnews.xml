@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-07T20:06:41Z</updated>
+  <updated>2026-12-07T20:41:27Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>Is Pakistan able to stem rising security threats in Balochistan?</title>
+    <id>urn:newsdigest:5f47b54b9d002d4301b874ef0fecfd599a1133ba</id>
+    <link href="https://www.aljazeera.com/video/inside-story/2026/12/7/is-pakistan-struggling-to-contain-the-worsening-security?traffic_source=rss" rel="alternate" />
+    <published>2026-12-07T20:41:27Z</published>
+    <updated>2026-12-07T20:41:27Z</updated>
+    <content type="html">&lt;p&gt;Chinese companies have suspended on-ground operations at Pakistan&amp;#x27;s Gwadar Port and transferred control to Karachi, citing security threats in Balochistan. This move follows an attack on a major mining project in the region, which has raised questions about Pakistan&amp;#x27;s ability to manage rising separatist violence.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/video/inside-story/2026/12/7/is-pakistan-struggling-to-contain-the-worsening-security?traffic_source=rss"&gt;Is Pakistan able to stem rising security threats in Balochistan?&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://swarajyamag.com/news-brief/chinese-firms-halt-on-ground-operations-at-pakistans-gwadar-port-shift-control-to-karachi-amid-baloch-threats"&gt;Chinese Firms Halt On-Ground Operations At Pakistan&amp;#x27;s Gwadar Port, Shift Control To Karachi Amid Baloch Threats&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1yeqjo8/"&gt;0 comments (removed)&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1yeqjo8"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Europe has 'no intention' of blockading Russia's Kaliningrad exclave, French FM says</title>
     <id>urn:newsdigest:b872ed8f5c19ac43e601c22f0259713cab5c2a6b</id>
@@ -292,8 +300,8 @@
     <id>urn:newsdigest:568916ffe0069bdf8a7a7e3697d43db25add9457</id>
     <link href="https://www.theguardian.com/australia-news/2026/dec/07/nsw-man-isolating-as-possible-first-ebola-case-in-australia" rel="alternate" />
     <published>2026-12-07T07:04:11Z</published>
-    <updated>2026-12-07T07:04:11Z</updated>
-    <content type="html">&lt;p&gt;New South Wales health authorities are isolating a resident returning from the Democratic Republic of Congo for testing on a possible Ebola case. The individual is reported to have non-specific symptoms of an infection, while authorities state the traveller was asymptomatic and not infectious during the flight home.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/australia-news/2026/dec/07/nsw-man-isolating-as-possible-first-ebola-case-in-australia"&gt;NSW resident isolating as possible first Ebola case in Australia&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/6/traveller-returning-from-drc-tested-for-possible-ebola-in-australia?traffic_source=rss"&gt;Traveller returning from DRC tested for possible Ebola in Australia&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+    <updated>2026-12-07T20:41:27Z</updated>
+    <content type="html">&lt;p&gt;New South Wales health authorities are isolating a resident returning from the Democratic Republic of Congo for testing on a possible Ebola case. The individual is reported to have non-specific symptoms of an infection, while authorities state the traveller was asymptomatic and not infectious during the flight home.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/australia-news/2026/dec/07/nsw-man-isolating-as-possible-first-ebola-case-in-australia"&gt;NSW resident isolating as possible first Ebola case in Australia&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/6/traveller-returning-from-drc-tested-for-possible-ebola-in-australia?traffic_source=rss"&gt;Traveller returning from DRC tested for possible Ebola in Australia&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/australia-news/2026/dec/08/nsw-man-tests-negative-for-ebola-after-returning-from-trip-to-democratic-republic-of-congo-with-symptoms"&gt;NSW man tests negative for Ebola after returning from trip to Democratic Republic of Congo with symptoms&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
     <title>US military kills 2 in strike on alleged drug boat in Caribbean</title>
@@ -1598,13 +1606,5 @@
     <published>2026-12-02T19:40:55Z</published>
     <updated>2026-12-03T21:04:20Z</updated>
     <content type="html">&lt;p&gt;European Space Agency astronomers released half of the data collected by the Gaia telescope over an 11‑year mission, producing a new map of the Milky Way that includes billions of stars. The dataset also contains discoveries of dozens of dormant black holes and thousands of potential exoplanets. The reports differ on the total volume of observations, with one citing more than a trillion observations and the other describing the release as half of the mission’s data.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/science/2026/dec/02/goldmine-data-gaia-space-telescope-milky-way"&gt;‘Goldmine’ of data from Gaia telescope unwraps mysteries of Milky Way&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/video/newsfeed/2026/12/2/billions-of-stars-found-in-new-map-of-the-milky-way-and-beyond?traffic_source=rss"&gt;Billions of stars found in new map of the Milky Way and beyond&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://www.scientificamerican.com/article/gaias-latest-greatest-data-release-is-a-gold-mine-of-galactic-discovery/"&gt;Gaia’s latest, greatest data release will shape astronomy for generations to come&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1ybgdha/"&gt;50 points, 1 comment&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1ybgdha"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>As Spain’s far right eyes power, millions of migrants fear for their future</title>
-    <id>urn:newsdigest:de98d39848d7a14e7e5d371a8745931c9734fcf9</id>
-    <link href="https://www.aljazeera.com/news/2026/12/2/as-spains-far-right-eyes-power-millions-of-migrants-fear-for-their-future?traffic_source=rss" rel="alternate" />
-    <published>2026-12-02T19:40:55Z</published>
-    <updated>2026-12-03T08:29:45Z</updated>
-    <content type="html">&lt;p&gt;Spain’s far-right Vox party is facing opposition from the country’s main business association over its proposed mass deportation plans, with the lobby chief arguing that immigration is vital for easing labor shortages. The political developments have raised concerns among migrants in Spain regarding their right to remain in the country and the future of their children.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/2/as-spains-far-right-eyes-power-millions-of-migrants-fear-for-their-future?traffic_source=rss"&gt;As Spain’s far right eyes power, millions of migrants fear for their future&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/02/spain-vox-pushback-business-lobby-mass-deportation-plans"&gt;Spain’s far-right Vox faces business lobby pushback over mass deportation plans&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/opinions/2026/12/3/spains-far-right-turn-is-about-more-than-politics?traffic_source=rss"&gt;Spain’s far-right turn is about more than politics&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
