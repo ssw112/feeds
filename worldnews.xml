@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-07T08:34:58Z</updated>
+  <updated>2026-12-07T08:52:25Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>Israeli ultra-Orthodox leaders meet Eisenkot for coalition talks before Sunday deadline</title>
+    <id>urn:newsdigest:5c144283706283d48834caf173be3582e0187f44</id>
+    <link href="https://www.theguardian.com/world/2026/dec/06/israeli-ultra-orthodox-leaders-meet-eisenkot-for-coalition-talks-before-sunday-deadline" rel="alternate" />
+    <published>2026-12-07T08:52:25Z</published>
+    <updated>2026-12-07T08:52:25Z</updated>
+    <content type="html">&lt;p&gt;Israeli ultra‑Orthodox leaders met with opposition figure Gadi Eisenkot to discuss a possible coalition before a Sunday deadline. The meeting took place in Israel, with Prime Minister Benjamin Netanyahu publicly accusing Eisenkot of treason for proposing a minority government. The talks come amid Netanyahu’s efforts to maintain power.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/06/israeli-ultra-orthodox-leaders-meet-eisenkot-for-coalition-talks-before-sunday-deadline"&gt;Israeli ultra-Orthodox leaders meet Eisenkot for coalition talks before Sunday deadline&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/06/gadi-eisenkot-uphill-battle-reset-israel-relationship-us"&gt;Gadi Eisenkot faces uphill battle to reset Israel’s damaged relationship with US&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/video/20261207-irresponsible-rhetoric-netanyahu-accuses-eisenkot-of-treason-for-proposing-a-minority-government"&gt;&amp;#x27;irresponsible rhetoric: Netanyahu accuses Eisenkot of treason for proposing a minority government&amp;#x27;&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Search for missing Malaysia Airlines Flight MH370 resumes</title>
     <id>urn:newsdigest:5686155f82e2c4f1ecf5237fe929e807f6a20979</id>
@@ -52,8 +60,8 @@
     <id>urn:newsdigest:59972769c6dc867e7dd884d29bdac6b5a8da23b0</id>
     <link href="https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98?traffic_source=rss" rel="alternate" />
     <published>2026-12-07T07:04:11Z</published>
-    <updated>2026-12-07T07:04:11Z</updated>
-    <content type="html">&lt;p&gt;Gunmen carried out simultaneous attacks in north‑central Nigeria, killing at least 72 people. The death toll has risen to 98 according to a community leader who reports additional bodies found in other locations. The attacks occurred in the region’s villages.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98?traffic_source=rss"&gt;Death toll in central Nigeria village attacks rises to 98&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://apnews.com/article/nigeria-violence-armed-groups-attacks-plateau-a27bd454afce7a198d914b284e4707c0?taid=6b154c1043fcfc0001f44b07&amp;amp;utm_campaign=TrueAnthem&amp;amp;utm_medium=AP&amp;amp;utm_source=Twitter"&gt;At least 72 people killed by gunmen in simultaneous attacks in north-central Nigeria.&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1yeh96v/"&gt;105 points, 5 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1yeh96v"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
+    <updated>2026-12-07T08:52:25Z</updated>
+    <content type="html">&lt;p&gt;Gunmen carried out simultaneous attacks in north‑central Nigeria, killing at least 72 people. The death toll has risen to 98 according to a community leader who reports additional bodies found in other locations. The attacks occurred in the region’s villages.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/7/death-toll-in-central-nigeria-village-attacks-rises-to-98?traffic_source=rss"&gt;Death toll in central Nigeria village attacks rises to 98&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://apnews.com/article/nigeria-violence-armed-groups-attacks-plateau-a27bd454afce7a198d914b284e4707c0?taid=6b154c1043fcfc0001f44b07&amp;amp;utm_campaign=TrueAnthem&amp;amp;utm_medium=AP&amp;amp;utm_source=Twitter"&gt;At least 72 people killed by gunmen in simultaneous attacks in north-central Nigeria.&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1yeh96v/"&gt;217 points, 21 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1yeh96v"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Massive car bomb used in Pakistani mining camp attack, officials say</title>
@@ -1598,13 +1606,5 @@
     <published>2026-12-02T07:00:39Z</published>
     <updated>2026-12-02T17:38:42Z</updated>
     <content type="html">&lt;p&gt;Hezbollah supporters in Beirut blocked roads and set tyres on fire after Lebanon’s cabinet referred the seizure of Hezbollah explosives to a special judicial body. The protests erupted in response to the court referral. The demonstrators were concentrated around Beirut.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/1/protests-erupt-as-lebanon-refers-hezbollah-case-to-judicial-council?traffic_source=rss"&gt;Protests erupt as Lebanon refers Hezbollah case to Judicial Council&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/video/newsfeed/2026/12/1/protests-erupt-in-beirut-over-hezbollah-explosives-case?traffic_source=rss"&gt;Protests erupt in Beirut over Hezbollah explosives case&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/middle-east/20261201-lebanon-hezbollah-explosives-beirut-protests"&gt;Hezbollah supporters take to Beirut streets over explosives court referral&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/video/20261202-lebanon-hezbollah-supporters-take-to-streets-over-arms-court-referral"&gt;Lebanon: Hezbollah supporters take to streets over arms court referral&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/features/2026/12/2/pressure-on-hezbollah-as-beirut-refers-explosives-case-to-judicial-council?traffic_source=rss"&gt;Pressure on Hezbollah as Beirut refers explosives case to Judicial Council&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/video/20261202-lebanon-govt-hardens-stance-on-hezbollah-despite-street-protests"&gt;Lebanon govt hardens stance on Hezbollah despite street protests&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://www.dw.com/en/lebanon-hezbollah-protesters-block-roads-over-weapons-case/a-80112514"&gt;Lebanon: Hezbollah protesters block roads over weapons case&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1yansuz/"&gt;136 points, 10 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1yansuz"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>FAA chief tells US lawmakers ground stop caused by bad installation</title>
-    <id>urn:newsdigest:026ab0d5ca30133054346d55021474e369264908</id>
-    <link href="https://www.aljazeera.com/news/2026/12/1/faa-chief-tells-us-lawmakers-ground-stop-caused-by-bad-installation?traffic_source=rss" rel="alternate" />
-    <published>2026-12-02T07:00:39Z</published>
-    <updated>2026-12-02T07:00:39Z</updated>
-    <content type="html">&lt;p&gt;The head of the Federal Aviation Administration told U.S. lawmakers that a nationwide ground stop of flights last month was caused by a faulty installation. Reports differ on whether the error involved a new router or a fiber optic line.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/1/faa-chief-tells-us-lawmakers-ground-stop-caused-by-bad-installation?traffic_source=rss"&gt;FAA chief tells US lawmakers ground stop caused by bad installation&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/us-news/2026/dec/01/flights-ground-stop-router-faa"&gt;Faulty router caused rare nationwide ground stop of US flights, FAA chief says&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
