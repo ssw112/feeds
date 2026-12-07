@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-07T07:59:23Z</updated>
+  <updated>2026-12-07T08:34:58Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>Search for missing Malaysia Airlines Flight MH370 resumes</title>
+    <id>urn:newsdigest:5686155f82e2c4f1ecf5237fe929e807f6a20979</id>
+    <link href="https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes?traffic_source=rss" rel="alternate" />
+    <published>2026-12-07T08:34:58Z</published>
+    <updated>2026-12-07T08:34:58Z</updated>
+    <content type="html">&lt;p&gt;Malaysia&amp;#x27;s transport ministry announced the resumption of the search for missing Malaysia Airlines Flight MH370 in the Southern Indian Ocean. The search operations will be conducted intermittently over a cumulative period of 60 days.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/7/search-for-missing-malaysia-airlines-flight-mh370-resumes?traffic_source=rss"&gt;Search for missing Malaysia Airlines Flight MH370 resumes&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/asia-pacific/20261207-malaysia-resumes-search-for-missing-flight-mh370-in-a-bid-to-provide-closure-to-families"&gt;Malaysia resumes search for missing flight MH370 in a bid to provide ‘closure’ to families&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Twenty-five years of repression through the lens of exile</title>
     <id>urn:newsdigest:32f786456bd3987c65895260a99e5dab09f5816f</id>
@@ -1598,13 +1606,5 @@
     <published>2026-12-02T07:00:39Z</published>
     <updated>2026-12-02T07:00:39Z</updated>
     <content type="html">&lt;p&gt;The head of the Federal Aviation Administration told U.S. lawmakers that a nationwide ground stop of flights last month was caused by a faulty installation. Reports differ on whether the error involved a new router or a fiber optic line.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/1/faa-chief-tells-us-lawmakers-ground-stop-caused-by-bad-installation?traffic_source=rss"&gt;FAA chief tells US lawmakers ground stop caused by bad installation&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/us-news/2026/dec/01/flights-ground-stop-router-faa"&gt;Faulty router caused rare nationwide ground stop of US flights, FAA chief says&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>Heavy rain pummels California in US as millions face flood risk</title>
-    <id>urn:newsdigest:8d19604c881dac0ce3044b16305a80f89703af00</id>
-    <link href="https://www.aljazeera.com/video/newsfeed/2026/12/1/heavy-rain-pummels-california-in-us-as-millions-face-flood-risk?traffic_source=rss" rel="alternate" />
-    <published>2026-12-02T07:00:39Z</published>
-    <updated>2026-12-02T15:32:27Z</updated>
-    <content type="html">&lt;p&gt;A storm caused flash floods and landslides in Southern California, stranding motorists and leaving one person missing and presumed dead. Tens of thousands of unhoused people, including 49,000 living in tents and encampments in Los Angeles, are in the storm’s path, and advocates have urged county officials to increase protections.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/video/newsfeed/2026/12/1/heavy-rain-pummels-california-in-us-as-millions-face-flood-risk?traffic_source=rss"&gt;Heavy rain pummels California in US as millions face flood risk&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/us-news/2026/dec/01/los-angeles-storm-california-unhoused"&gt;Storm battering Los Angeles threatens tens of thousands of unhoused people&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/americas/20261201-california-storm-prompts-emergency-rescues-flooding-intensifies"&gt;California storm prompts emergency rescues as flooding intensifies&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/video/newsfeed/2026/12/2/deadly-floods-across-southern-california-and-northern-mexico?traffic_source=rss"&gt;Deadly floods across southern California and northern Mexico&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/us-news/2026/dec/02/los-angeles-storm-flooding-damage"&gt;Monster rainstorm leaves Los Angeles assessing damage after trail of flooding&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/video/20261202-massive-southern-california-storm-unleashes-mudslides-and-widespread-flooding"&gt;Massive Southern California storm unleashes mudslides and widespread flooding&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
