@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-08T20:46:06Z</updated>
+  <updated>2026-12-08T21:20:31Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>French PM forces social security bill through parliament without vote</title>
+    <id>urn:newsdigest:3c9fe06cb1a306a6602b00c572f4f4f818cc594a</id>
+    <link href="https://www.france24.com/en/france/20261208-french-pm-forces-social-security-bill-through-parliament-without-vote" rel="alternate" />
+    <published>2026-12-08T21:20:31Z</published>
+    <updated>2026-12-08T21:20:31Z</updated>
+    <content type="html">&lt;p&gt;French Prime Minister Sébastien Lecornu used a special constitutional power to force the 2027 social‑security bill through the lower house of parliament without a vote. The action is the first of several budget measures the government intends to push through before the end of the year.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/france/20261208-french-pm-forces-social-security-bill-through-parliament-without-vote"&gt;French PM forces social security bill through parliament without vote&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/video/20261208-france-may-force-budget-through-after-pension-concession-to-the-far-right"&gt;France may force budget through after pension concession to the far right&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/video/20261208-french-pm-forces-social-security-bill-through-parliament"&gt;French PM forces social security bill through parliament&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/8/french-government-faces-no-confidence-vote-over-budget-provision?traffic_source=rss"&gt;French government faces no-confidence vote over budget provision&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Thousands of Syrians rally in streets to celebrate two years since fall of Assad</title>
     <id>urn:newsdigest:ab0e4297723693d2b339d339d13a1eae1a66975d</id>
@@ -1598,13 +1606,5 @@
     <published>2026-12-03T21:21:36Z</published>
     <updated>2026-12-03T21:21:36Z</updated>
     <content type="html">&lt;p&gt;US President Donald Trump denied a report that he was considering replacing Defense Secretary Pete Hegseth, calling it &amp;quot;false and completely without merit&amp;quot; and saying he is &amp;quot;very happy&amp;quot; with him. Hegseth, who heads the Pentagon, faces mounting scrutiny.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/3/trump-denies-planning-to-fire-smart-and-tough-defence-secretary-hegseth?traffic_source=rss"&gt;Trump denies planning to fire ‘smart’ and ‘tough’ defence secretary Hegseth&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/us-news/2026/dec/03/trump-pete-hegseth-replacement-rumors"&gt;Trump denies ‘false’ report he wants to replace Hegseth as US defense secretary&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>Swiss police appeal for help to solve mystery of body trapped in glacier for 70 years</title>
-    <id>urn:newsdigest:4065a4e8320846f39a7c79f45a594d150b13d82a</id>
-    <link href="https://www.theguardian.com/world/2026/dec/03/swiss-body-found-hufi-glacier-switzerland-police-appeal" rel="alternate" />
-    <published>2026-12-03T21:04:20Z</published>
-    <updated>2026-12-04T03:11:24Z</updated>
-    <content type="html">&lt;p&gt;Swiss police have appealed for help to identify a man&amp;#x27;s body that was trapped in a glacier for more than 70 years. The body was recovered in Switzerland, and coins found on it suggest the man died between 1925 and the 1950s. The police have not yet identified the individual.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/03/swiss-body-found-hufi-glacier-switzerland-police-appeal"&gt;Swiss police appeal for help to solve mystery of body trapped in glacier for 70 years&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1yc557c/"&gt;111 points, 12 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1yc557c"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
   </entry>
 </feed>
