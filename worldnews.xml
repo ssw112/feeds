@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-09T11:59:02Z</updated>
+  <updated>2026-12-09T12:16:18Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>Deadly attacks on journalists fall globally as France sees surges in violence, RSF says</title>
+    <id>urn:newsdigest:2e495cd32089407aa5a8402a48cdc744e2f84e81</id>
+    <link href="https://www.france24.com/en/france/20261209-deadly-attacks-on-journalists-fall-globally-as-france-sees-surges-in-violence-rsf-says" rel="alternate" />
+    <published>2026-12-09T12:16:18Z</published>
+    <updated>2026-12-09T12:16:18Z</updated>
+    <content type="html">&lt;p&gt;Reporters Without Borders (RSF) announced that 35 journalists were killed worldwide in 2026, the lowest number in two decades. The organization noted that the decline masks rising risks, citing a significant number of deaths in Gaza in recent years. The data was released by RSF, a Paris‑based press‑freedom NGO.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/france/20261209-deadly-attacks-on-journalists-fall-globally-as-france-sees-surges-in-violence-rsf-says"&gt;Deadly attacks on journalists fall globally as France sees surges in violence, RSF says&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/9/number-of-journalists-killed-worldwide-falls-but-progress-deceptive-rsf?traffic_source=rss"&gt;RSF warns 20-year low in journalist deaths hides growing global risks&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Elephants deployed as part of massive hunt for man-eating tiger that escaped zoo in India</title>
     <id>urn:newsdigest:7bca490e229b883ddf6be55a90a8ac279bcfa526</id>
@@ -277,7 +285,7 @@
     <link href="https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675?maca=en-rss-en-world-4025-rdf" rel="alternate" />
     <published>2026-12-08T18:24:18Z</published>
     <updated>2026-12-09T07:15:34Z</updated>
-    <content type="html">&lt;p&gt;Pakistan stated that it killed dozens of militants in an overnight strike in Afghanistan&amp;#x27;s Nimroz province following a terrorist attack on a mine project. The reports differ on whether the preceding attack occurred at home or specifically at the mine project.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;DW: &lt;a href="https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675?maca=en-rss-en-world-4025-rdf"&gt;Pakistan attacks Afghan site after terror attack on mine project&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://www.reuters.com/world/asia-pacific/pakistani-airstrikes-kill-least-3-security-personnel-afganistans-nimroz-province-2026-12-08/"&gt;Pakistan says it killed dozens in Afghanistan after Barrick mine attack&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1yfvsae/"&gt;599 points, 61 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1yfvsae"&gt;archive&lt;/a&gt;) | also: &lt;a href="https://www.reddit.com/r/worldnews/comments/1yg29nx/"&gt;16 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1yg29nx"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
+    <content type="html">&lt;p&gt;Pakistan stated that it killed dozens of militants in an overnight strike in Afghanistan&amp;#x27;s Nimroz province following a terrorist attack on a mine project. The reports differ on whether the preceding attack occurred at home or specifically at the mine project.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;DW: &lt;a href="https://www.dw.com/en/pakistan-attacks-afghan-site-after-terror-attack-on-mine-project/a-80166675?maca=en-rss-en-world-4025-rdf"&gt;Pakistan attacks Afghan site after terror attack on mine project&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://www.reuters.com/world/asia-pacific/pakistani-airstrikes-kill-least-3-security-personnel-afganistans-nimroz-province-2026-12-08/"&gt;Pakistan says it killed dozens in Afghanistan after Barrick mine attack&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1yfvsae/"&gt;662 points, 61 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1yfvsae"&gt;archive&lt;/a&gt;) | also: &lt;a href="https://www.reddit.com/r/worldnews/comments/1yg29nx/"&gt;16 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1yg29nx"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Gadi Eisenkot’s poisoned chalice</title>
@@ -396,8 +404,8 @@
     <id>urn:newsdigest:4db1eb09bd9ab473d67220d9cca5452d0ca160d5</id>
     <link href="https://www.theguardian.com/business/2026/dec/08/grid-operator-neso-power-supply-alert-great-britain" rel="alternate" />
     <published>2026-12-08T13:15:18Z</published>
-    <updated>2026-12-09T02:34:02Z</updated>
-    <content type="html">&lt;p&gt;Great Britain&amp;#x27;s grid operator issued a power supply alert for the second consecutive day on Tuesday, calling on generators to make more capacity available. This marks the sixth such warning issued by the operator in a fortnight.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/business/2026/dec/08/grid-operator-neso-power-supply-alert-great-britain"&gt;Grid operator issues power supply alert in Great Britain for second day in a row&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1yfvp1m/"&gt;49 points, 42 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1yfvp1m"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
+    <updated>2026-12-09T12:16:18Z</updated>
+    <content type="html">&lt;p&gt;Great Britain&amp;#x27;s grid operator issued a power supply alert for the second consecutive day on Tuesday, calling on generators to make more capacity available. This marks the sixth such warning issued by the operator in a fortnight.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/business/2026/dec/08/grid-operator-neso-power-supply-alert-great-britain"&gt;Grid operator issues power supply alert in Great Britain for second day in a row&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1yfvp1m/"&gt;53 points, 44 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1yfvp1m"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>Hegseth v the facts: US Navy confirms 14 suicides, 124 attempts by sailors</title>
@@ -1598,13 +1606,5 @@
     <published>2026-12-04T13:08:33Z</published>
     <updated>2026-12-04T21:56:26Z</updated>
     <content type="html">&lt;p&gt;The global count of billionaires exceeded 3,000 for the first time, according to a wealth report released by UBS, a Swiss banking group. The report states that the billionaires together hold nearly $20 trillion in assets.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/economy/2026/12/4/global-number-of-billionaires-passes-3000-for-first-time-swiss-bank-says?traffic_source=rss"&gt;Global number of billionaires passes 3,000 for first time, Swiss bank finds&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://www.bbc.com/news/articles/cm742wxl49p1o"&gt;Number of billionaires hits record high, banking giant says&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1ycijin/"&gt;785 points, 202 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1ycijin"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Riots linked to Papua independence movement kill at least 62 in Indonesia</title>
-    <id>urn:newsdigest:6bf2ffe84ec9997f589dca307a41c437c01f35bb</id>
-    <link href="https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia" rel="alternate" />
-    <published>2026-12-04T12:49:55Z</published>
-    <updated>2026-12-08T00:12:36Z</updated>
-    <content type="html">&lt;p&gt;Police say 69 people injured during violence that erupted after anniversary of Papua’s independence declaration Clashes linked to the independence ambitions of Indonesia’s easternmost Papua island killed at least 62 people over two days this week, national police have said.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/04/riots-papua-independence-movement-indonesia"&gt;Riots linked to Papua independence movement kill at least 62 in Indonesia&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/4/indonesian-police-report-at-least-62-people-killed-in-papua-unrest?traffic_source=rss"&gt;Indonesian police report at least 62 people killed in Papua unrest&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/asia-pacific/20261204-dozens-killed-and-thousands-displaced-as-riots-sweep-indonesia-s-papua-region"&gt;Dozens killed and thousands displaced as riots sweep Indonesia&amp;#x27;s Papua region&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://www.aljazeera.com/amp/news/2026/12/2/17-killed-in-indonesias-papua-region-in-independence-anniversary-unrest"&gt;Indonesian police report at least 62 people killed in Papua unrest&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1yci66d/"&gt;46 points, 2 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1yci66d"&gt;archive&lt;/a&gt;) | also: &lt;a href="https://www.reddit.com/r/worldnews/comments/1yffdy6/"&gt;2 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1yffdy6"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
   </entry>
 </feed>
