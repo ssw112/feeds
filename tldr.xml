@@ -6,6 +6,18 @@
     <description>100-word TLDR + 20-word verification of saved YouTube videos.</description>
     <language>en</language>
     <item>
+      <title>Anthropic Didn't Just Break Encryption. It Broke Something Worse.</title>
+      <link>https://dataval.tplinkdns.com/tldr/wrSRYBGGgaU</link>
+      <guid isPermaLink="false">yt-tldr-1796803322</guid>
+      <pubDate>Wed, 09 Dec 2026 08:02:02 GMT</pubDate>
+      <description>&lt;div&gt;
+&lt;h2&gt;[TECH] Anthropic AI Lab Cryptography Disclosures Trigger Internet Security Overhaul&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;TLDR:&lt;/strong&gt; The video explains that AI labs Anthropic and OpenAI discovered vulnerabilities in widely used classical cryptography standards, specifically the P-256 elliptic curve. While not an immediate public threat, these hidden flaws compromise the digital signatures and trust models that secure websites and software updates. Consequently, major tech companies and governments are rushing accelerated timelines to migrate infrastructure to stronger curves or post-quantum standards by 2027, warning that forged authentication signatures pose a much greater risk than decrypted data.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Verification:&lt;/strong&gt; Plausible and supported by public tech advisories, though specific attack methods remain classified by AI labs and the NSA.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=wrSRYBGGgaU" target="_blank"&gt;🎥 Watch on YouTube&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;&lt;hr/&gt;&lt;p style="font-size:11px;color:#888;text-align:right;"&gt;&lt;em&gt;⚡ Summarized by Gateway/ytfeed-summarizer • Input: 6,691 tokens • Output: 200 tokens&lt;/em&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>We Investigated How Terror Groups Use A.I. It’s Worse Than We Thought.</title>
       <link>https://dataval.tplinkdns.com/tldr/qg422_64apg</link>
       <guid isPermaLink="false">yt-tldr-1796745273</guid>
