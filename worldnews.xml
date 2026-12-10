@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-10T19:56:22Z</updated>
+  <updated>2026-12-10T20:13:59Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>Trump says US will extend trade truce with China</title>
+    <id>urn:newsdigest:a0cf569da33a7a039a0cdbb8b7521208c5cd9eb3</id>
+    <link href="https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china?traffic_source=rss" rel="alternate" />
+    <published>2026-12-10T20:13:59Z</published>
+    <updated>2026-12-10T20:13:59Z</updated>
+    <content type="html">&lt;p&gt;President Donald Trump announced that the United States and China will extend a trade truce that was scheduled to expire on January 10. The reports agree that the agreement was set to end on that date.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/10/trump-says-us-will-extend-trade-truce-with-china?traffic_source=rss"&gt;Trump says US will extend trade truce with China&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://apnews.com/article/trump-xi-china-trade-truce-c394aae6a241168badf116362542fccc"&gt;Trump says US and China will extend trade truce set to expire Jan. 10&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1yhkn27/"&gt;7 points, 7 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1yhkn27"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>What’s the impact of renewed violence in Somalia?</title>
     <id>urn:newsdigest:218ad3d780d223887c03728d49421e434e7e825a</id>
@@ -1598,13 +1606,5 @@
     <published>2026-12-06T09:56:10Z</published>
     <updated>2026-12-06T09:56:10Z</updated>
     <content type="html">&lt;p&gt;Anthropic and OpenAI announced that they are accelerating the implementation of safeguards on their AI models after discovering weaknesses in their encryption systems. The companies said the upgrades aim to prevent the models from being used to attack cryptographic systems. The changes will affect both commercially available and internal AI models.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/us-news/2026/dec/05/anthropic-openai-encryption-safeguards"&gt;Anthropic and OpenAI say they are speeding up implementation of AI safeguards&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/6/openai-anthropic-say-speeding-up-efforts-to-upgrade-encryption-systems?traffic_source=rss"&gt;OpenAI, Anthropic say speeding up efforts to upgrade encryption systems&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief</title>
-    <id>urn:newsdigest:0cc17560669c7f286491fb25990d1e103c9f0b3e</id>
-    <link href="https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief" rel="alternate" />
-    <published>2026-12-06T09:21:51Z</published>
-    <updated>2026-12-07T07:42:08Z</updated>
-    <content type="html">&lt;p&gt;CIA director John Ratcliffe said Russia is unlikely to consider a diplomatic end to the Ukraine war until at least next spring, noting that Putin may be forced to negotiate as more Russians see Ukraine’s longer‑range strikes hitting targets in Moscow and St Petersburg.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/06/putin-unlikely-to-consider-ukraine-peace-deal-until-at-least-end-of-winter-says-cia-chief"&gt;Putin unlikely to consider Ukraine peace deal until at least end of winter, says CIA chief&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://edition.cnn.com/2026/12/06/europe/putin-misled-cia-director-says-intl"&gt;Putin misled about battlefield situation, says CIA director&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://dotmil.eu/posts/441806a-ukraine-war-peace-negotiations/"&gt;US intelligence expects Putin to resist Ukraine peace talks until spring 2027&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://www.reuters.com/world/europe/russia-unlikely-weigh-deal-end-ukraine-war-until-spring-cia-chief-says-2026-12-06/"&gt;Russia is unlikely to consider a diplomatic end to the Ukraine war until at least next spring but Putin may be forced to the negotiating table as more Russians see ​Ukraine&amp;#x27;s longer-range strikes hitting targets in Moscow and St Petersburg, says CIA chief Ratcliffe&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://apnews.com/article/john-ratcliffe-cia-interview-trump-putin-iran-c94182c9d487e53d61d7f8af4516e247"&gt;CIA chief says Russia won&amp;#x27;t end Ukraine war this winter, touts Trump’s ‘strategic patience’ on Iran&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://www.theguardian.com/world/2026/dec/07/ukraine-war-briefing-kyiv-and-moscow-in-strategic-stalemate-but-putin-poised-to-fight-through-winter-says-cia-chief"&gt;Ukraine war briefing: Kyiv and Moscow in ‘strategic stalemate’ but Putin poised to fight through winter, says CIA chief&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://kyivindependent.com/putin-could-turn-to-diplomacy-if-russias-winter-offensive-fails-cia-director-says/"&gt;Putin could turn to diplomacy if Russia&amp;#x27;s winter offensive fails, CIA director says&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1yeii8r/"&gt;2722 points, 248 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1yeii8r"&gt;archive&lt;/a&gt;) | also: &lt;a href="https://www.reddit.com/r/worldnews/comments/1ye94y7/"&gt;112 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1ye94y7"&gt;archive&lt;/a&gt;), &lt;a href="https://www.reddit.com/r/worldnews/comments/1ye0jlu/"&gt;36 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1ye0jlu"&gt;archive&lt;/a&gt;), &lt;a href="https://www.reddit.com/r/worldnews/comments/1ye46jf/"&gt;28 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1ye46jf"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
   </entry>
 </feed>
