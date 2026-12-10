@@ -6,6 +6,19 @@
     <description>100-word TLDR + 20-word verification of saved YouTube videos.</description>
     <language>en</language>
     <item>
+      <title>This Free AI Just Made AI Subscriptions Look Ridiculous</title>
+      <link>https://dataval.tplinkdns.com/tldr/9cAkSBXcPUk</link>
+      <guid isPermaLink="false">yt-tldr-1796890255</guid>
+      <pubDate>Thu, 10 Dec 2026 08:10:55 GMT</pubDate>
+      <description>&lt;div&gt;
+&lt;h2&gt;[AI] Qwen 4's n-gram architecture enables free, high-performance local AI&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;TLDR:&lt;/strong&gt; The video explains that Qwen 4, a 35-billion parameter open-weights model, uses a novel n-gram embedding layer to store common phrases in cheap lookup memory. This architectural choice allows the model to fit within 24GB of GPU memory by offloading the large lookup table to disk, making it runnable on consumer hardware like MacBook Airs. Despite its smaller size, the model performs competitively with systems three to four times larger, excelling in coding and web design tasks while maintaining low hallucination rates. Released under the permissive Apache 2.0 license, it allows unrestricted commercial use and fine-tuning. The video argues this shift makes paid AI subscriptions less necessary for many users, as high-quality intelligence is now accessible for free on local devices, though it remains below frontier-level capabilities.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Verification:&lt;/strong&gt; Technical claims about architecture and licensing are specific; performance comparisons are anecdotal but plausible.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Action:&lt;/strong&gt; Test Qwen 4 via a cloud provider like Lambda for a few dollars to verify performance before buying hardware.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=9cAkSBXcPUk" target="_blank"&gt;🎥 Watch on YouTube&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;&lt;hr/&gt;&lt;p style="font-size:11px;color:#888;text-align:right;"&gt;&lt;em&gt;⚡ Summarized by Gateway/ytfeed-summarizer • Input: 1,769 tokens • Output: 308 tokens&lt;/em&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Anthropic Didn't Just Break Encryption. It Broke Something Worse.</title>
       <link>https://dataval.tplinkdns.com/tldr/wrSRYBGGgaU</link>
       <guid isPermaLink="false">yt-tldr-1796803322</guid>
