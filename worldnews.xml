@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-12T18:05:38Z</updated>
+  <updated>2026-12-12T18:23:04Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>Gaza doctors save baby from womb of mother killed in Israeli strike</title>
+    <id>urn:newsdigest:62c77e65400c7d2ff3247d71b3a8db3d99c6d6ff</id>
+    <link href="https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike" rel="alternate" />
+    <published>2026-12-12T18:23:04Z</published>
+    <updated>2026-12-12T18:23:04Z</updated>
+    <content type="html">&lt;p&gt;An Israeli airstrike in Gaza killed a pregnant woman and her husband. Doctors at a hospital in southern Gaza performed an emergency caesarean section, delivering the baby alive.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/middle-east/20261212-gaza-doctors-say-saved-baby-from-womb-of-mother-killed-in-israeli-strike"&gt;Gaza doctors save baby from womb of mother killed in Israeli strike&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/video/newsfeed/2026/12/12/gaza-doctors-deliver-baby-after-israeli-strike-kills-pregnant-mother?traffic_source=rss"&gt;Gaza doctors deliver baby after Israeli strike kills pregnant mother&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/12/gaza-baby-saved-by-c-section-after-israeli-airstrike-kills-mother"&gt;Gaza baby saved by C-section after Israeli airstrike kills mother&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://www.bbc.com/news/articles/c6y4jkvm2lkvo"&gt;Gaza doctors save baby delivered from mother killed in Israeli air strike&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://www.reuters.com/world/middle-east/gazan-infant-delivered-by-c-section-after-israeli-strike-kills-mother-medics-say-2026-12-12/"&gt;Gazan infant delivered by C-section after Israeli strike kills mother, medics say&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1yj60vl/"&gt;0 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1yj60vl"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Judge declines to release 15-year-old girl involved in fatal subway attack of Jacky Jie Cai Liang</title>
     <id>urn:newsdigest:1ea93a8fbff99ee7a2874b5844d8e577b68c92b3</id>
@@ -1598,13 +1606,5 @@
     <published>2026-12-08T08:12:24Z</published>
     <updated>2026-12-08T08:12:24Z</updated>
     <content type="html">&lt;p&gt;Gunmen attacked a hospital in Bolivia in an attempt to free a suspected Brazilian crime boss. The raid involved about 32 gunmen and was repelled by Bolivian police, with two security guards injured.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/video/newsfeed/2026/12/8/gunmen-storm-hospital-in-bid-to-free-suspected-brazilian-crime-boss?traffic_source=rss"&gt;Gunmen storm hospital in bid to free suspected Brazilian crime boss&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://www.afp.com/en/gunmen-attack-bolivia-clinic-failed-bid-free-brazil-crime-boss"&gt;Gunmen attack Bolivian hospital in failed bid to free Braziliam crime boss&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1yff7ea/"&gt;30 points, 0 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1yff7ea"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Syria 2 years after Assad's ouster: Progress, but obstacles remain</title>
-    <id>urn:newsdigest:a496ff2855161c7ac5cd34b874b196c6cf8dd2c6</id>
-    <link href="https://www.dw.com/en/syria-2-years-after-assad-s-ouster-progress-but-obstacles-remain/a-80143413?maca=en-rss-en-world-4025-rdf" rel="alternate" />
-    <published>2026-12-08T07:36:18Z</published>
-    <updated>2026-12-08T07:36:18Z</updated>
-    <content type="html">&lt;p&gt;Two years after the fall of Bashar al‑Assad, Syria’s new leadership has gained international recognition and is receiving reconstruction aid. The country is working to rebuild, but the process is hampered by a shortage of public funds and other obstacles.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;DW: &lt;a href="https://www.dw.com/en/syria-2-years-after-assad-s-ouster-progress-but-obstacles-remain/a-80143413?maca=en-rss-en-world-4025-rdf"&gt;Syria 2 years after Assad&amp;#x27;s ouster: Progress, but obstacles remain&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/middle-east/20261208-two-years-after-assad-fall-syrians-face-rebuilding-challenges"&gt;Two years after Assad’s fall, Syrians face rebuilding challenges&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
