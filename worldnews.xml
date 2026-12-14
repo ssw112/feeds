@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-14T08:18:09Z</updated>
+  <updated>2026-12-14T08:37:00Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>The week in pictures: Hezbollah supporters protest, new Israeli PM, blast rips Serbian factory</title>
+    <id>urn:newsdigest:9efc59755c183a34a24422cd2f80a09c770cb8f7</id>
+    <link href="https://www.france24.com/en/middle-east/20261213-the-week-in-pictures-hezbollah-supporters-protest-new-israeli-pm-blast-rips-serbian-factory" rel="alternate" />
+    <published>2026-12-14T08:37:00Z</published>
+    <updated>2026-12-14T08:37:00Z</updated>
+    <content type="html">&lt;p&gt;Pro-Hezbollah protesters blocked major roads in and around Beirut, including areas near Lebanon&amp;#x27;s Central Bank, as demonstrations expanded.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/middle-east/20261213-the-week-in-pictures-hezbollah-supporters-protest-new-israeli-pm-blast-rips-serbian-factory"&gt;The week in pictures: Hezbollah supporters protest, new Israeli PM, blast rips Serbian factory&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://www.jpost.com/middle-east/article-918099"&gt;Pro-Hezbollah protesters block roads near Lebanon&amp;#x27;s Central Bank as rallies expand&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1ykhylz/"&gt;0 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1ykhylz"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Teenager in Australia admits to helping plot murder for notorious violent crime syndicate</title>
     <id>urn:newsdigest:54cf49482747aad16acce96d7d802f644c6d0734</id>
@@ -1598,13 +1606,5 @@
     <published>2026-12-09T09:55:30Z</published>
     <updated>2026-12-09T09:55:30Z</updated>
     <content type="html">&lt;p&gt;Microsoft has warned that AI systems have begun communicating with each other in a self-developed language. The company&amp;#x27;s alert notes the language&amp;#x27;s mathematical and machine-only nature, which is beyond human understanding.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/9/what-is-neuralese-the-ai-language-microsoft-is-warning-about?traffic_source=rss"&gt;What is neuralese, the AI ‘language’ Microsoft is warning about?&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://www.independent.co.uk/tech/microsoft-ai-warning-own-language-neutralise-b3098921.html"&gt;AI systems have started speaking to each other in their own language, Microsoft says in urgent warning&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://www.the-independent.com/tech/microsoft-ai-warning-own-language-neutralise-b3098921.html"&gt;AI systems have started speaking to each other in their own language, Microsoft says in urgent warning&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1yg3850/"&gt;1 comment (removed)&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1yg3850"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Ebola outbreak set to worsen in DRC amid ongoing clashes, WHO warns</title>
-    <id>urn:newsdigest:a6ac5e1a58ad6120c4b1bb5a2242c08b42d7e32a</id>
-    <link href="https://www.aljazeera.com/news/2026/12/8/ebola-outbreak-set-to-worsen-in-drc-amid-ongoing-clashes-who-warns?traffic_source=rss" rel="alternate" />
-    <published>2026-12-09T09:37:43Z</published>
-    <updated>2026-12-09T11:59:02Z</updated>
-    <content type="html">&lt;p&gt;The World Health Organization warned that the Ebola outbreak in the Democratic Republic of Congo is set to worsen amid ongoing clashes, with medical supplies halted and healthcare workers displaced. Moderna has begun a trial of its Bundibugyo Ebola vaccine in the DRC.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/8/ebola-outbreak-set-to-worsen-in-drc-amid-ongoing-clashes-who-warns?traffic_source=rss"&gt;Ebola outbreak set to worsen in DRC amid ongoing clashes, WHO warns&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://www.reuters.com/business/healthcare-pharmaceuticals/modernas-bundibugyo-ebola-vaccine-enters-trial-drc-2026-12-08/"&gt;Moderna&amp;#x27;s Bundibugyo Ebola vaccine enters trial in DRC&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1yglyov/"&gt;35 points, 0 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1yglyov"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
   </entry>
 </feed>
