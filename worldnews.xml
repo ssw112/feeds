@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-14T09:47:16Z</updated>
+  <updated>2026-12-14T10:04:27Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>Serbian prosecutors probe deadly blast at explosives factory</title>
+    <id>urn:newsdigest:1481754891d0d15ef6e2494485f022c29ea75571</id>
+    <link href="https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-world-4025-rdf" rel="alternate" />
+    <published>2026-12-14T10:04:27Z</published>
+    <updated>2026-12-14T10:04:27Z</updated>
+    <content type="html">&lt;p&gt;At least 13 people died in explosions at the Prva Iskra explosives factory near Belgrade, Serbia, on Saturday. Serbian prosecutors have opened an investigation into the cause of the blast. The government has declared three days of national mourning for the victims.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;DW: &lt;a href="https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-world-4025-rdf"&gt;Serbian prosecutors probe deadly blast at explosives factory&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/13/prva-iskra-explosives-factory-blast-what-drives-serbias-arms-trade?traffic_source=rss"&gt;Prva Iskra explosives factory blast: What drives Serbia’s arms trade?&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Aston Martin ends F1 deal with Ondas, US drone maker with links to Israel</title>
     <id>urn:newsdigest:cc30a96f8c24746d35a5c8c65d956d5110ec10ec</id>
@@ -1598,13 +1606,5 @@
     <published>2026-12-09T10:12:59Z</published>
     <updated>2026-12-09T10:12:59Z</updated>
     <content type="html">&lt;p&gt;New York City Mayor Zohran Mamdani has unveiled a tax plan to increase levies on millionaires and businesses to fund public programmes. Meanwhile, in Israel, Gadi Eisenkot prepares to face a confidence vote in the Knesset on Thursday for his new government as he attempts to secure a coalition deal.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/economy/2026/12/8/nyc-mayor-zohran-mamdani-unveils-bold-tax-plan-to-fund-public-programmes?traffic_source=rss"&gt;NYC Mayor Zohran Mamdani unveils bold tax plan to fund public programmes&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/video/newsfeed/2026/12/9/mamdani-unveils-plan-to-tax-the-super-rich?traffic_source=rss"&gt;Mamdani unveils plan to tax the super rich&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/9/israels-knesset-to-hold-confidence-vote-on-new-eisenkot-government?traffic_source=rss"&gt;Israel’s Knesset to hold confidence vote on new Eisenkot government&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/video/20261209-israel-s-eisenkot-seeks-deal-with-ultra-orthodox-party-as-netanyahu-calls-for-protests"&gt;Israel&amp;#x27;s Eisenkot seeks deal with ultra-Orthodox party as Netanyahu calls for protests&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>Up to 44,000 students are at universities facing closure, spending watchdog warns</title>
-    <id>urn:newsdigest:93ba505558d23b494c62416be5e4db8632024ab5</id>
-    <link href="https://www.theguardian.com/education/2026/dec/09/thousands-of-students-at-universities-at-risk-of-closure-says-watchdog" rel="alternate" />
-    <published>2026-12-09T10:12:59Z</published>
-    <updated>2026-12-09T10:12:59Z</updated>
-    <content type="html">&lt;p&gt;Fifteen universities in England face the risk of closure within a year due to financial concerns, according to a report by the National Audit Office. Up to 44,000 students are enrolled at the affected institutions that are in danger of collapse. The watchdog has urged universities to be more transparent regarding their financial situations.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/education/2026/dec/09/thousands-of-students-at-universities-at-risk-of-closure-says-watchdog"&gt;Up to 44,000 students are at universities facing closure, spending watchdog warns&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://news.sky.com/story/dozens-of-universities-at-risk-of-closure-leaving-students-with-debts-and-no-qualifications-report-warns-13621765"&gt;Fifteen universities could close within a year&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1ygmhqv/"&gt;0 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1ygmhqv"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
   </entry>
 </feed>
