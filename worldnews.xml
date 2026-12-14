@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-14T19:52:31Z</updated>
+  <updated>2026-12-14T20:09:47Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20</title>
+    <id>urn:newsdigest:aec9c3bb678ce3e00824c12dab9592266525e8f2</id>
+    <link href="https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks" rel="alternate" />
+    <published>2026-12-14T20:09:47Z</published>
+    <updated>2026-12-14T20:09:47Z</updated>
+    <content type="html">&lt;p&gt;World leaders and artificial intelligence executives gathered in Miami for the G20 summit, where discussions focused on concerns over AI-supercharged cyber-attacks and the war in Ukraine. During the summit, leaders urged tech companies to address the risks of unchecked artificial intelligence, and Carney criticized Russian President Vladimir Putin while warning of an AI cyberattack crisis.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/us-news/2026/dec/13/ai-leaders-g20-meeting-miami-cyberattacks"&gt;AI giants urged to deliver cyber-attacks ‘solution’ as world leaders arrive for G20&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://globalnews.ca/video/12192120/carney-calls-out-putin-over-ukraine-war-warns-of-ai-cyberattack-crisis-in-remarks-at-g20-summit/"&gt;Carney calls out Putin over Ukraine war; warns of AI cyberattack ‘crisis’ in remarks at G20 summit | Watch News Videos Online&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1ykwku0/"&gt;0 comments (removed)&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1ykwku0"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Israel’s new government approves inquiry into 7 October 2023 attacks</title>
     <id>urn:newsdigest:87291c8ad6b9c1065ff9c19a47aa51e4f02cb61d</id>
@@ -20,8 +28,8 @@
     <id>urn:newsdigest:974718cfcd25daf5d81de4f0e8ba238287f45a2f</id>
     <link href="https://www.france24.com/en/europe/20261214-russia-pledges-three-holiday-ceasefires-in-ukraine" rel="alternate" />
     <published>2026-12-14T19:33:59Z</published>
-    <updated>2026-12-14T19:33:59Z</updated>
-    <content type="html">&lt;p&gt;Russia&amp;#x27;s armed forces on Monday announced three ceasefires in Ukraine for the Christmas and New Year holidays. The announcements follow US-backed pauses in hostilities, while peace efforts remain stalled.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/europe/20261214-russia-pledges-three-holiday-ceasefires-in-ukraine"&gt;Russia confirms three holiday ceasefires in Ukraine&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine?traffic_source=rss"&gt;Russia agrees additional holiday pause in hostilities against Ukraine&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://www.kyivpost.com/post/92929"&gt;Russia Announces 3 Holiday Ceasefires in Ukraine&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1yknoi5/"&gt;56 points, 40 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1yknoi5"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
+    <updated>2026-12-14T20:09:47Z</updated>
+    <content type="html">&lt;p&gt;Russia&amp;#x27;s armed forces on Monday announced three ceasefires in Ukraine for the Christmas and New Year holidays. The announcements follow US-backed pauses in hostilities, while peace efforts remain stalled.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/europe/20261214-russia-pledges-three-holiday-ceasefires-in-ukraine"&gt;Russia confirms three holiday ceasefires in Ukraine&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/14/russia-agrees-additional-holiday-pause-in-hostilities-against-ukraine?traffic_source=rss"&gt;Russia agrees additional holiday pause in hostilities against Ukraine&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://www.kyivpost.com/post/92929"&gt;Russia Announces 3 Holiday Ceasefires in Ukraine&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1yknoi5/"&gt;86 points, 52 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1yknoi5"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
   </entry>
   <entry>
     <title>🔴 EU slaps sanctions on Iranian cyber unit over European supermarket freezer attacks</title>
@@ -1598,13 +1606,5 @@
     <published>2026-12-09T15:28:57Z</published>
     <updated>2026-12-09T20:10:32Z</updated>
     <content type="html">&lt;p&gt;India has quarantined more than 400 people in southern India following a Nipah virus outbreak that caused at least four deaths. Health officials have intensified testing and sanitation efforts in the affected district.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/9/india-quarantines-over-400-people-after-nipah-outbreak-deaths?traffic_source=rss"&gt;India quarantines over 400 people after Nipah outbreak deaths&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/video/20261209-india-races-to-curb-nipah-virus-outbreak"&gt;India races to curb Nipah virus outbreak&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/9/nipah-virus-outbreak-kills-five-people-in-southern-india?traffic_source=rss"&gt;Nipah virus outbreak kills five people in southern India&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>Trump aide ‘emailed Fed officials urging them to cut interest rates’</title>
-    <id>urn:newsdigest:604c5251507f836f0a3cad01b43468cfc4951429</id>
-    <link href="https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp" rel="alternate" />
-    <published>2026-12-09T15:11:00Z</published>
-    <updated>2026-12-09T19:53:26Z</updated>
-    <content type="html">&lt;p&gt;An aide to Donald Trump emailed Federal Reserve officials in Washington urging them to cut interest rates ahead of the central bank&amp;#x27;s meeting. Reports disagree on the expected outcome of the vote, with one source stating a rate rise is expected and another noting an expectation for the federal funds rate to increase by 25 basis points.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/business/2026/dec/09/trump-aide-emailed-fed-officials-interest-rates-natalie-harp"&gt;Trump aide ‘emailed Fed officials urging them to cut interest rates’&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/tv-shows/business/20261209-us-federal-reserve-rate-setting-committee-convenes-under-pressure-from-trump"&gt;US Federal Reserve rate-setting committee convenes under pressure from Trump&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/us-news/live/2026/dec/09/donald-trump-fed-reserve-interest-rates-supreme-court-deportations-third-countries-shutdowns-latest-news-updates"&gt;Fed expected to raise interest rates despite Trump pressure – US politics live&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/business/2026/dec/09/fed-interest-rates-inflation"&gt;Fed votes to raise interest rates for second time this year in bid to curb inflation&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/economy/2026/12/9/us-federal-reserve-raises-interest-rates-in-final-meeting-of-the-year?traffic_source=rss"&gt;US Federal Reserve raises interest rates in final meeting of the year&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
