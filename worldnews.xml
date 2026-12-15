@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-15T19:20:44Z</updated>
+  <updated>2026-12-15T19:38:28Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>Trump scrambles to get G20 summit back on track after Lavrov controversy</title>
+    <id>urn:newsdigest:d4e47d8365ee409602b12c49436cc7985d2d71bd</id>
+    <link href="https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches" rel="alternate" />
+    <published>2026-12-15T19:38:28Z</published>
+    <updated>2026-12-15T19:38:28Z</updated>
+    <content type="html">&lt;p&gt;Photos taken at the G20 summit showing Russian Foreign Minister Sergei Lavrov with political figures—including Marco Rubio, JD Vance, and an official named Nawrocki—sparked criticism and went viral. Following the controversy surrounding the interactions, Donald Trump sought on Tuesday to get the economic summit back on track.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/15/trump-g20-speeches"&gt;Trump scrambles to get G20 summit back on track after Lavrov controversy&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://tvpworld.com/97052253/polands-nawrocki-looks-towards-russias-lavrov-in-viral-g20-summit-image"&gt;One look says it all? Nawrocki photo with Russia’s Lavrov at G20 summit goes viral&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1ylgiz3/"&gt;66 points, 9 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1ylgiz3"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
+  </entry>
   <entry>
     <title>Security operation against Haitian gangs kills nearly 300 in Carrefour</title>
     <id>urn:newsdigest:3da63299722c83e64eec0a365eea0cae38a651c0</id>
@@ -1598,13 +1606,5 @@
     <published>2026-12-10T14:53:54Z</published>
     <updated>2026-12-10T14:53:54Z</updated>
     <content type="html">&lt;p&gt;Global temperatures exceeded 2 degrees Celsius above pre-industrial levels for the first time on record, according to reports. The reports did not specify where the temperature data was recorded or which specific entities measured the threshold.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/10/global-temperatures-exceed-2-degrees-for-first-time-on-record?traffic_source=rss"&gt;Global temperatures exceed 2 degrees for first time on record&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1yhfu4n/"&gt;24 points, 10 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1yhfu4n"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>EU reaches key agreement on digital euro</title>
-    <id>urn:newsdigest:833d976828b2cedf4fab11b057648b4c664c2cfa</id>
-    <link href="https://www.dw.com/en/eu-reaches-key-agreement-on-digital-euro/a-80187046?maca=en-rss-en-world-4025-rdf" rel="alternate" />
-    <published>2026-12-10T14:53:54Z</published>
-    <updated>2026-12-11T00:54:12Z</updated>
-    <content type="html">&lt;p&gt;The European Union has reached an agreement regarding a digital euro. The planned currency is intended to complement cash and reduce Europe&amp;#x27;s reliance on U.S. payment systems such as Visa and MasterCard.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;DW: &lt;a href="https://www.dw.com/en/eu-reaches-key-agreement-on-digital-euro/a-80187046?maca=en-rss-en-world-4025-rdf"&gt;EU reaches key agreement on digital euro&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1yhg0bs/"&gt;305 points, 71 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1yhg0bs"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
   </entry>
 </feed>
