@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-18T11:25:51Z</updated>
+  <updated>2026-12-18T11:44:25Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>Spain: Real Madrid beat Real Ávila 3-1 to reach Copa del Rey last 16</title>
+    <id>urn:newsdigest:4a0e862a40d82fbb48168dbc4c4396d8d16bf531</id>
+    <link href="https://www.france24.com/en/tv-shows/sports/20261218-spain-real-madrid-beat-real-%C3%A1vila-3-1-to-reach-copa-del-rey-last-16" rel="alternate" />
+    <published>2026-12-18T11:44:25Z</published>
+    <updated>2026-12-18T11:44:25Z</updated>
+    <content type="html">&lt;p&gt;Real Madrid defeated Real Ávila 3-1 in a Copa del Rey match in Spain. The win advances Los Blancos to the competition’s last‑16 stage.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/tv-shows/sports/20261218-spain-real-madrid-beat-real-%C3%A1vila-3-1-to-reach-copa-del-rey-last-16"&gt;Spain: Real Madrid beat Real Ávila 3-1 to reach Copa del Rey last 16&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/sports/2026/12/18/real-madrid-copa-del-rey-avila-vinicius-dumfries-espi-football?traffic_source=rss"&gt;Real Madrid advance to Copa del Rey last-16 as Vinicius Jr strikes&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>India coalmine explosion kills 42 as toxic gases impede rescue mission</title>
     <id>urn:newsdigest:e365137be07879761cbd1459efb23e164791c06f</id>
@@ -1598,13 +1606,5 @@
     <published>2026-12-13T07:06:04Z</published>
     <updated>2026-12-13T13:47:18Z</updated>
     <content type="html">&lt;p&gt;Indian Prime Minister Narendra Modi was greeted by protesters during a rally in Toronto, Canada, where Sikh separatist activists attempted to demonstrate and displayed a sign labeling him a terrorist. Indo‑Canadian participants in Surrey also voiced concerns about security and the safety of critics of the Indian government.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/video/newsfeed/2026/12/12/indias-modi-faces-sikh-protesters-at-toronto-rally?traffic_source=rss"&gt;India’s Modi faces Sikh protesters at Toronto rally&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/economy/2026/12/12/sense-of-betrayal-for-some-sikhs-as-canada-seeks-to-improve-india-ties?traffic_source=rss"&gt;‘Sense of betrayal’ for some Sikhs as Canada seeks to improve India ties&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://www.cp24.com/news/canada/2026/12/11/protestors-truck-sign-calling-modi-a-terrorist-as-indian-pm-visits-canada/"&gt;Protestors truck sign calling Modi a terrorist as Indian PM visits Canada&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1yjgw6f/"&gt;169 points, 125 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1yjgw6f"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Israel’s new government seals the exclusion of Palestinian citizens</title>
-    <id>urn:newsdigest:1ec7326c3d133843e6648b5e5391fe4f2ff47943</id>
-    <link href="https://www.aljazeera.com/opinions/2026/12/13/israels-new-government-seals-the-exclusion-of-palestinian-citizens?traffic_source=rss" rel="alternate" />
-    <published>2026-12-13T07:06:04Z</published>
-    <updated>2026-12-13T07:06:04Z</updated>
-    <content type="html">&lt;p&gt;A recent poll in the West Bank found that a majority of Palestinians fear the Palestinian Authority could collapse within six months, while separate research indicates many believe a change in Israeli leadership could improve their situation. At the same time, Israel’s newly formed government has enacted measures that prevent Palestinian citizens from gaining access to power within the country.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/opinions/2026/12/13/israels-new-government-seals-the-exclusion-of-palestinian-citizens?traffic_source=rss"&gt;Israel’s new government seals the exclusion of Palestinian citizens&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://www.jpost.com/middle-east/article-917758"&gt;Majority of West Bank Palestinians fear PA could collapse within six months, poll finds. Despite widespread pessimism about Palestinian institutions, separate PCPO research suggests that many Palestinians believe a change in Israeli leadership could improve their circumstances.&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1yj1zyf/"&gt;11 points, 2 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1yj1zyf"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
   </entry>
 </feed>
