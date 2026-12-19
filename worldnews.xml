@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-19T10:18:32Z</updated>
+  <updated>2026-12-19T11:20:00Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>Several dead and many missing after floods in Ecuador</title>
+    <id>urn:newsdigest:e3559bf7c25a48dc54aa32225a1e49b4b3623ac3</id>
+    <link href="https://www.france24.com/en/americas/20261219-several-people-dead-and-many-missing-after-floods-in-ecuador" rel="alternate" />
+    <published>2026-12-19T11:20:00Z</published>
+    <updated>2026-12-19T11:20:00Z</updated>
+    <content type="html">&lt;p&gt;Severe floods in western Ecuador, linked to El Nino storms, have left at least 11 people dead and about a dozen missing, according to rescue workers. The flooding affected the towns of San Vicente and Manta.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/americas/20261219-several-people-dead-and-many-missing-after-floods-in-ecuador"&gt;Several dead and many missing after floods in Ecuador&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss"&gt;Powerful floods leave 11 dead and more missing in Ecuador&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>UN races to replace Guterres as deadline to appoint new leader looms</title>
     <id>urn:newsdigest:44bc653b190dc2d478f05f5c4f16882dcb36fcde</id>
@@ -1598,13 +1606,5 @@
     <published>2026-12-13T19:01:47Z</published>
     <updated>2026-12-13T19:01:47Z</updated>
     <content type="html">&lt;p&gt;Japan&amp;#x27;s imperial family is facing a succession crisis and public protests due to rules that keep the throne male-only and dwindle the number of eligible heirs.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/japan-s-royal-succession-debate"&gt;Japan&amp;#x27;s Royal succession debate&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/13/why-japans-male-only-royal-succession-rules-are-sparking-protests?traffic_source=rss"&gt;Why Japan’s male-only royal succession rules are sparking protests&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>New Israel FM vows to address Palestinian suffering and restore diplomatic relations</title>
-    <id>urn:newsdigest:1427b00446dc013fdcf844e58e75ce7782eb269f</id>
-    <link href="https://www.france24.com/en/middle-east/20261213-new-israel-fm-vows-to-address-palestinian-suffering-and-restore-diplomatic-relations" rel="alternate" />
-    <published>2026-12-13T18:42:58Z</published>
-    <updated>2026-12-13T18:42:58Z</updated>
-    <content type="html">&lt;p&gt;Israel&amp;#x27;s new Foreign Minister Yair Lapid pledged Sunday to address his country&amp;#x27;s “catastrophic” handling of diplomacy, with the goal of restoring Israel&amp;#x27;s image abroad.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/middle-east/20261213-new-israel-fm-vows-to-address-palestinian-suffering-and-restore-diplomatic-relations"&gt;New Israel FM vows to address Palestinian suffering and restore diplomatic relations&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/13/israel-fm-lapid-says-violent-west-bank-settlers-are?traffic_source=rss"&gt;Israel FM Lapid says violent West Bank settlers are ‘terrorists’&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
