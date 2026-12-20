@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-20T10:55:47Z</updated>
+  <updated>2026-12-20T11:56:01Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>Heavy rain triggers powerful mudslide in Ecuador</title>
+    <id>urn:newsdigest:ff847a315e295b288886630d7a8700946b9d6408</id>
+    <link href="https://www.aljazeera.com/video/newsfeed/2026/12/20/heavy-rain-triggers-powerful-mudslide-in-ecuador?traffic_source=rss" rel="alternate" />
+    <published>2026-12-20T11:56:01Z</published>
+    <updated>2026-12-20T11:56:01Z</updated>
+    <content type="html">&lt;p&gt;Heavy rain triggered a mudslide in a coastal town in Ecuador, prompting rescue workers to search for survivors. President Daniel Noboa said the rains were intensified by a strong El Niño event.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/video/newsfeed/2026/12/20/heavy-rain-triggers-powerful-mudslide-in-ecuador?traffic_source=rss"&gt;Heavy rain triggers powerful mudslide in Ecuador&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/video/20261220-ecuador-searches-for-the-missing-after-heavy-rains-turbocharged-by-el-ni%C3%B1o"&gt;Ecuador searches for the missing after heavy rains turbocharged by El Niño&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace</title>
     <id>urn:newsdigest:80e0856861b21f6e39c3b6be8f12193a6e4ae14b</id>
@@ -1598,13 +1606,5 @@
     <published>2026-12-14T10:21:51Z</published>
     <updated>2026-12-15T04:40:11Z</updated>
     <content type="html">&lt;p&gt;Somalia has relaunched its national airline after a 35‑year hiatus. Three aircraft landed at Mogadishu International Airport to mark the relaunch, and an inaugural passenger flight to Nairobi followed. The move is part of the country’s efforts to boost its economy and strengthen ties with its diaspora.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/13/somalia-relaunches-national-airline-after-35-year-absence-from-the-skies?traffic_source=rss"&gt;Somalia relaunches national airline after 35-year absence from the skies&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/video/newsfeed/2026/12/13/somalia-relaunches-its-national-airline-after-a-35-year-hiatus?traffic_source=rss"&gt;Somalia relaunches its national airline after a 35-year hiatus&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/14/somalia-national-airline-takes-off-again-ceremony-mogadishu"&gt;Somalia’s national airline takes off again 35 years after outbreak of civil war&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://www.dw.com/en/somali-airlines-back-in-the-sky-after-35-year-break/a-80214189"&gt;Somali Airlines back in the sky after 35-year break that began with civil war&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1ykogt1/"&gt;32 points, 3 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1ykogt1"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Serbian prosecutors probe deadly blast at explosives factory</title>
-    <id>urn:newsdigest:1481754891d0d15ef6e2494485f022c29ea75571</id>
-    <link href="https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-world-4025-rdf" rel="alternate" />
-    <published>2026-12-14T10:04:27Z</published>
-    <updated>2026-12-14T10:04:27Z</updated>
-    <content type="html">&lt;p&gt;At least 13 people died in explosions at the Prva Iskra explosives factory near Belgrade, Serbia, on Saturday. Serbian prosecutors have opened an investigation into the cause of the blast. The government has declared three days of national mourning for the victims.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;DW: &lt;a href="https://www.dw.com/en/serbian-prosecutors-probe-deadly-blast-at-explosives-factory/a-80211425?maca=en-rss-en-world-4025-rdf"&gt;Serbian prosecutors probe deadly blast at explosives factory&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/13/prva-iskra-explosives-factory-blast-what-drives-serbias-arms-trade?traffic_source=rss"&gt;Prva Iskra explosives factory blast: What drives Serbia’s arms trade?&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
