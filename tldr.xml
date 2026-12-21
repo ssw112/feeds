@@ -6,6 +6,19 @@
     <description>100-word TLDR + 20-word verification of saved YouTube videos.</description>
     <language>en</language>
     <item>
+      <title>JEPA Is this the End of LLMs?</title>
+      <link>https://feed.onemores.top/tldr/Kk25mhGvTsU</link>
+      <guid isPermaLink="false">yt-tldr-1797889176</guid>
+      <pubDate>Mon, 21 Dec 2026 21:39:36 GMT</pubDate>
+      <description>&lt;div&gt;
+&lt;h2&gt;[ACTION · AI] Jeppa Claims of Solved AI Model Are Misleading&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;TLDR:&lt;/strong&gt; The video debunks a viral claim that Jeppa, a vision‑only AI architecture, has been fully solved. No new code, weights, or paper were released; the only progress is a small training fix that stops a specific collapse problem in a handful of tiny models. The fix is testable on a single GPU, but the broader claim that Jeppa beats large language models is unsupported. The video explains the difference between “solved” (collapse fix), “360°” (camera‑angle fix), and the viral hype, and shows how to run the available checkpoint yourself.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Verification:&lt;/strong&gt; Video claims Jeppa solved; fact: no release, only a collapse fix exists.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Action:&lt;/strong&gt; Download the SADL checkpoint and run the 10‑episode reacher check on your GPU to confirm the collapse fix.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=Kk25mhGvTsU" target="_blank"&gt;🎥 Watch on YouTube&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;&lt;hr/&gt;&lt;p style="font-size:11px;color:#888;text-align:right;"&gt;&lt;em&gt;⚡ Summarized by Gateway/ytfeed-summarizer • Input: 5,652 tokens • Output: 521 tokens&lt;/em&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Spain's Economic Turnaround Is a Lie</title>
       <link>https://feed.onemores.top/tldr/minKP7pAnW8</link>
       <guid isPermaLink="false">yt-tldr-1797888557</guid>
