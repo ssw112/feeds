@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-21T15:29:28Z</updated>
+  <updated>2026-12-21T16:14:47Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>Frontline staff cast doubt on viability of Andy Burnham’s rough sleeper pledge</title>
+    <id>urn:newsdigest:4d1de5f91f861c0e05045c89f22a77068d74d55f</id>
+    <link href="https://www.theguardian.com/society/2026/dec/21/homelessness-burnham-rough-sleeper-pledge-frontline-staff-doubt" rel="alternate" />
+    <published>2026-12-21T16:14:47Z</published>
+    <updated>2026-12-21T16:14:47Z</updated>
+    <content type="html">&lt;p&gt;UK Prime Minister Andy Burnham has pledged to provide rough sleepers with an offer of a route off the street by Christmas. Government data show a 75% increase in accommodation offers for rough sleepers, while frontline staff have expressed doubts about the pledge’s feasibility. The reports differ on whether the target is on track.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/society/2026/dec/21/homelessness-burnham-rough-sleeper-pledge-frontline-staff-doubt"&gt;Frontline staff cast doubt on viability of Andy Burnham’s rough sleeper pledge&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/politics/live/2026/dec/21/burnham-labour-homelessness-angela-rayner-kemi-badenoch-conservatives-house-of-lords-latest-news-updates"&gt;Burnham welcomes figures showing 75% rise in accommodation offers to rough sleepers by end of November – UK politics live&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/21/we-often-work-through-a-lot-of-trauma-homelessness-rises-in-britain?traffic_source=rss"&gt;‘We often work through a lot of trauma’: Homelessness rises in Britain&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/video/newsfeed/2026/12/21/is-uk-pm-andy-burnham-on-track-to-end-homelessness?traffic_source=rss"&gt;Is UK PM Andy Burnham on track to end homelessness?&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Iran pitch invader, 13, hailed by women’s rights activist Narges Mohammadi</title>
     <id>urn:newsdigest:b363645035dae130df5aaa5d1980d66317afdfcd</id>
@@ -1598,13 +1606,5 @@
     <published>2026-12-15T07:16:25Z</published>
     <updated>2026-12-15T07:16:25Z</updated>
     <content type="html">&lt;p&gt;Warren Buffett’s will, revealed in the United States, allocates substantial sums to his wife, children, longtime employees, and charity. The Guardian reports that his wife will receive $100 million and each child $20 million, while Al Jazeera states the family will receive a combined $160 million. Both accounts note that most of Buffett’s fortune is directed to charitable causes.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details"&gt;Warren Buffett’s will sets aside millions for his longtime employees&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/economy/2026/12/15/legendary-investor-warren-buffetts-will-revealed?traffic_source=rss"&gt;Legendary investor Warren Buffett’s will revealed&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>Delcy Rodriguez announces Venezuela’s ‘largest’ presidential pardon</title>
-    <id>urn:newsdigest:4a92df57b1a0335f5cec34dac9e6253aa507fab6</id>
-    <link href="https://www.aljazeera.com/news/2026/12/15/delcy-rodriguez-announces-venezuelas-largest-presidential-pardon?traffic_source=rss" rel="alternate" />
-    <published>2026-12-15T07:16:25Z</published>
-    <updated>2026-12-15T14:08:48Z</updated>
-    <content type="html">&lt;p&gt;Interim President Delcy Rodriguez of Venezuela announced a presidential pardon that includes roughly 1,200 people, among them many held in custody. The amnesty was declared in Caracas.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/15/delcy-rodriguez-announces-venezuelas-largest-presidential-pardon?traffic_source=rss"&gt;Delcy Rodriguez announces Venezuela’s ‘largest’ presidential pardon&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/americas/20261215-venezuela-rodriguez-pardons-1200-people-in-major-amnesty-push"&gt;Venezuela’s Rodriguez pardons 1,200 people in major amnesty push&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/video/newsfeed/2026/12/15/venezuelan-political-prisoners-freed-after-mass-pardon?traffic_source=rss"&gt;Venezuelan political prisoners freed after mass pardon&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/15/venezuela-political-prisoners-presidential-pardon"&gt;Venezuela announces presidential pardon for over 1,000 political prisoners&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
