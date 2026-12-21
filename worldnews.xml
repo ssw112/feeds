@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-21T11:12:22Z</updated>
+  <updated>2026-12-21T11:27:37Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>China confirms first Mers virus cases since 2015, including one death</title>
+    <id>urn:newsdigest:11a216ae8453a516a9738c5456589180147d84f8</id>
+    <link href="https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death" rel="alternate" />
+    <published>2026-12-21T11:27:37Z</published>
+    <updated>2026-12-21T11:27:37Z</updated>
+    <content type="html">&lt;p&gt;China has confirmed three cases of Middle East respiratory syndrome coronavirus (MERS‑CoV), including one death, in Urumqi. The National Disease Control and Prevention Administration notified the World Health Organization. The cases involve patients over 50 with underlying medical conditions.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death"&gt;China confirms first Mers virus cases since 2015, including one death&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who?traffic_source=rss"&gt;China confirms three MERS cases to WHO&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Macron expected to visit French UN peacekeepers in Lebanon on Monday</title>
     <id>urn:newsdigest:c2f7906040447c49e70678f09e1c6605d86fdf89</id>
@@ -1598,13 +1606,5 @@
     <published>2026-12-14T19:15:12Z</published>
     <updated>2026-12-17T17:51:31Z</updated>
     <content type="html">&lt;p&gt;A Japanese court has sentenced Yuki Watanabe, the ringleader of the Tokuryu crime gang, to death for remotely orchestrating a series of violent robberies that resulted in one death. Watanabe allegedly hired individuals through social media to carry out the crimes.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/14/japan-ringleader-of-tokuryu-gang-yuki-watanabe-sentenced-to-death"&gt;Japan sentences remote ringleader of tokuryū crime gang to death&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://mainichi.jp/english/articles/20261214/p2g/00m/0na/035000c"&gt;Leader of &amp;#x27;Luffy&amp;#x27; crime ring sentenced to death over Japan robberies&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1ykrybq/"&gt;19 points, 2 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1ykrybq"&gt;archive&lt;/a&gt;) | also: &lt;a href="https://www.reddit.com/r/worldnews/comments/1yn4w2w/"&gt;1 comment&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1yn4w2w"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Thousands rally across US in honor of slain Chinese immigrant Jacky Liang</title>
-    <id>urn:newsdigest:681088deff9476e4ba51449706b778c25c8893f7</id>
-    <link href="https://www.aljazeera.com/news/2026/12/13/thousands-rally-across-us-in-honor-of-slain-chinese-immigrant-jacky-liang?traffic_source=rss" rel="alternate" />
-    <published>2026-12-14T18:20:19Z</published>
-    <updated>2026-12-14T20:45:43Z</updated>
-    <content type="html">&lt;p&gt;Thousands of people rallied across the United States to demand accountability and policy reforms following the killing of Chinese immigrant Jacky Liang Jiecai. Meanwhile, a judge has ruled that a 17-year-old suspect will be tried as an adult for the death.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/13/thousands-rally-across-us-in-honor-of-slain-chinese-immigrant-jacky-liang?traffic_source=rss"&gt;Thousands rally across US in honor of slain Chinese immigrant Jacky Liang&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://www.nbcnews.com/news/us-news/judge-rules-teen-will-tried-adult-jacky-liang-killing-rcna614099"&gt;17-year-old will be tried as an adult in Liang ‘Jacky’ Jie Cai’s killing, judge rules as tears flow in court&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1yktvnj/"&gt;1315 points, 247 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1yktvnj"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
   </entry>
 </feed>
