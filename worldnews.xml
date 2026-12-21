@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-21T16:14:47Z</updated>
+  <updated>2026-12-21T16:44:56Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>France's Barrot says enters Gaza briefly, first foreign minister since war</title>
+    <id>urn:newsdigest:c00b2470f20f207728967aab50c0cfe5e4b01f6d</id>
+    <link href="https://www.france24.com/en/france/20261221-france-s-barrot-says-enters-gaza-briefly-first-foreign-minister-since-war" rel="alternate" />
+    <published>2026-12-21T16:44:56Z</published>
+    <updated>2026-12-21T16:44:56Z</updated>
+    <content type="html">&lt;p&gt;French Foreign Minister Jean-Noël Barrot briefly entered the Gaza Strip on Monday to deliver aid, marking the first visit by a foreign minister since the start of the war. During the visit, Barrot called for the blockade on Gaza to be lifted and for increased access for humanitarian aid, journalists, and diplomats.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/france/20261221-france-s-barrot-says-enters-gaza-briefly-first-foreign-minister-since-war"&gt;France&amp;#x27;s Barrot says enters Gaza briefly, first foreign minister since war&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/video/20261221-france-s-barrot-first-fm-to-enter-gaza-since-war"&gt;France&amp;#x27;s Barrot first FM to enter Gaza since war&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/21/door-to-gaza-is-open-french-fm-calls-on-israel-to-lift-blockade?traffic_source=rss"&gt;‘Door to Gaza is open’: French FM calls on Israel to lift blockade&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/french-foreign-minister-barrot-briefly-enters-gaza"&gt;French foreign minister Barrot briefly enters Gaza&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/middle-east/20261221-france-barrot-steps-into-gaza-to-deliver-aid-in-first-for-foreign-minister-since-war"&gt;France&amp;#x27;s Barrot steps into Gaza to deliver aid in first for a foreign minister since war&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/21/gaza-french-foreign-minister-baby-girl-hypothermia"&gt;French foreign minister enters Gaza after 38-day-old girl dies of hypothermia&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Frontline staff cast doubt on viability of Andy Burnham’s rough sleeper pledge</title>
     <id>urn:newsdigest:4d1de5f91f861c0e05045c89f22a77068d74d55f</id>
@@ -1598,13 +1606,5 @@
     <published>2026-12-15T07:16:25Z</published>
     <updated>2026-12-15T07:16:25Z</updated>
     <content type="html">&lt;p&gt;A federal judge in the United States dismissed a criminal case accusing former FBI director James Comey of leaking classified information. The case had been brought by the Department of Justice under the Trump administration. The dismissal was based on prosecutors missing a ten‑year statute‑of‑limitations deadline.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/14/judge-tosses-trumps-classified-leak-case-against-ex-fbi-head-james-comey?traffic_source=rss"&gt;Judge tosses Trump’s classified leak case against ex-FBI head James Comey&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/americas/20261214-us-judge-dismisses-latest-criminal-case-against-former-fbi-director-james-comey"&gt;US judge dismisses latest criminal case against former FBI director James Comey&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>Warren Buffett’s will sets aside millions for his longtime employees</title>
-    <id>urn:newsdigest:7dc1a641a666bcb8579b0ac4a05d03463a1878f3</id>
-    <link href="https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details" rel="alternate" />
-    <published>2026-12-15T07:16:25Z</published>
-    <updated>2026-12-15T07:16:25Z</updated>
-    <content type="html">&lt;p&gt;Warren Buffett’s will, revealed in the United States, allocates substantial sums to his wife, children, longtime employees, and charity. The Guardian reports that his wife will receive $100 million and each child $20 million, while Al Jazeera states the family will receive a combined $160 million. Both accounts note that most of Buffett’s fortune is directed to charitable causes.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/us-news/2026/dec/14/warren-buffett-will-employees-details"&gt;Warren Buffett’s will sets aside millions for his longtime employees&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/economy/2026/12/15/legendary-investor-warren-buffetts-will-revealed?traffic_source=rss"&gt;Legendary investor Warren Buffett’s will revealed&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
