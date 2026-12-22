@@ -6,6 +6,18 @@
     <description>100-word TLDR + 20-word verification of saved YouTube videos.</description>
     <language>en</language>
     <item>
+      <title>How I'm Using Ai Sports Betting (Beginner Guide)</title>
+      <link>https://feed.onemores.top/tldr/tmlc9BLXwGQ</link>
+      <guid isPermaLink="false">yt-tldr-1797934551</guid>
+      <pubDate>Tue, 22 Dec 2026 10:15:51 GMT</pubDate>
+      <description>&lt;div&gt;
+&lt;h2&gt;[AI] Build and Backtest Sports Betting Models Using AI Prompts&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;TLDR:&lt;/strong&gt; The video outlines a beginner-friendly workflow for sports betting by using Anthropic's Claude to write backtesting scripts against historical data from the Novig betting API. Rather than relying on surface-level trends, bettors are advised to define a single-sentence hypothesis (such as whether heavy lopsided money flows create a profitable edge), feed API documentation into Claude to generate test code, and evaluate market efficiency. The host demonstrates that popular rules of thumb—such as following lopsided liquidity—yield no statistical edge after testing over 14,000 wagers. Ultimately, the video illustrates how sports bettors can quantitatively validate strategic hypotheses using AI chatbots before risking actual capital.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Verification:&lt;/strong&gt; Claim: Claude and Novig's API easily validate sports betting edges. Fact: Overfitting and market efficiency frequently invalidate backtested signals.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=tmlc9BLXwGQ" target="_blank"&gt;🎥 Watch on YouTube&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;&lt;hr/&gt;&lt;p style="font-size:11px;color:#888;text-align:right;"&gt;&lt;em&gt;⚡ Summarized by Gateway/ytfeed-summarizer • Input: 3,992 tokens • Output: 245 tokens&lt;/em&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>A Special Moment in E-Ink Technology</title>
       <link>https://feed.onemores.top/tldr/-KwTRpA5qV4</link>
       <guid isPermaLink="false">yt-tldr-1797933840</guid>
