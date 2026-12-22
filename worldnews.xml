@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-22T12:03:21Z</updated>
+  <updated>2026-12-22T12:49:04Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>Thailand finds 240 migrants on uninhabited islands after discovery of traffickers' camp</title>
+    <id>urn:newsdigest:db0a701d48229cfb79a212249ea1f099abc5f86d</id>
+    <link href="https://www.france24.com/en/asia-pacific/20261221-thailand-finds-240-migrants-on-uninhabited-islands-after-discovery-of-traffickers-camp" rel="alternate" />
+    <published>2026-12-22T12:49:04Z</published>
+    <updated>2026-12-22T12:49:04Z</updated>
+    <content type="html">&lt;p&gt;Thai police rescued 240 migrants, primarily from Bangladesh, on an uninhabited island off Krabi following the discovery of a traffickers&amp;#x27; camp. The migrants were reportedly held for ransom at the makeshift jungle site, which was located on a separate island.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/asia-pacific/20261221-thailand-finds-240-migrants-on-uninhabited-islands-after-discovery-of-traffickers-camp"&gt;Thailand finds 240 migrants on uninhabited islands after discovery of traffickers&amp;#x27; camp&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/video/newsfeed/2026/12/22/migrant-recounts-ordeal-at-traffickers-detention-camp-on-thai-island?traffic_source=rss"&gt;Migrant recounts ordeal at traffickers’ detention camp on Thai island&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>US lawmakers pass bill tightening AI chip exports to China</title>
     <id>urn:newsdigest:a108badb59551a864e1c085f44a633d8efb3ca5c</id>
@@ -1598,13 +1606,5 @@
     <published>2026-12-15T07:16:25Z</published>
     <updated>2026-12-15T07:16:25Z</updated>
     <content type="html">&lt;p&gt;BP has agreed to sell its remaining North Sea assets to British company Serica Energy in a transaction valued at up to $3.6 billion. The deal, which would see BP exit the North Sea after more than 60 years of operations, is expected to close by the end of next year.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy"&gt;BP announces $3.6bn deal to exit North Sea after more than 60 years&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/tv-shows/business/20261214-bp-inks-3-6-billion-deal-to-exit-north-sea-production"&gt;BP inks $3.6 billion deal to exit North Sea production&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>Entire Oklahoma police force resigns after outrage over 70-year-old woman’s arrest</title>
-    <id>urn:newsdigest:5b840dbef06153273410f6dcf72a604d3cb0acfe</id>
-    <link href="https://www.theguardian.com/us-news/2026/dec/14/oklahoma-police-force-resigns-howe" rel="alternate" />
-    <published>2026-12-15T07:16:25Z</published>
-    <updated>2026-12-15T12:57:39Z</updated>
-    <content type="html">&lt;p&gt;The entire police department of Howe, Oklahoma, resigned after an officer tasered and pepper-sprayed a 70-year-old woman. The resignations followed public reaction to the incident.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/us-news/2026/dec/14/oklahoma-police-force-resigns-howe"&gt;Entire Oklahoma police force resigns after outrage over 70-year-old woman’s arrest&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/video/newsfeed/2026/12/15/entire-police-department-resigns-after-70-year-old-woman-is-tasered?traffic_source=rss"&gt;Entire police department resigns after 70-year-old woman is tasered&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://www.bbc.com/news/articles/cm5y15nqgyx4o"&gt;Town&amp;#x27;s police force resigns after 70-year-old woman tasered in traffic stop&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1yld3j1/"&gt;2 points, 2 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1yld3j1"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
   </entry>
 </feed>
