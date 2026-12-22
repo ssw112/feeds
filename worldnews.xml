@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-22T13:34:42Z</updated>
+  <updated>2026-12-22T13:50:14Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike</title>
+    <id>urn:newsdigest:6086caf13467b9c44f0ef56f760d1f5a8c3334f7</id>
+    <link href="https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss" rel="alternate" />
+    <published>2026-12-22T13:50:14Z</published>
+    <updated>2026-12-22T13:50:14Z</updated>
+    <content type="html">&lt;p&gt;Iran&amp;#x27;s Islamic Revolutionary Guard Corps targeted a military base in Kuwait with missiles and drones, while separate strikes in Iraq killed three Iranians and an Iraqi, drawing vows of retaliation from Tehran and an investigation by the Iraqi prime minister. Reports differ on whether the strike in Iraq was carried out by the United States, as blamed by Iran, or by an unspecified actor, though the reports attribute the accusation to Iranian and Guardian sources.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/liveblog/2026/12/22/iran-war-live-irgc-claims-kuwait-attack-3-iranians-killed-in-iraq-strike?traffic_source=rss"&gt;Iran war live: IRGC claims Kuwait attack; 3 Iranians killed in Iraq strike&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/video/newsfeed/2026/12/22/sirens-sound-as-kuwait-comes-under-iranian-attack?traffic_source=rss"&gt;Sirens sound as Kuwait comes under Iranian attack&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/22/irans-irgc-says-it-hits-us-patriot-missile-site-at-kuwait-military?traffic_source=rss"&gt;Iran’s IRGC says it hit US Patriot missile site at Kuwait military base&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/22/iran-blames-us-for-iraq-strike-that-kills-three-iranians-and-an-iraqi?traffic_source=rss"&gt;Iran blames US for Iraq strike that killed three Iranians and an Iraqi&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/22/iran-vows-painful-revenge-us-attack-iraq"&gt;Tehran vows ‘painful revenge’ after US strike kills three Iranians inside Iraq&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Thailand finds 240 migrants on uninhabited islands after discovery of traffickers' camp</title>
     <id>urn:newsdigest:db0a701d48229cfb79a212249ea1f099abc5f86d</id>
@@ -1598,13 +1606,5 @@
     <published>2026-12-15T07:16:25Z</published>
     <updated>2026-12-15T07:16:25Z</updated>
     <content type="html">&lt;p&gt;A 32-year-old woman arrested in Sydney after returning to Australia from Syria has been granted bail. Reports differ on whether she is accused of marrying two fighters linked to the Islamic State or is simply described as an &amp;quot;ISIS bride.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/australia-news/2026/dec/14/janai-samarra-safar-granted-bail-australia-alleged-isis-links-syria-ntwnfb"&gt;Woman, 32, allegedly linked to Islamic State granted bail in Sydney&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://www.sbs.com.au/news/article/accused-isis-bride-granted-bail-in-nsw-court/q3ci3z2f2"&gt;Accused Australian &amp;#x27;ISIS bride&amp;#x27; granted bail in NSW court&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1yl3vrf/"&gt;65 points, 16 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1yl3vrf"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>BP announces $3.6bn deal to exit North Sea after more than 60 years</title>
-    <id>urn:newsdigest:62925b68c0a6ee8b8995002ea29fc716603b6b88</id>
-    <link href="https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy" rel="alternate" />
-    <published>2026-12-15T07:16:25Z</published>
-    <updated>2026-12-15T07:16:25Z</updated>
-    <content type="html">&lt;p&gt;BP has agreed to sell its remaining North Sea assets to British company Serica Energy in a transaction valued at up to $3.6 billion. The deal, which would see BP exit the North Sea after more than 60 years of operations, is expected to close by the end of next year.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/business/2026/dec/14/bp-deal--exit-north-sea-oil-serica-energy"&gt;BP announces $3.6bn deal to exit North Sea after more than 60 years&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/tv-shows/business/20261214-bp-inks-3-6-billion-deal-to-exit-north-sea-production"&gt;BP inks $3.6 billion deal to exit North Sea production&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
