@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-22T21:45:20Z</updated>
+  <updated>2026-12-22T22:16:02Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>Sudan and Ethiopia: Is a broader war looming at the Horn of Africa?</title>
+    <id>urn:newsdigest:7d5516d4fa4401b288af239f66c8a32a1799e841</id>
+    <link href="https://www.dw.com/en/sudan-and-ethiopia-is-a-broader-war-looming-at-the-horn-of-africa/a-80270800?maca=en-rss-en-world-4025-rdf" rel="alternate" />
+    <published>2026-12-22T22:16:02Z</published>
+    <updated>2026-12-22T22:16:02Z</updated>
+    <content type="html">&lt;p&gt;The conflict in Sudan has intensified, with fighting spreading across the country and raising concerns about a broader regional conflict involving Ethiopia. The war has caused increased deaths and displacement. The situation threatens to destabilize the Horn of Africa.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;DW: &lt;a href="https://www.dw.com/en/sudan-and-ethiopia-is-a-broader-war-looming-at-the-horn-of-africa/a-80270800?maca=en-rss-en-world-4025-rdf"&gt;Sudan and Ethiopia: Is a broader war looming at the Horn of Africa?&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/video/inside-story/2026/12/22/can-the-war-in-sudan-widen-into-a-regional-conflict?traffic_source=rss"&gt;Can the war in Sudan widen into a regional conflict?&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Red Cross executives to meet with Trump officials after reports of headquarters sale</title>
     <id>urn:newsdigest:168856236f11725f54325e95e525018451189a93</id>
@@ -1598,13 +1606,5 @@
     <published>2026-12-15T16:36:08Z</published>
     <updated>2026-12-15T17:31:57Z</updated>
     <content type="html">&lt;p&gt;A blast in a coal mine in eastern India has left at least 50 miners trapped underground. Rescue teams are working to reach the miners despite debris and toxic gases, with reports differing on whether the incident occurred 36 hours or more than 40 hours ago.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/15/at-least-50-miners-trapped-in-an-indian-coal-mine-36-hours-after-blast?traffic_source=rss"&gt;At least 50 miners trapped in an Indian coal mine 36 hours after blast&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/15/india-coalmine-explosion-miners-trapped-chinakuri-mine"&gt;Teams race to rescue at least 50 trapped miners after India coalmine blast&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/video/newsfeed/2026/12/15/toxic-gas-stalls-rescue-of-50-miners-trapped-in-india-coal-mine?traffic_source=rss"&gt;Toxic gas stalls rescue of 50 miners trapped in India coal mine&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>Burnham plans to embed AI across UK public services and economy</title>
-    <id>urn:newsdigest:f293fa10082a140dcf68819d2e1a9f6f8f560c9e</id>
-    <link href="https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology" rel="alternate" />
-    <published>2026-12-15T16:18:53Z</published>
-    <updated>2026-12-16T16:16:36Z</updated>
-    <content type="html">&lt;p&gt;UK Health Secretary Andy Burnham has proposed embedding artificial intelligence across public services and the broader economy, including the NHS, schools, and councils, over the next decade. The plan aims to automate repetitive tasks while maintaining human oversight, and Burnham intends to pursue a G20 agreement on AI standards.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/society/2026/dec/15/burnham-ai-uk-public-services-economy-nhs-councils-schools-technology"&gt;Burnham plans to embed AI across UK public services and economy&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1ylk11h/"&gt;44 points, 60 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1ylk11h"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
   </entry>
 </feed>
