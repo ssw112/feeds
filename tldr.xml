@@ -6,6 +6,18 @@
     <description>100-word TLDR + 20-word verification of saved YouTube videos.</description>
     <language>en</language>
     <item>
+      <title>A Special Moment in E-Ink Technology</title>
+      <link>https://feed.onemores.top/tldr/-KwTRpA5qV4</link>
+      <guid isPermaLink="false">yt-tldr-1797933840</guid>
+      <pubDate>Tue, 22 Dec 2026 10:04:00 GMT</pubDate>
+      <description>&lt;div&gt;
+&lt;h2&gt;[TECH] E‑ink monitor hits 60 fps, promising laptop‑grade performance&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;TLDR:&lt;/strong&gt; The video showcases Modos Flow, an E‑ink monitor that can refresh up to 60 fps using a custom Enchanter controller, enabling near‑LCD responsiveness for Windows apps while retaining E‑ink benefits like low power and readability. It explains the technical breakthroughs (per‑pixel timing, early cancellation), current prototype status, open‑source firmware, and upcoming production plans with pre‑order pricing. Implication: E‑ink could become viable for productivity laptops, offering eye‑friendly screens for bright environments, though color quality and speed still lag behind LCD/OLED.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Verification:&lt;/strong&gt; Video claims 60 fps E‑ink possible via per‑pixel control; prototype exists, not yet consumer‑ready.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=-KwTRpA5qV4" target="_blank"&gt;🎥 Watch on YouTube&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;&lt;hr/&gt;&lt;p style="font-size:11px;color:#888;text-align:right;"&gt;&lt;em&gt;⚡ Summarized by Gateway/ytfeed-summarizer • Input: 5,569 tokens • Output: 1,081 tokens&lt;/em&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>JEPA Is this the End of LLMs?</title>
       <link>https://feed.onemores.top/tldr/Kk25mhGvTsU</link>
       <guid isPermaLink="false">yt-tldr-1797889176</guid>
