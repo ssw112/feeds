@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-23T10:42:55Z</updated>
+  <updated>2026-12-23T11:43:57Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>Hezbollah supporters block many roads in Lebanon’s Beirut</title>
+    <id>urn:newsdigest:056a521cc62502773ccfa65f41b9023319244ceb</id>
+    <link href="https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss" rel="alternate" />
+    <published>2026-12-23T11:43:57Z</published>
+    <updated>2026-12-23T11:43:57Z</updated>
+    <content type="html">&lt;p&gt;Hezbollah supporters blocked roads across Beirut, Lebanon, on Wednesday. The blockades were part of anti‑government protests. The Lebanese government is seeking to disarm the Iran‑backed militant movement.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/23/hezbollah-supporters-block-many-roads-in-lebanons-beirut?traffic_source=rss"&gt;Hezbollah supporters block many roads in Lebanon’s Beirut&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/middle-east/20261223-hezbollah-supporters-block-roads-in-escalated-anti-government-protests-in-beirut"&gt;Hezbollah supporters block roads in escalated anti-government protests in Beirut&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Anthropic’s safety controls insufficient to stop rogue AI, researchers say</title>
     <id>urn:newsdigest:fc596fd7a04c9f74b913c652c10214d6626c68e5</id>
@@ -1598,13 +1606,5 @@
     <published>2026-12-15T22:53:14Z</published>
     <updated>2026-12-16T04:43:07Z</updated>
     <content type="html">&lt;p&gt;Canada’s Committee on the Status of Endangered Wildlife has declared the Eskimo curlew globally extinct, marking the first such confirmation for a Canadian bird in over a century. The species, previously found in western Canada and Alaska, is no longer present in the wild.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/15/eskimo-curlew-extinct-bird"&gt;Eskimo curlew becomes first Canadian bird to be declared extinct in 100 years&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://www.cbc.ca/news/science/eskimo-curlew-extinct-9.7460446"&gt;Canadian bird declared extinct for 1st time in 100 years. A Canadian bird called the eskimo curlew has been declared globally extinct by Canada&amp;#x27;s Committee on the Status of Endangered Wildlife — something that hasn&amp;#x27;t happened in more than a century.&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1ykr7e9/"&gt;3181 points, 105 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1ykr7e9"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Merz: EU to keep ‘pressure’ on Russia in Ukraine peace talks</title>
-    <id>urn:newsdigest:518f437c7d079979a9aca8ab3259982870aa76d9</id>
-    <link href="https://www.aljazeera.com/video/newsfeed/2026/12/15/merz-eu-to-keep-pressure-on-russia-in-ukraine-peace-talks?traffic_source=rss" rel="alternate" />
-    <published>2026-12-15T22:18:27Z</published>
-    <updated>2026-12-16T16:52:39Z</updated>
-    <content type="html">&lt;p&gt;German Chancellor Friedrich Merz criticized Russian President Vladimir Putin’s appearance at the G20 summit in Miami, describing it as a failure, while stating that the EU will maintain pressure on Russia regarding Ukraine peace talks.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/video/newsfeed/2026/12/15/merz-eu-to-keep-pressure-on-russia-in-ukraine-peace-talks?traffic_source=rss"&gt;Merz: EU to keep ‘pressure’ on Russia in Ukraine peace talks&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://www.politico.eu/article/germany-friedrich-merz-on-vladimir-putin-g20-appearance-failure/"&gt;Merz trashes Putin’s G20 appearance as ‘a complete failure’&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://apnews.com/article/russia-ukraine-putin-trump-burnham-meloni-7887afdd446ab3b3e822771690e91e5d?utm_source=app&amp;amp;utm_medium=iOS_share&amp;amp;utm_campaign=copy_link"&gt;Putin tells the G20 that Russia is open to peace with Ukraine, but European leaders hit back hard&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1ylkns2/"&gt;5142 points, 220 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1ylkns2"&gt;archive&lt;/a&gt;) | also: &lt;a href="https://www.reddit.com/r/worldnews/comments/1ym5yd7/"&gt;44 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1ym5yd7"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
   </entry>
 </feed>
