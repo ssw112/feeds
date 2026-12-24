@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-24T16:11:18Z</updated>
+  <updated>2026-12-24T17:13:25Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia</title>
+    <id>urn:newsdigest:f1f81249ddad3ffde54408d5fd900688f9d02469</id>
+    <link href="https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia" rel="alternate" />
+    <published>2026-12-24T17:13:25Z</published>
+    <updated>2026-12-24T17:13:25Z</updated>
+    <content type="html">&lt;p&gt;Ukrainian President Volodymyr Zelenskyy has called for a two‑week Christmas ceasefire between Ukraine and Russia. He is urging an extension of the existing 48‑hour truce. The proposed pause would temporarily halt hostilities in Ukraine.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/24/zelenskyy-calls-for-two-week-christmas-ceasfire-between-ukraine-and-russia"&gt;Zelenskyy calls for two-week Christmas ceasefire between Ukraine and Russia&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/video/20261224-ukraine-is-there-any-chance-of-an-extension-to-the-ceasefire"&gt;Ukraine: Is there any chance of an extension to the ceasefire?&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Trump signs $1.4 trillion farm bill into law</title>
     <id>urn:newsdigest:c88fda0ceed5daef08d1fc36e5d861d9ed8eb6bb</id>
@@ -1598,13 +1606,5 @@
     <published>2026-12-16T12:19:35Z</published>
     <updated>2026-12-17T11:33:49Z</updated>
     <content type="html">&lt;p&gt;Woolworths, the Australian supermarket, said its online shopping services remain disrupted following cyberattacks in early December in Australia that exposed customer data. Reports conflict on when services will resume, with some indicating a return by the new year and others suggesting as late as 2027.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/business/2026/dec/16/woolworths-says-online-shopping-wont-return-until-2027-after-cyber-attacks"&gt;Woolworths says online shopping won’t return until 2027 after cyber-attacks&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/business/2026/dec/16/thrust-into-the-dark-ages-the-chaos-behind-the-scenes-at-one-woolworths-supermarket-after-double-cyber-attack"&gt;‘Thrust into the dark ages’: the chaos behind the scenes at one Woolworths supermarket after double cyber-attack&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/asia-pacific/20261216-australian-woolworths-says-cyberattack-hit-online-shopping-won-t-be-fixed-until-2027"&gt;Australian Woolworths says cyberattack-hit online shopping won’t be fixed until 2027&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/video/20261216-australian-retailer-woolworths-hit-by-huge-cyber-attack"&gt;Australian retailer Woolworths hit by huge cyber attack&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/business/2026/dec/17/woolworths-cyber-attacks-7bn-loss-market-value-ceo-amanda-bardwell-easter-online-services"&gt;Woolworths loses more than $7bn in market value as CEO Amanda Bardwell hopes online shopping will be back ‘well before Easter’&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1ymy87g/"&gt;41 points, 23 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1ymy87g"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Australia cyber-attacks: what we know so far about the wave of data breaches</title>
-    <id>urn:newsdigest:08c5438ba8d114cb74b85cb266eebbd87b572b8c</id>
-    <link href="https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update" rel="alternate" />
-    <published>2026-12-16T12:19:35Z</published>
-    <updated>2026-12-16T12:19:35Z</updated>
-    <content type="html">&lt;p&gt;Australia is investigating a wave of cyberattacks that have compromised data at multiple companies. Prime Minister Anthony Albanese has called a virtual meeting of state and federal leaders to discuss the breaches. The attacks have affected numerous organizations across the country.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/technology/2026/dec/16/cyber-attacks-in-australia-data-breach-woolworths-hack-who-what-has-been-how-many-companies-hacked-list-today-latest-news-update"&gt;Australia cyber-attacks: what we know so far about the wave of data breaches&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/16/australia-investigates-wave-of-cyberattacks-as-albanese-urges-ai-safeguards?traffic_source=rss"&gt;Australia investigates wave of cyberattacks as Albanese urges AI safeguards&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
