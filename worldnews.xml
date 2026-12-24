@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-24T18:29:32Z</updated>
+  <updated>2026-12-24T19:00:17Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>Bethlehem celebrates Christmas with hopes for post-war future in occupied West Bank</title>
+    <id>urn:newsdigest:8933be2e4750605858e1cf9d62474e015ea86974</id>
+    <link href="https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank" rel="alternate" />
+    <published>2026-12-24T19:00:17Z</published>
+    <updated>2026-12-24T19:00:17Z</updated>
+    <content type="html">&lt;p&gt;Hundreds of Palestinians gathered in Bethlehem for Christmas Eve celebrations, including a scout march in the city centre. Cardinal Pierbattista Pizzaballa arrived to lead the Midnight Mass. The events took place in Bethlehem, in the occupied West Bank.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/middle-east/20261224-bethlehem-celebrates-christmas-with-hopes-for-post-war-future-in-occupied-west-bank"&gt;Bethlehem celebrates Christmas with hopes for post-war future in occupied West Bank&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/24/hundreds-of-palestinians-gather-in-bethlehem-for-christmas-eve-celebrations?traffic_source=rss"&gt;Hundreds of Palestinians gather in Bethlehem for Christmas Eve celebrations&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>How advertising and commerce shaped Christmas traditions</title>
     <id>urn:newsdigest:8440727d325d7fbe4b3dbc1bd0ab588055e332e0</id>
@@ -1598,13 +1606,5 @@
     <published>2026-12-16T12:38:11Z</published>
     <updated>2026-12-17T07:24:52Z</updated>
     <content type="html">&lt;p&gt;Israel&amp;#x27;s new security minister announced plans to reform prison conditions as the country&amp;#x27;s Supreme Court investigates a scabies outbreak in detention facilities. The minister, Yair Golan, said he will review detention policy following reports of the disease spreading among inmates.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/16/israels-new-security-minister-vows-prison-reforms-amid-scabies-outbreak"&gt;Israel’s new security minister vows prison reforms amid scabies outbreak&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1ym3n6e/"&gt;48 points, 11 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1ym3n6e"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>French far-right party to attend Holocaust survivor’s tribute, defying family's wishes</title>
-    <id>urn:newsdigest:1d0980a56ea15a68ce1e38211cbcf9e86f00707d</id>
-    <link href="https://www.france24.com/en/france/20261216-french-far-right-party-to-attend-holocaust-survivor-s-tribute-defying-family-s-wishes" rel="alternate" />
-    <published>2026-12-16T12:19:35Z</published>
-    <updated>2026-12-16T19:54:02Z</updated>
-    <content type="html">&lt;p&gt;Representatives of France’s National Rally party plan to attend a state tribute for Holocaust survivor Ginette Kolinka on Thursday despite opposition from her family. Reports differ on whether the family has threatened to boycott the event in response to the party&amp;#x27;s participation.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/france/20261216-french-far-right-party-to-attend-holocaust-survivor-s-tribute-defying-family-s-wishes"&gt;French far-right party to attend Holocaust survivor’s tribute, defying family&amp;#x27;s wishes&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/16/french-far-right-tribute-holocaust-survivor-ginette-kolinka"&gt;Anger after French far-right party says it will attend tribute to Holocaust survivor&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/video/20261216-outrage-as-french-far-right-says-will-attend-holocaust-survivor-tribute"&gt;Outrage as French far right says will attend Holocaust survivor tribute&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/france/20261216-tribute-french-holocaust-survivor-ginette-kolinka-exposes-dark-history-le-pen-far-right-cannot-shake-off"&gt;Tribute to French Holocaust survivor exposes a dark history Le Pen’s far right cannot shake off&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
