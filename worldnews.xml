@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-24T19:00:17Z</updated>
+  <updated>2026-12-24T19:30:41Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>Dutch court bans sale of Meta smart glasses over personal privacy concerns</title>
+    <id>urn:newsdigest:c39230d70da7c4f79976179e8ae7bf98d0bdf703</id>
+    <link href="https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns" rel="alternate" />
+    <published>2026-12-24T19:30:41Z</published>
+    <updated>2026-12-24T19:30:41Z</updated>
+    <content type="html">&lt;p&gt;A Dutch court on Thursday ordered an immediate ban on the sale of Meta smart glasses in the Netherlands due to privacy concerns regarding the devices&amp;#x27; built-in cameras. Meta stated it will appeal the ruling.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/technology/2026/dec/24/netherlands-dutch-court-bans-meta-smart-glasses-sales-privacy-concerns"&gt;Dutch court bans sale of Meta smart glasses over personal privacy concerns&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/24/dutch-court-orders-meta-to-halt-sales-of-smart-glasses-over-privacy-fears?traffic_source=rss"&gt;Dutch court orders Meta to halt sales of smart glasses over privacy fears&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Bethlehem celebrates Christmas with hopes for post-war future in occupied West Bank</title>
     <id>urn:newsdigest:8933be2e4750605858e1cf9d62474e015ea86974</id>
@@ -1598,13 +1606,5 @@
     <published>2026-12-16T12:38:11Z</published>
     <updated>2026-12-17T13:57:01Z</updated>
     <content type="html">&lt;p&gt;Andy Burnham told sources he does not know whether the United Kingdom should rejoin the European Union, pointing to several large elections expected to reshape Europe by the end of 2027. A separate report says Burnham backs away from rejoining the EU in his lifetime.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/politics/2026/dec/16/andy-burnham-unsure-uk-rejoin-eu-europe-brexit"&gt;Burnham unsure if UK should rejoin EU given unpredictable change in Europe&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://www.politico.eu/article/uk-andy-burnham-backs-away-rejoining-eu/"&gt;Britain’s Burnham backs away from rejoining EU in his lifetime&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1ymo7w7/"&gt;191 points, 45 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1ymo7w7"&gt;archive&lt;/a&gt;) | also: &lt;a href="https://www.reddit.com/r/worldnews/comments/1ym65bx/"&gt;27 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1ym65bx"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Israel’s new security minister vows prison reforms amid scabies outbreak</title>
-    <id>urn:newsdigest:7aa0c032f7e45e1b9cda9a215179de6cd8e9bc14</id>
-    <link href="https://www.theguardian.com/world/2026/dec/16/israels-new-security-minister-vows-prison-reforms-amid-scabies-outbreak" rel="alternate" />
-    <published>2026-12-16T12:38:11Z</published>
-    <updated>2026-12-17T07:24:52Z</updated>
-    <content type="html">&lt;p&gt;Israel&amp;#x27;s new security minister announced plans to reform prison conditions as the country&amp;#x27;s Supreme Court investigates a scabies outbreak in detention facilities. The minister, Yair Golan, said he will review detention policy following reports of the disease spreading among inmates.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/16/israels-new-security-minister-vows-prison-reforms-amid-scabies-outbreak"&gt;Israel’s new security minister vows prison reforms amid scabies outbreak&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1ym3n6e/"&gt;48 points, 11 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1ym3n6e"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
   </entry>
 </feed>
