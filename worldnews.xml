@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-25T19:14:50Z</updated>
+  <updated>2026-12-25T20:01:06Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>Finland summons Russian ambassador after 'serious and exceptional' violation of country's airspace</title>
+    <id>urn:newsdigest:44d6ec4d4d32787fa38930cf109900c8685b930d</id>
+    <link href="https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace" rel="alternate" />
+    <published>2026-12-25T20:01:06Z</published>
+    <updated>2026-12-25T20:01:06Z</updated>
+    <content type="html">&lt;p&gt;Finland summoned the Russian ambassador on Friday following a violation of the country&amp;#x27;s airspace earlier in the week. During the incident, a Finnish fighter jet shot down an object that the reports variously identify as a Russian cruise missile or an object believed to be one, with the Finnish president stating there is no evidence the country was deliberately targeted.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/europe/20261225-finland-summons-russian-ambassador-after-serious-and-exceptional-violation-of-country-s-airspace"&gt;Finland summons Russian ambassador after &amp;#x27;serious and exceptional&amp;#x27; violation of country&amp;#x27;s airspace&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/25/finland-says-it-likely-shot-down-an-armed-russian-cruise-missile?traffic_source=rss"&gt;Finland says it likely shot down an armed Russian cruise missile&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Bangladesh braces for possible return of ex-PM Sheikh Hasina</title>
     <id>urn:newsdigest:fa3a2f0d3d383a2b20924dd03491e150bae66f74</id>
@@ -1598,13 +1606,5 @@
     <published>2026-12-16T19:00:18Z</published>
     <updated>2026-12-17T08:54:44Z</updated>
     <content type="html">&lt;p&gt;The German government has criticized the International Court of Justice following a ruling on Myanmar, arguing that the court&amp;#x27;s interpretation of state duties regarding genocide prevention could impact legal challenges concerning German arms supplies to Israel. Reports differ on whether the German government is specifically concerned about its own legal exposure or is formally challenging the court&amp;#x27;s reasoning.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/14/myanmar-genocide-ruling-sparks-german-row-with-icj-over-arms-supplies-to-israel"&gt;Myanmar genocide ruling sparks German row with ICJ over arms supplies to Israel&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1ymhaok/"&gt;59 points, 25 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1ymhaok"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Four states sue US and Chinese AI giants in demand for safety oversight</title>
-    <id>urn:newsdigest:cff2842c5fff276f22924ee63d6aa9915094672b</id>
-    <link href="https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety" rel="alternate" />
-    <published>2026-12-16T19:00:18Z</published>
-    <updated>2026-12-16T19:00:18Z</updated>
-    <content type="html">&lt;p&gt;States call on OpenAI, Anthropic, Meta, Google and more to halt releases over risks to children and public safety Four US states have ⁠sued major American and Chinese AI ⁠companies, seeking a court ​order to block the development and release of AI systems they say pose unacceptable risks to children and public safety, according to a complaint reviewed by Reuters.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/us-news/2026/dec/16/states-lawsuit-ai-child-safety"&gt;Four states sue US and Chinese AI giants in demand for safety oversight&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/16/us-states-seek-moratorium-on-ai-development-without-safeguards?traffic_source=rss"&gt;US states seek moratorium on AI development without safeguards&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
