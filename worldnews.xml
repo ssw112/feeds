@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-25T07:12:47Z</updated>
+  <updated>2026-12-25T07:58:58Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>Ukraine: Christmas ceasefire begins after deadly Russian attacks</title>
+    <id>urn:newsdigest:1d455b4924a7f67592421350eb2868a597ca64e0</id>
+    <link href="https://www.france24.com/en/video/20261224-ukraine-christmas-ceasefire-begins-after-deadly-russian-attacks" rel="alternate" />
+    <published>2026-12-25T07:58:58Z</published>
+    <updated>2026-12-25T07:58:58Z</updated>
+    <content type="html">&lt;p&gt;A 48-hour Christmas ceasefire between Russia and Ukraine has come into effect following a wave of Russian missile and drone attacks across Ukraine. The truce has largely held despite mutual accusations of violations from both sides. Russia also rejected a Ukrainian call to extend the ceasefire.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/video/20261224-ukraine-christmas-ceasefire-begins-after-deadly-russian-attacks"&gt;Ukraine: Christmas ceasefire begins after deadly Russian attacks&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/video/20261224-christmas-what-do-ukrainians-and-russians-think-about-the-truce"&gt;Christmas: What do Ukrainians and Russians think about the truce?&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/europe/20261225-ukraine-war-live-four-injured-in-russian-strikes-on-zaporizhzhia-despite-holiday-truce"&gt;Ukraine war live: four injured in Russian strikes on Zaporizhzhia in 24 hours despite holiday truce&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/25/russia-launches-blitz-on-ukraine-before-ceasefire-insists-it-is-winning?traffic_source=rss"&gt;Russia launches blitz on Ukraine before ceasefire, insists it is winning&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Death toll from Nepal flood disaster rises to 4,568</title>
     <id>urn:newsdigest:aa98f390e88665124d2ac7d34c6d90b403a6c853</id>
@@ -1598,13 +1606,5 @@
     <published>2026-12-16T15:39:55Z</published>
     <updated>2026-12-16T15:39:55Z</updated>
     <content type="html">&lt;p&gt;Cuba announced the pardon of 709 prisoners ahead of Christmas, citing health, behaviour and offence types. The releases, conducted under an agreement with the Vatican, mark the island&amp;#x27;s third round of pardons this year.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/americas/20261216-cuba-pardons-more-than-700-prisoners-in-agreement-with-vatican"&gt;Cuba pardons more than 700 prisoners in agreement with Vatican&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/16/cuba-announces-pardons-for-709-prisoners-ahead-of-christmas?traffic_source=rss"&gt;Cuba announces pardons for 709 prisoners ahead of Christmas&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>Tommy Robinson due to be sentenced for harassing journalists – live updates</title>
-    <id>urn:newsdigest:3aac18da671511f97fcde338c8f0529cd95ccdca</id>
-    <link href="https://www.theguardian.com/uk-news/live/2026/dec/16/tommy-robinson-sentenced-court-harassing-journalists-mailonline-latest-news-updates" rel="alternate" />
-    <published>2026-12-16T15:39:55Z</published>
-    <updated>2026-12-17T02:41:54Z</updated>
-    <content type="html">&lt;p&gt;British activist Stephen Yaxley-Lennon, also known as Tommy Robinson, was sentenced at Southwark Crown Court. He received a 12-month suspended prison term for harassing two journalists.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/uk-news/live/2026/dec/16/tommy-robinson-sentenced-court-harassing-journalists-mailonline-latest-news-updates"&gt;Tommy Robinson due to be sentenced for harassing journalists – live updates&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/uk-news/2026/dec/16/tommy-robinson-suspended-entence-harassment-journalists"&gt;Tommy Robinson given suspended sentence for campaign of harassment against journalists&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/16/uk-far-right-activist-tommy-robinson-handed-suspended-12-month-prison-term?traffic_source=rss"&gt;UK far-right activist Tommy Robinson handed suspended 12-month prison term&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/uk-news/2026/dec/16/tommy-robinson-far-right-intimidation-playbook"&gt;‘When you move, I’ll find you’: Tommy Robinson’s intimidation playbook&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/video/newsfeed/2026/12/17/far-right-tommy-robinson-avoids-jail-for-harassing-journalists?traffic_source=rss"&gt;Far-right Tommy Robinson avoids jail for harassing journalists&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
