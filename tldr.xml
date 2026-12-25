@@ -6,6 +6,19 @@
     <description>100-word TLDR + 20-word verification of saved YouTube videos.</description>
     <language>en</language>
     <item>
+      <title>Rechargeable batteries aren't new, but these things sure are</title>
+      <link>https://feed.onemores.top/tldr/XhxgnM3QQVk</link>
+      <guid isPermaLink="false">yt-tldr-1798234536</guid>
+      <pubDate>Fri, 25 Dec 2026 21:35:36 GMT</pubDate>
+      <description>&lt;div&gt;
+&lt;h2&gt;[ACTION · TECH] Why Modern Rechargeables Render Single-Use Alkaline Batteries Obsolete&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;TLDR:&lt;/strong&gt; The video examines why single-use alkaline batteries persist despite superior rechargeable alternatives. Traditional nickel-metal hydride (NiMH) cells offered reusability, but early self-discharge problems and a 1.2V baseline voltage confused battery meters designed for 1.5V alkaline curves. Modern low self-discharge NiMH and novel 1.5V lithium-ion AA batteries solve these issues. USB-rechargeable lithium cells feature internal buck converters that deliver a steady 1.5V, clever voltage-stepping to signal low battery, and over 90% conversion efficiency. Teardowns and benchmarks confirm these cells match top NiMH options while eliminating dedicated chargers, making single-use disposable batteries practically unnecessary for household electronics.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Verification:&lt;/strong&gt; Benchmark claims are verified via oscilloscope, load-tester readings, and teardowns, though long-term reliability of generic Amazon lithium cells remains unproven.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Action:&lt;/strong&gt; Replace household disposable alkaline AA batteries with low-self-discharge NiMH or 1.5V USB-rechargeable lithium cells to cut long-term battery spending.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=XhxgnM3QQVk" target="_blank"&gt;🎥 Watch on YouTube&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;&lt;hr/&gt;&lt;p style="font-size:11px;color:#888;text-align:right;"&gt;&lt;em&gt;⚡ Summarized by Gateway/ytfeed-summarizer • Input: 10,746 tokens • Output: 308 tokens&lt;/em&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>How I'm Using Ai Sports Betting (Beginner Guide)</title>
       <link>https://feed.onemores.top/tldr/tmlc9BLXwGQ</link>
       <guid isPermaLink="false">yt-tldr-1797934551</guid>
