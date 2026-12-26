@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-26T07:28:06Z</updated>
+  <updated>2026-12-26T08:59:50Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>17 dead in Ecuador after El Nino-linked floods and landslides</title>
+    <id>urn:newsdigest:727b59520327d99a7def6137a77a883912d210ae</id>
+    <link href="https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss" rel="alternate" />
+    <published>2026-12-26T08:59:50Z</published>
+    <updated>2026-12-26T08:59:50Z</updated>
+    <content type="html">&lt;p&gt;At least 17 people were killed by floods and landslides in Ecuador’s Esmeraldas province, according to government officials. The deaths occurred in two cantons within the region following torrential rains linked to the El Niño weather phenomenon.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/26/17-dead-in-ecuador-after-el-nino-linked-floods-and-landslides?traffic_source=rss"&gt;17 dead in Ecuador after El Nino-linked floods and landslides&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/video/newsfeed/2026/12/26/17-people-killed-in-landslides-and-floods-in-ecuador?traffic_source=rss"&gt;17 people killed in landslides and floods in Ecuador&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/environment/2026/dec/26/ecuador-landslides-deadly-mudslide-deaths-peru"&gt;Ecuador landslides kill at least 17 as mudslide death toll in Peru climbs over 70&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/americas/20261226-el-nino-linked-landslides-kill-at-least-17-in-ecuador"&gt;El Nino-linked landslides kill at least 17 in Ecuador&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>French superstar Wembanyama scores 41 to blast Spurs past Knicks in NBA Finals rematch</title>
     <id>urn:newsdigest:5d171d094eebd5d8e926b29c7fd03c55cd635e16</id>
@@ -1598,13 +1606,5 @@
     <published>2026-12-16T21:57:24Z</published>
     <updated>2026-12-17T04:09:33Z</updated>
     <content type="html">&lt;p&gt;UN member states have failed to reach consensus on a successor to the outgoing secretary‑general, prompting discussions of an interim caretaker appointment. The deadlock involves the UN Security Council and G20 leaders, and would result in an interim secretary‑general at the United Nations headquarters in New York. Reports differ on whether this would be the first such appointment since 1961 or the second in the organization’s history.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/tv-shows/the-debate/20261216-succession-crisis-g20-leaders-at-odds-over-next-un-chief"&gt;Succession crisis? G20 leaders at odds over next UN chief&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/16/prospect-of-leaderless-un-exposes-deep-divisions-and-protracted-procedures"&gt;Prospect of leaderless UN exposes deep divisions and protracted procedures&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss"&gt;Security Council fails to break deadlock over next UN secretary-general&lt;/a&gt;&lt;/li&gt;&lt;li&gt;DW: &lt;a href="https://www.dw.com/en/security-council-continues-to-be-in-deadlock-over-next-un-chief/a-80246496?maca=en-rss-en-world-4025-rdf"&gt;Security Council continues to be in deadlock over next UN chief&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>Supreme court to review $83m verdict that Trump defamed E Jean Carroll</title>
-    <id>urn:newsdigest:6a9d513bda8b6ab42e03efd44d7e2c8a87de1945</id>
-    <link href="https://www.theguardian.com/us-news/2026/dec/16/e-jean-carroll-supreme-court-trump-review" rel="alternate" />
-    <published>2026-12-16T21:38:36Z</published>
-    <updated>2026-12-16T21:38:36Z</updated>
-    <content type="html">&lt;p&gt;Court says it will take up justice department petition that president enjoyed immunity for 2019 comments The United States supreme court agreed on Wednesday to review an $83m verdict against Donald Trump after a jury concluded he defamed the writer E Jean Carroll.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/us-news/2026/dec/16/e-jean-carroll-supreme-court-trump-review"&gt;Supreme court to review $83m verdict that Trump defamed E Jean Carroll&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/16/us-supreme-court-to-review-doj-push-to-shield-trump-from-defamation-verdict?traffic_source=rss"&gt;US Supreme Court to review DOJ push to shield Trump from defamation verdict&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
