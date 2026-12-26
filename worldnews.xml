@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-26T13:33:47Z</updated>
+  <updated>2026-12-26T14:04:16Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>North Korea’s leader attends opening of ski resort with daughter in tow</title>
+    <id>urn:newsdigest:4bc2af4c0a26be98eb78646ca0e58fb8b31d5332</id>
+    <link href="https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow?traffic_source=rss" rel="alternate" />
+    <published>2026-12-26T14:04:16Z</published>
+    <updated>2026-12-26T14:04:16Z</updated>
+    <content type="html">&lt;p&gt;North Korean leader Kim Jong Un opened a ski resort in North Korea. He was accompanied by his daughter, Kim Ju Ae.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/26/north-koreas-leader-attends-opening-of-ski-resort-with-daughter-in-tow?traffic_source=rss"&gt;North Korea’s leader attends opening of ski resort with daughter in tow&lt;/a&gt;&lt;/li&gt;&lt;li&gt;DW: &lt;a href="https://www.dw.com/en/north-korea-s-kim-opens-ski-resort-in-tourism-drive/a-80297900?maca=en-rss-en-world-4025-rdf"&gt;North Korea&amp;#x27;s Kim opens ski resort in tourism drive&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Sudan: Rival armies clash near Ethiopian border, both claim victory</title>
     <id>urn:newsdigest:a8347c6b9d72940bdc722e0d6f2144b3eeedb69e</id>
@@ -1598,13 +1606,5 @@
     <published>2026-12-17T07:05:22Z</published>
     <updated>2026-12-17T07:05:22Z</updated>
     <content type="html">&lt;p&gt;A Venezuelan delivery driver who was shot by a U.S. Immigration and Customs Enforcement officer in Texas pleaded guilty to a misdemeanor assault charge and was sentenced to time served. Wilber Rafael Garces Perez, 28, now faces imminent transfer to immigration custody for deportation. The reports differ on the exact charges, with one stating he was charged with simple assault during a traffic stop and the other noting a sentence of time served.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/us-news/2026/dec/16/venezuelan-driver-ice-officer-assault-texas"&gt;Venezuelan delivery driver shot by ICE officer in Texas pleads guilty to assault&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/17/venezuelan-shot-by-ice-sentenced-to-time-served-faces-deportation?traffic_source=rss"&gt;Venezuelan shot by ICE sentenced to time served, faces deportation&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>Supreme court to consider whether New Jersey law limiting ammunition is legal</title>
-    <id>urn:newsdigest:f9951043b1a45c69bee94a9d61fce73200faa46b</id>
-    <link href="https://www.theguardian.com/us-news/2026/dec/16/supreme-court-gun-righs-new-jersey-case" rel="alternate" />
-    <published>2026-12-17T07:05:22Z</published>
-    <updated>2026-12-17T07:05:22Z</updated>
-    <content type="html">&lt;p&gt;The U.S. Supreme Court agreed to review the legality of a New Jersey law limiting ammunition magazine capacity. The reports differ on specifics: one states a 10-round limit and that an appeals court struck it down, while the other does not include those details.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/us-news/2026/dec/16/supreme-court-gun-righs-new-jersey-case"&gt;Supreme court to consider whether New Jersey law limiting ammunition is legal&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/17/us-supreme-court-takes-up-new-jersey-magazine-cap-in-major-gun-rights-test?traffic_source=rss"&gt;US Supreme Court takes up New Jersey magazine cap in major gun-rights test&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
