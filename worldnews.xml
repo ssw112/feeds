@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-26T10:46:19Z</updated>
+  <updated>2026-12-26T11:01:31Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>At least 14 die in retirement home fire in Brazil</title>
+    <id>urn:newsdigest:9d217cca5bbbcbdb0c5e031309df878d0e21cdaa</id>
+    <link href="https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil" rel="alternate" />
+    <published>2026-12-26T11:01:31Z</published>
+    <updated>2026-12-26T11:01:31Z</updated>
+    <content type="html">&lt;p&gt;At least 14 people were killed and eight others injured in a fire at a retirement home in southern Brazil on Friday. The incident occurred in the state of Santa Catarina, and local authorities have opened an investigation into the blaze.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/26/deadly-retirement-home-fire-brazil"&gt;At least 14 die in retirement home fire in Brazil&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/26/at-least-14-people-killed-in-retirement-home-fire-in-southern-brazil?traffic_source=rss"&gt;At least 14 people killed in retirement home fire in southern Brazil&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>17 dead in Ecuador after El Nino-linked floods and landslides</title>
     <id>urn:newsdigest:727b59520327d99a7def6137a77a883912d210ae</id>
@@ -1598,13 +1606,5 @@
     <published>2026-12-16T22:32:07Z</published>
     <updated>2026-12-16T22:50:49Z</updated>
     <content type="html">&lt;p&gt;Google has agreed to a $1 billion settlement with the Federal Trade Commission over the company&amp;#x27;s use of artificial intelligence in schools in the United States. Under the terms of the deal, schools will be permitted to opt out of Google&amp;#x27;s AI mode.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/economy/2026/12/16/google-agrees-to-1bn-settlement-over-ai-use-in-schools?traffic_source=rss"&gt;Google agrees to $1bn settlement over AI use in schools&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/technology/20261216-google-agrees-to-1-billion-children-s-privacy-settlement-over-ai-search"&gt;Google agrees to $1 billion children&amp;#x27;s privacy settlement over AI search&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/"&gt;Google to pay $1 billion, let schools opt out of AI mode in FTC settlement&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1ymf247/"&gt;234 points, 13 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1ymf247"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>Succession crisis? G20 leaders at odds over next UN chief</title>
-    <id>urn:newsdigest:4fa2fed672b97f34d487816d96b497d182c3f620</id>
-    <link href="https://www.france24.com/en/tv-shows/the-debate/20261216-succession-crisis-g20-leaders-at-odds-over-next-un-chief" rel="alternate" />
-    <published>2026-12-16T21:57:24Z</published>
-    <updated>2026-12-17T04:09:33Z</updated>
-    <content type="html">&lt;p&gt;UN member states have failed to reach consensus on a successor to the outgoing secretary‑general, prompting discussions of an interim caretaker appointment. The deadlock involves the UN Security Council and G20 leaders, and would result in an interim secretary‑general at the United Nations headquarters in New York. Reports differ on whether this would be the first such appointment since 1961 or the second in the organization’s history.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/tv-shows/the-debate/20261216-succession-crisis-g20-leaders-at-odds-over-next-un-chief"&gt;Succession crisis? G20 leaders at odds over next UN chief&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/16/prospect-of-leaderless-un-exposes-deep-divisions-and-protracted-procedures"&gt;Prospect of leaderless UN exposes deep divisions and protracted procedures&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/17/security-council-fails-to-break-deadlock-over-next-un-secretary-general?traffic_source=rss"&gt;Security Council fails to break deadlock over next UN secretary-general&lt;/a&gt;&lt;/li&gt;&lt;li&gt;DW: &lt;a href="https://www.dw.com/en/security-council-continues-to-be-in-deadlock-over-next-un-chief/a-80246496?maca=en-rss-en-world-4025-rdf"&gt;Security Council continues to be in deadlock over next UN chief&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
