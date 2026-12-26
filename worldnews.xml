@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-26T15:05:12Z</updated>
+  <updated>2026-12-26T15:20:24Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>Ebola death toll tops 7,000 in record outbreak, government data shows</title>
+    <id>urn:newsdigest:c69cbfdfd951e72c9dd2e4109ca7433bbd3dbd7f</id>
+    <link href="https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows" rel="alternate" />
+    <published>2026-12-26T15:20:24Z</published>
+    <updated>2026-12-26T15:20:24Z</updated>
+    <content type="html">&lt;p&gt;The death toll from an Ebola outbreak in the Democratic Republic of the Congo has surpassed 7,000 people, according to government data. Containment efforts in the country&amp;#x27;s eastern region and North Kivu province face obstacles including ongoing fighting, limited access to care, and a lack of health surveillance.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/africa/20261226-ebola-death-toll-tops-7-000-in-record-outbreak-government-data-shows"&gt;Ebola death toll tops 7,000 in record outbreak, government data shows&lt;/a&gt;&lt;/li&gt;&lt;li&gt;DW: &lt;a href="https://www.dw.com/en/congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-world-4025-rdf"&gt;Congo: Ebola outbreak death toll tops 7,000&lt;/a&gt;&lt;/li&gt;&lt;li&gt;DW: &lt;a href="https://www.dw.com/en/dr-congo-ebola-outbreak-death-toll-tops-7-000/a-80297642?maca=en-rss-en-world-4025-rdf"&gt;DR Congo: Ebola outbreak death toll tops 7,000&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/26/ebola-death-toll-surpasses-7000-in-dr-congo?traffic_source=rss"&gt;Ebola death toll surpasses 7,000 in DR Congo&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Vucic's SNS boycotting presidential vote</title>
     <id>urn:newsdigest:406213dbd048d2821d216caa8fc5caea994f743f</id>
@@ -1598,13 +1606,5 @@
     <published>2026-12-17T07:05:22Z</published>
     <updated>2026-12-17T07:05:22Z</updated>
     <content type="html">&lt;p&gt;During a phone call with Israeli President Herzog, Pope Leo expressed concern over the situation in Gaza and the West Bank. The pope urged the president to resume diplomatic dialogue and work toward a just and lasting peace.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/16/pope-leo-raises-concern-over-gaza-west-bank-in-call-with-israeli-president?traffic_source=rss"&gt;Pope Leo raises concern over Gaza, West Bank in call with Israeli president&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1ymo0u0/"&gt;48 points, 4 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1ymo0u0"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>PSG see off Sundowns to retain Intercontinental Cup</title>
-    <id>urn:newsdigest:a37e1f8e2b81041feec2877d76464b2c5b87d711</id>
-    <link href="https://www.france24.com/en/sport/20261216-psg-see-off-sundowns-to-retain-intercontinental-cup" rel="alternate" />
-    <published>2026-12-17T07:05:22Z</published>
-    <updated>2026-12-17T07:05:22Z</updated>
-    <content type="html">&lt;p&gt;Paris Saint-Germain defeated Mamelodi Sundowns 2-0 in Doha to retain the FIFA Intercontinental Cup. The match took place on Wednesday. The win marked PSG&amp;#x27;s second consecutive Intercontinental Cup title.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/sport/20261216-psg-see-off-sundowns-to-retain-intercontinental-cup"&gt;PSG see off Sundowns to retain Intercontinental Cup&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/video/newsfeed/2026/12/17/psg-beat-sundowns-to-retain-intercontinental-cup-title?traffic_source=rss"&gt;PSG beat Sundowns to retain Intercontinental Cup title&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/tv-shows/sports/20261217-luis-enrique-claims-14th-psg-trophy-we-have-to-perform-at-the-highest-level"&gt;Luis Enrique claims 14th PSG trophy: &amp;#x27;We have to perform at the highest level&amp;#x27;&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>

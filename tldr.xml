@@ -6,6 +6,18 @@
     <description>100-word TLDR + 20-word verification of saved YouTube videos.</description>
     <language>en</language>
     <item>
+      <title>The AI That Can Learn Anything.</title>
+      <link>https://feed.onemores.top/tldr/adL6_uu-MMY</link>
+      <guid isPermaLink="false">yt-tldr-1798297905</guid>
+      <pubDate>Sat, 26 Dec 2026 15:11:45 GMT</pubDate>
+      <description>&lt;div&gt;
+&lt;h2&gt;[AI] New AI architecture learns from images without labels&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;TLDR:&lt;/strong&gt; The video explains Joint‑Embedding Predictive Architecture (JEPA), a model that trains an image encoder by hiding large patches, predicting their embeddings, and comparing those embeddings instead of raw pixels. By using pairs that naturally come from the data and a loss that keeps embeddings spread out, JEPA avoids blurry reconstructions and collapse, learning useful visual representations without any human‑provided labels. This approach could let future AI systems understand the physical world (e.g., predict robot actions) from raw visual data, reducing reliance on massive text‑only models.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Verification:&lt;/strong&gt; Claims about JEPA outperforming much larger LLMs come from the authors' paper and lack independent confirmation.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=adL6_uu-MMY" target="_blank"&gt;🎥 Watch on YouTube&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;&lt;hr/&gt;&lt;p style="font-size:11px;color:#888;text-align:right;"&gt;&lt;em&gt;⚡ Summarized by Gateway/ytfeed-summarizer • Input: 4,589 tokens • Output: 473 tokens&lt;/em&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Rechargeable batteries aren't new, but these things sure are</title>
       <link>https://feed.onemores.top/tldr/XhxgnM3QQVk</link>
       <guid isPermaLink="false">yt-tldr-1798234536</guid>
