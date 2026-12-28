@@ -6,6 +6,18 @@
     <description>100-word TLDR + 20-word verification of saved YouTube videos.</description>
     <language>en</language>
     <item>
+      <title>40c3 - CCC - You are telling me a QR coded this - Make cool QR codes - Chaos Computer Club Congress</title>
+      <link>https://feed.onemores.top/tldr/MCeGj0OKUqU</link>
+      <guid isPermaLink="false">yt-tldr-1798493491</guid>
+      <pubDate>Mon, 28 Dec 2026 21:31:31 GMT</pubDate>
+      <description>&lt;div&gt;
+&lt;h2&gt;[TECH] How to design custom and artistic QR codes&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;TLDR:&lt;/strong&gt; The video explains the internal mechanics of QR codes, including modules, error correction, masks, and padding, and demonstrates how to creatively manipulate these elements. By understanding how error correction and data blocks work, creators can safely embed logos, art, and custom patterns into QR codes without breaking their scannability. This implies that QR codes are far more flexible than standard black-and-white grids, allowing for creative branding and visual design.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Verification:&lt;/strong&gt; Claim: QR codes can be heavily modified with art and color while remaining scannable. Fact: True, provided contrast, padding, and error correction thresholds are respected.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=MCeGj0OKUqU" target="_blank"&gt;&amp;#127905; Watch on YouTube&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;&lt;hr/&gt;&lt;p style="font-size:11px;color:#888;text-align:right;"&gt;&lt;em&gt;⚡ Summarized by Gateway/ytfeed-summarizer • Input: 7,256 tokens • Output: 206 tokens&lt;/em&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>Fiber vs. Fermented Foods: What a Stanford Gut Study Found</title>
       <link>https://feed.onemores.top/tldr/8P3_byDDimE</link>
       <guid isPermaLink="false">yt-tldr-1798448809</guid>
