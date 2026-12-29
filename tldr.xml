@@ -6,6 +6,30 @@
     <description>100-word TLDR + 20-word verification of saved YouTube videos.</description>
     <language>en</language>
     <item>
+      <title>The Economy Is Breaking Where Nobody Is Looking</title>
+      <link>https://feed.onemores.top/tldr/Py1wm4mjdkM</link>
+      <guid isPermaLink="false">yt-tldr-1798537586</guid>
+      <pubDate>Tue, 29 Dec 2026 09:46:26 GMT</pubDate>
+      <description>&lt;div&gt;
+&lt;h2&gt;[MONEY] Widening Junk-Bond Spreads Signal Credit Stress Beneath a Strong-Looking Economy&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;TLDR:&lt;/strong&gt; The video argues the economy's real warning signs are hiding in credit markets, not headline statistics. Spreads on triple-C "junk" bonds — the extra interest the riskiest firms pay over the government — have widened from about 9 to over 13 points this year, pushing their borrowing costs near 18%. Historically, stress starts with the weakest borrowers and climbs upward: the same pattern preceded the 2001 dot-com bust and the 2008 crisis, a dynamic economists call "flight to quality." Today, private-credit defaults have hit a record share and some banks are tightening lending to private lenders, yet nine in ten banks still report easy credit for mid-sized and large firms. Implication: growth and jobs data look backward, while lenders' nervousness looks forward — so today's surface calm may not last.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Verification:&lt;/strong&gt; Claims match public Fed loan-officer surveys and Kroll default data; the recession framing is the creator's interpretation, not settled fact.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=Py1wm4mjdkM" target="_blank"&gt;🎥 Watch on YouTube&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;&lt;hr/&gt;&lt;p style="font-size:11px;color:#888;text-align:right;"&gt;&lt;em&gt;⚡ Summarized by Gateway/ytfeed-summarizer • Input: 3,697 tokens • Output: 1,768 tokens&lt;/em&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
+      <title>Claude App Caught Secretly Scanning Computers…</title>
+      <link>https://feed.onemores.top/tldr/0Pav_jNfd-c</link>
+      <guid isPermaLink="false">yt-tldr-1798536964</guid>
+      <pubDate>Tue, 29 Dec 2026 09:36:04 GMT</pubDate>
+      <description>&lt;div&gt;
+&lt;h2&gt;[TECH] Anthropic Removes Hidden Scanning Module After Privacy Backlash&lt;/h2&gt;
+&lt;p&gt;&lt;strong&gt;TLDR:&lt;/strong&gt; The video reports that a researcher discovered "Umber Finch," a hidden module in the Claude desktop app that performed 153 system queries and collected 136 data fields, including hardware IDs and user behavior. Anthropic acknowledged this was an undisclosed test to detect account resellers and has since disabled the feature. The incident has triggered significant community outrage, with users accusing the company of hypocrisy regarding its safety commitments. Many are uninstalling the app, filing GDPR complaints, or reporting the software to Apple. A new open-source script allows users to check if the module ran on their specific machine, highlighting broader concerns about corporate transparency and user consent in AI development.&lt;/p&gt;
+&lt;p&gt;&lt;strong&gt;Verification:&lt;/strong&gt; Anthropic confirmed the test existed; the video accurately reports the company's admission and subsequent removal of the module.&lt;/p&gt;
+&lt;p&gt;&lt;a href="https://www.youtube.com/watch?v=0Pav_jNfd-c" target="_blank"&gt;🎥 Watch on YouTube&lt;/a&gt;&lt;/p&gt;
+&lt;/div&gt;&lt;hr/&gt;&lt;p style="font-size:11px;color:#888;text-align:right;"&gt;&lt;em&gt;⚡ Summarized by Gateway/ytfeed-summarizer • Input: 3,013 tokens • Output: 244 tokens&lt;/em&gt;&lt;/p&gt;</description>
+    </item>
+    <item>
       <title>40c3 - CCC - You are telling me a QR coded this - Make cool QR codes - Chaos Computer Club Congress</title>
       <link>https://feed.onemores.top/tldr/MCeGj0OKUqU</link>
       <guid isPermaLink="false">yt-tldr-1798493491</guid>
