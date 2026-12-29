@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-29T11:21:36Z</updated>
+  <updated>2026-12-29T11:36:50Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>Brazil leads leftwing Latin America in denouncing Trump’s Cuba attack</title>
+    <id>urn:newsdigest:e785bf1e560de4d8e12d1b2d90fbf7c5e2158590</id>
+    <link href="https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack" rel="alternate" />
+    <published>2026-12-29T11:36:50Z</published>
+    <updated>2026-12-29T11:36:50Z</updated>
+    <content type="html">&lt;p&gt;The US conducted strikes on Havana, Cuba. Brazil, Mexico, Russia, and China condemned the action, while Colombia and Argentina supported it. Reports agree on the location and involved parties but differ on the exact date.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/28/brazil-leftwing-latin-america-denounce-trump-cuba-attack"&gt;Brazil leads leftwing Latin America in denouncing Trump’s Cuba attack&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/video/20261229-us-strikes-on-cuba-divide-latin-america"&gt;US strikes on Cuba divide Latin America&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Thousands march in Havana to condemn US military strikes</title>
     <id>urn:newsdigest:ffbc2e620b7ef7434ee00a024d1613f2806b4778</id>
@@ -92,8 +100,8 @@
     <id>urn:newsdigest:85d7c8e68b2028ea126378a642a57b82446e604b</id>
     <link href="https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says" rel="alternate" />
     <published>2026-12-28T21:48:08Z</published>
-    <updated>2026-12-29T11:21:36Z</updated>
-    <content type="html">&lt;p&gt;Russian President Vladimir Putin told Finnish President Alexander Stubb that a Russian cruise missile that entered Finnish airspace last week did so due to a &amp;quot;technical malfunction,&amp;quot; according to Finland&amp;#x27;s presidency. Al Jazeera described the incident as &amp;quot;unintentional,&amp;quot; while both reports confirm the missile was shot down over central Finland.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says"&gt;Putin blames &amp;#x27;technical malfunction&amp;#x27; for Russian missile in Finland&amp;#x27;s airspace, president says&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss"&gt;Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia"&gt;A rare near-apology from Putin – but was Finland incursion really an accident?&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+    <updated>2026-12-29T11:36:50Z</updated>
+    <content type="html">&lt;p&gt;Russian President Vladimir Putin told Finnish President Alexander Stubb that a Russian cruise missile that entered Finnish airspace last week did so due to a &amp;quot;technical malfunction,&amp;quot; according to Finland&amp;#x27;s presidency. Al Jazeera described the incident as &amp;quot;unintentional,&amp;quot; while both reports confirm the missile was shot down over central Finland.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/europe/20261228-putin-blames-technical-malfunction-russian-missile-finland-airspace-president-says"&gt;Putin blames &amp;#x27;technical malfunction&amp;#x27; for Russian missile in Finland&amp;#x27;s airspace, president says&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/28/russian-strikes-kill-8-in-ukraine-as-putin-confirms-missile-entered-finland?traffic_source=rss"&gt;Russian strikes kill 8 in Ukraine as Putin confirms missile entered Finland&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/29/putin-apology-finland-missile-incursion-russia"&gt;A rare near-apology from Putin – but was Finland incursion really an accident?&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/video/20261229-putin-admits-responsibility-for-missile-entering-finland"&gt;Putin admits &amp;#x27;responsibility&amp;#x27; for missile entering Finland&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
     <title>Cubans in Miami celebrate US strikes on Cuba</title>
@@ -108,8 +116,8 @@
     <id>urn:newsdigest:ec34f1a20c34bcd8e925690215828a544fc4b0f1</id>
     <link href="https://www.theguardian.com/world/2026/dec/28/cuba-military-strike-us-congress-reaction" rel="alternate" />
     <published>2026-12-28T19:31:03Z</published>
-    <updated>2026-12-28T19:31:03Z</updated>
-    <content type="html">&lt;p&gt;The United States carried out airstrikes on Cuba, drawing responses from members of Congress. Democratic lawmakers accused President Trump of bypassing Congress and escalating tensions. The reports differ on Republican involvement: one describes condemnation from Democrats and some Republicans, while the other attributes the criticism to Democratic lawmakers.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/28/cuba-military-strike-us-congress-reaction"&gt;Democratic and Republican lawmakers condemn ‘unprovoked’ US airstrikes on Cuba&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba?traffic_source=rss"&gt;US Congress reacts to Trump’s military attack on Cuba&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+    <updated>2026-12-29T11:36:50Z</updated>
+    <content type="html">&lt;p&gt;The United States carried out airstrikes on Cuba, drawing responses from members of Congress. Democratic lawmakers accused President Trump of bypassing Congress and escalating tensions. The reports differ on Republican involvement: one describes condemnation from Democrats and some Republicans, while the other attributes the criticism to Democratic lawmakers.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/28/cuba-military-strike-us-congress-reaction"&gt;Democratic and Republican lawmakers condemn ‘unprovoked’ US airstrikes on Cuba&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/28/us-congress-reacts-to-trumps-military-attack-on-cuba?traffic_source=rss"&gt;US Congress reacts to Trump’s military attack on Cuba&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/video/20261229-democrats-vow-to-quickly-restrain-trump-on-cuba-once-they-take-power-in-congress"&gt;Democrats vow to quickly restrain Trump on Cuba once they take power in Congress&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
     <title>Seen and heard in Havana after US strikes on Cuba</title>
@@ -1598,13 +1606,5 @@
     <published>2026-12-17T20:46:47Z</published>
     <updated>2026-12-17T20:46:47Z</updated>
     <content type="html">&lt;p&gt;Nigeria&amp;#x27;s power grid collapsed for a second time within 24 hours, resulting in a nationwide blackout. The grid operator reported the collapse, and the event occurred across Nigeria.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/17/nigeria-suffers-nationwide-blackout-after-grid-collapses-twice-in-24-hours?traffic_source=rss"&gt;Nigeria suffers nationwide blackout after grid collapses twice in 24 hours&lt;/a&gt;&lt;/li&gt;&lt;li&gt;via r/worldnews: &lt;a href="https://www.reuters.com/business/energy/nigerias-power-grid-collapses-second-time-24-hours-operator-data-shows-2026-12-17/"&gt;Nigeria&amp;#x27;s power grid collapses for second time in 24 hours, operator data shows&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;&lt;p&gt;Reddit: &lt;a href="https://www.reddit.com/r/worldnews/comments/1yn5hoe/"&gt;36 points, 2 comments&lt;/a&gt; (&lt;a href="https://arctic-shift.photon-reddit.com/api/posts/ids?ids=1yn5hoe"&gt;archive&lt;/a&gt;)&lt;/p&gt;</content>
-  </entry>
-  <entry>
-    <title>With time running out, UN Security Council fails to break deadlock over UN chief</title>
-    <id>urn:newsdigest:7ae05499b379c58e7f37fdb85f279ceed4cd09e2</id>
-    <link href="https://www.france24.com/en/video/20261217-with-time-running-out-un-security-council-fails-to-break-deadlock-over-un-chief" rel="alternate" />
-    <published>2026-12-17T20:28:02Z</published>
-    <updated>2026-12-18T08:48:51Z</updated>
-    <content type="html">&lt;p&gt;The United Nations Security Council did not reach a consensus on a candidate to succeed Secretary‑General Antonio Guterres, whose term ends in two weeks. An informal poll of the council’s members showed no agreement among the major powers. The deadlock occurred during a meeting of the council in New York.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/video/20261217-with-time-running-out-un-security-council-fails-to-break-deadlock-over-un-chief"&gt;With time running out, UN Security Council fails to break deadlock over UN chief&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/features/2026/12/17/unsc-deadlock-why-the-united-nations-has-failed-to-appoint-its-next-leader?traffic_source=rss"&gt;UNSC deadlock: Why the United Nations has failed to appoint its next leader&lt;/a&gt;&lt;/li&gt;&lt;li&gt;DW: &lt;a href="https://www.dw.com/en/why-un-s-search-for-a-new-leader-has-proven-to-be-so-difficult/a-80260026?maca=en-rss-en-world-4025-rdf"&gt;Why UN&amp;#x27;s search for a new leader has proven to be so difficult&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
