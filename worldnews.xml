@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-30T20:14:01Z</updated>
+  <updated>2026-12-30T20:59:52Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>Massive El Niño-fuelled storm hits California, floods San Francisco airport tarmac</title>
+    <id>urn:newsdigest:3069e792ab774673a288fd406fd414cb32b183e9</id>
+    <link href="https://www.france24.com/en/video/20261230-massive-el-ni%C3%B1o-fuelled-storm-hits-california-floods-san-francisco-airport-tarmac" rel="alternate" />
+    <published>2026-12-30T20:59:52Z</published>
+    <updated>2026-12-30T20:59:52Z</updated>
+    <content type="html">&lt;p&gt;A massive winter storm fueled by El Niño struck California, causing flash flooding in the San Francisco Bay Area and submerging the San Francisco airport tarmac. The system, which brought nearly six inches of rain to Santa Cruz and Monterey counties, prompted the closure of Yosemite National Park and threatens to disrupt New Year&amp;#x27;s plans across the state.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/video/20261230-massive-el-ni%C3%B1o-fuelled-storm-hits-california-floods-san-francisco-airport-tarmac"&gt;Massive El Niño-fuelled storm hits California, floods San Francisco airport tarmac&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/us-news/2026/dec/30/california-flooding-storms-yosemite"&gt;Massive storm slams California, flooding towns and prompting Yosemite to close&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Could Havana invoke Cuba’s ‘War of the Whole People’ doctrine?</title>
     <id>urn:newsdigest:58758ccc0b852e3f334d8bf69333a6d049e6c158</id>
@@ -1598,13 +1606,5 @@
     <published>2026-12-19T11:20:00Z</published>
     <updated>2026-12-19T18:45:38Z</updated>
     <content type="html">&lt;p&gt;Severe floods in western Ecuador, linked to El Nino storms, have left at least 11 people dead and about a dozen missing, according to rescue workers. The flooding affected the towns of San Vicente and Manta.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/americas/20261219-several-people-dead-and-many-missing-after-floods-in-ecuador"&gt;Several dead and many missing after floods in Ecuador&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss"&gt;Powerful floods leave 11 dead and more missing in Ecuador&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino"&gt;At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>UN races to replace Guterres as deadline to appoint new leader looms</title>
-    <id>urn:newsdigest:44bc653b190dc2d478f05f5c4f16882dcb36fcde</id>
-    <link href="https://www.france24.com/en/americas/20261218-un-races-to-replace-guterres-as-deadline-to-appoint-new-leader-looms" rel="alternate" />
-    <published>2026-12-19T07:14:46Z</published>
-    <updated>2026-12-19T07:14:46Z</updated>
-    <content type="html">&lt;p&gt;The United Nations is reportedly set to appoint Catherine Pollard as interim leader after failing to select a new secretary-general before the December 31 deadline. However, reports differ on whether the organization is currently racing to replace outgoing head Antonio Guterres or has already moved to appoint a caretaker leader.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/americas/20261218-un-races-to-replace-guterres-as-deadline-to-appoint-new-leader-looms"&gt;UN races to replace Guterres as deadline to appoint new leader looms&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/19/un-to-appoint-caretaker-leader-after-failing-to-pick-new-secretary-general?traffic_source=rss"&gt;UN to appoint caretaker leader after failing to pick new secretary-general&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
