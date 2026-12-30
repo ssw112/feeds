@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-30T19:28:21Z</updated>
+  <updated>2026-12-30T19:43:35Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>Trump plans to ban money transfers from the US to Somalia</title>
+    <id>urn:newsdigest:6e15d0ba85b47220150a5f437ecf3cb12ad4af37</id>
+    <link href="https://www.france24.com/en/tv-shows/eye-on-africa/20261229-trump-plans-to-ban-money-transfers-from-the-us-to-somalia" rel="alternate" />
+    <published>2026-12-30T19:43:35Z</published>
+    <updated>2026-12-30T19:43:35Z</updated>
+    <content type="html">&lt;p&gt;The Somali government has urged the Trump administration to reverse a proposed ban on remittances from the United States to Somalia. Reports differ on whether the policy is a plan or a proposal, but the potential restriction threatens a financial lifeline that provided $3.13 billion to the country in 2025.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/tv-shows/eye-on-africa/20261229-trump-plans-to-ban-money-transfers-from-the-us-to-somalia"&gt;Trump plans to ban money transfers from the US to Somalia&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/video/newsfeed/2026/12/30/trump-us-remittance-ban-somalia?traffic_source=rss"&gt;Trump’s proposed Somalia remittance ban threatens a vital lifeline&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>German police suspect Leverkusen explosion that killed eight was deliberate</title>
     <id>urn:newsdigest:b15cb860574183296656c2e376c69f92af2c41ac</id>
@@ -1598,13 +1606,5 @@
     <published>2026-12-19T07:14:46Z</published>
     <updated>2026-12-19T10:18:32Z</updated>
     <content type="html">&lt;p&gt;UK Prime Minister Andy Burnham announced a plan to replace the House of Lords with an elected Senate. The proposal prompted an intervention from King Charles at Buckingham Palace. Burnham said the UK cannot become a “museum state.”&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/politics/2026/dec/18/andy-burnham-plan-to-abolish-lords-charles-intervention"&gt;Andy Burnham stands his ground over plan to abolish Lords despite Charles’s intervention&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/video/inside-story/2026/12/18/how-tricky-will-it-be-to-scrap-the-house-of-lords?traffic_source=rss"&gt;How tricky will it be to scrap the House of Lords?&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/tv-shows/spotlight/20261218-uk-pm-wants-to-replace-the-unelected-chamber-with-an-elected-senate"&gt;UK PM wants to replace the unelected chamber with an elected Senate&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/politics/2026/dec/19/burnham-kings-comments-abolish-house-of-lords"&gt;Burnham ‘welcomes’ king’s comments on plans to abolish House of Lords&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>Landslide kills 20 in Peru as El Niño continues to devastate Latin America</title>
-    <id>urn:newsdigest:925fae4b8ff3353d6461bc048d791ad0d3fec36e</id>
-    <link href="https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america" rel="alternate" />
-    <published>2026-12-19T07:14:46Z</published>
-    <updated>2026-12-19T07:14:46Z</updated>
-    <content type="html">&lt;p&gt;A mudslide in the Peruvian Andes has killed at least 20 people, with some reports citing a death toll of 21. Rescue teams are searching for 11 missing persons in Huancavelica. The disaster occurred in the Huancavelica region of Peru.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/environment/2026/dec/18/landslide-kills-20-in-peru-as-el-nino-continues-to-devastate-latin-america"&gt;Landslide kills 20 in Peru as El Niño continues to devastate Latin America&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/19/death-toll-from-mudslide-in-peruvian-andes-rises-to-21?traffic_source=rss"&gt;Death toll from mudslide in Peruvian Andes rises to 21&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
