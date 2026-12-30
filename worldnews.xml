@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-30T13:21:20Z</updated>
+  <updated>2026-12-30T13:36:33Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>Turkiye says Russian-made S-400 missile systems leave the country</title>
+    <id>urn:newsdigest:ba7cc4966c76adad3506f98c44e20992dd119442</id>
+    <link href="https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss" rel="alternate" />
+    <published>2026-12-30T13:36:33Z</published>
+    <updated>2026-12-30T13:36:33Z</updated>
+    <content type="html">&lt;p&gt;Turkey has removed Russian-made S-400 missile defence systems from its territory, with Ankara stating the systems are leaving the country. The move is part of Turkey’s plan to purchase F-35 fighter jets from the United States.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/30/turkiye-says-russian-made-s-400-missile-systems-leave-the-country?traffic_source=rss"&gt;Turkiye says Russian-made S-400 missile systems leave the country&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/europe/20261230-turkey-removes-russian-s-400s-in-major-step-towards-ending-us-dispute"&gt;Turkey removes Russian S-400s in major step towards ending US dispute&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Dune: Part Three gets China release despite row over Dalai Lama remarks</title>
     <id>urn:newsdigest:2c077e83d2457f5617b8bb7c69452a0f672e9a5a</id>
@@ -1598,13 +1606,5 @@
     <published>2026-12-18T16:11:07Z</published>
     <updated>2026-12-18T21:00:28Z</updated>
     <content type="html">&lt;p&gt;Japan announced a record increase in defence spending and overhauled its national security strategy. The government said the move reflects a strong sense of crisis and identifies China as its greatest strategic challenge, amid rising tensions over the Taiwan Strait.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/18/japan-announces-record-defence-spending-tells-citizens-prepare-for-conflict"&gt;Japan announces record defence spending as it tells citizens to prepare for conflict&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/video/20261218-japan-overhauls-defence-strategy-citing-strong-sense-of-crisis"&gt;Japan overhauls defence strategy citing &amp;#x27;strong sense of crisis&amp;#x27;&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news-analysis/2026/12/18/drones-arms-exports-whats-in-japans-new-national-security-strategy?traffic_source=rss"&gt;Drones, arms exports: What’s in Japan’s new national security strategy?&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>Philippines’ ousted VP Sara Duterte calls impeachment ‘no surprise’</title>
-    <id>urn:newsdigest:4fb09eea908bf930c59f3a25ec700200d77cd6c8</id>
-    <link href="https://www.aljazeera.com/video/newsfeed/2026/12/18/philippines-ousted-vp-sara-duterte-calls-impeachment-no?traffic_source=rss" rel="alternate" />
-    <published>2026-12-18T14:22:39Z</published>
-    <updated>2026-12-19T00:07:25Z</updated>
-    <content type="html">&lt;p&gt;Former Philippine Vice President Sara Duterte stated that her impeachment came as no surprise and that she had not lobbied senators. The ouster has upended the nation’s 2028 presidential race.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/video/newsfeed/2026/12/18/philippines-ousted-vp-sara-duterte-calls-impeachment-no?traffic_source=rss"&gt;Philippines’ ousted VP Sara Duterte calls impeachment ‘no surprise’&lt;/a&gt;&lt;/li&gt;&lt;li&gt;DW: &lt;a href="https://www.dw.com/en/what-sara-duterte-s-ouster-means-for-philippine-politics/a-80262201?maca=en-rss-en-world-4025-rdf"&gt;What Sara Duterte&amp;#x27;s ouster means for Philippine politics&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/opinions/2026/12/18/sara-dutertes-impeachment-is-no-victory-for-philippine-democracy?traffic_source=rss"&gt;Sara Duterte’s impeachment is no victory for Philippine democracy&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
