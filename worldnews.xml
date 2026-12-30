@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-30T20:59:52Z</updated>
+  <updated>2026-12-30T21:45:27Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>Israeli intelligence links Iran to alleged Cuban drone threat to US</title>
+    <id>urn:newsdigest:373d28052c6c6a42391d5d0b5ed0d41a5f3c469f</id>
+    <link href="https://www.france24.com/en/israeli-intelligence-links-iran-to-alleged-cuban-drone-threat-to-us" rel="alternate" />
+    <published>2026-12-30T21:45:27Z</published>
+    <updated>2026-12-30T21:45:27Z</updated>
+    <content type="html">&lt;p&gt;Israeli intelligence reportedly briefed Donald Trump in 2025 on an alleged Iranian supply of drones to Cuba that could pose a threat to US targets, with one report dating the briefing to June 2025. Israeli Prime Minister Benjamin Netanyahu has denied knowledge of the intelligence sharing, contradicting the reports that Israel provided it.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/israeli-intelligence-links-iran-to-alleged-cuban-drone-threat-to-us"&gt;Israeli intelligence links Iran to alleged Cuban drone threat to US&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/30/netanyahu-denies-knowledge-of-israel-intel-sharing-on-iran-drones-in-cuba?traffic_source=rss"&gt;Netanyahu denies knowledge of Israel intel-sharing on Iran drones in Cuba&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Massive El Niño-fuelled storm hits California, floods San Francisco airport tarmac</title>
     <id>urn:newsdigest:3069e792ab774673a288fd406fd414cb32b183e9</id>
@@ -1598,13 +1606,5 @@
     <published>2026-12-19T12:05:16Z</published>
     <updated>2026-12-19T12:05:16Z</updated>
     <content type="html">&lt;p&gt;David Lisnard, the mayor of Cannes, has surged into third place in France’s presidential election race. The right-wing politician, who advocates for free markets, reduced public spending, and stricter immigration rules, has drawn support from voters within France’s traditional right.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/19/who-is-david-lisnard-the-cannes-mayor-shaking-up-french-presidential-race?traffic_source=rss"&gt;Who is David Lisnard, the Cannes mayor shaking up French presidential race?&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/live-news/20261219-yes-we-cannes-french-right-finds-a-new-free-market-star"&gt;&amp;#x27;Yes, we Cannes&amp;#x27;: French right finds a new free market star&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>Several dead and many missing after floods in Ecuador</title>
-    <id>urn:newsdigest:e3559bf7c25a48dc54aa32225a1e49b4b3623ac3</id>
-    <link href="https://www.france24.com/en/americas/20261219-several-people-dead-and-many-missing-after-floods-in-ecuador" rel="alternate" />
-    <published>2026-12-19T11:20:00Z</published>
-    <updated>2026-12-19T18:45:38Z</updated>
-    <content type="html">&lt;p&gt;Severe floods in western Ecuador, linked to El Nino storms, have left at least 11 people dead and about a dozen missing, according to rescue workers. The flooding affected the towns of San Vicente and Manta.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/americas/20261219-several-people-dead-and-many-missing-after-floods-in-ecuador"&gt;Several dead and many missing after floods in Ecuador&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/19/powerful-floods-leave-11-dead-and-more-missing-in-ecuador?traffic_source=rss"&gt;Powerful floods leave 11 dead and more missing in Ecuador&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/19/many-dead-ecuador-catastrophic-rains-el-nino"&gt;At least 12 dead in Ecuador after catastrophic rains fuelled by El Niño&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
