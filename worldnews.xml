@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-30T14:53:12Z</updated>
+  <updated>2026-12-30T15:08:32Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>Widespread power cuts as Russia strikes ahead of truce</title>
+    <id>urn:newsdigest:02e5ac735ab432becbd63936a143c39e00f750f1</id>
+    <link href="https://www.france24.com/en/widespread-power-cuts-as-russia-strikes-ahead-of-truce" rel="alternate" />
+    <published>2026-12-30T15:08:32Z</published>
+    <updated>2026-12-30T15:08:32Z</updated>
+    <content type="html">&lt;p&gt;Russia launched a missile and drone attack on Ukraine overnight, striking energy, heating and water infrastructure and cutting electricity and water supplies across multiple regions, including the capital, Kyiv. Ukrainian officials said the attack involved more than 50 missiles and 350 drones, and that strikes on Kyiv killed at least one person and injured several others, including a 14-year-old girl. The attack came hours before a planned 48-hour New Year truce.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/widespread-power-cuts-as-russia-strikes-ahead-of-truce"&gt;Widespread power cuts as Russia strikes ahead of truce&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/russian-barrage-hits-ukraine-hours-before-new-year-truce"&gt;Russian barrage hits Ukraine hours before New Year truce&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/30/ukraine-hit-by-huge-missile-and-drone-attack-on-eve-of-new-year-ceasefire"&gt;Ukraine hit by huge missile and drone attack on eve of new year ceasefire&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>What’s driving Marco Rubio, mastermind behind US strike on Cuba?</title>
     <id>urn:newsdigest:638ae8e15e4e9b4b286c758a8cbdffabae3d3486</id>
@@ -1598,13 +1606,5 @@
     <published>2026-12-19T07:14:46Z</published>
     <updated>2026-12-19T07:14:46Z</updated>
     <content type="html">&lt;p&gt;US Defense Secretary Pete Hegseth delivered a speech summarizing his worldview as &amp;quot;bibles, babies, borders and bullets&amp;quot; during an appearance at a Turning Point USA event. Reports differed on whether the speech was described as bizarre or campaign-style.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/us-news/2026/dec/18/pete-hegseth-turning-point-speech"&gt;‘Bibles, babies, borders and bullets’: Pete Hegseth sums up worldview in bizarre Turning Point speech&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/video/newsfeed/2026/12/19/hegseth-casts-himself-apart-from-boring-conservatives?traffic_source=rss"&gt;Hegseth casts himself apart from ‘boring’ conservatives&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>Trump threatens to pull US troops in meeting with South Korean leader</title>
-    <id>urn:newsdigest:34261788f61b2be0b72dff69f8b26ed21bc57efe</id>
-    <link href="https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss" rel="alternate" />
-    <published>2026-12-19T07:14:46Z</published>
-    <updated>2026-12-19T09:32:29Z</updated>
-    <content type="html">&lt;p&gt;In his Mar-a-Lago meeting with Lee Jae Myung, the US president also said he planned to meet with North Korea’s Kim Jong-un ‘sometime next year’ Donald Trump warned South Korea’s president that he would pull American troops out of the country unless Seoul reduces the US trade deficit and takes more of the financial burden, as he also teased a future meeting with North Korean leader Kim Jong-un.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/video/newsfeed/2026/12/19/trump-threatens-to-pull-us-troops-in-meeting-with-south-korean-leader?traffic_source=rss"&gt;Trump threatens to pull US troops in meeting with South Korean leader&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/19/trump-tells-south-korean-president-us-troops-will-be-pulled-unless-trade-deficit-reduced"&gt;Trump tells South Korean president US troops will be pulled unless trade deficit reduced&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/19/trump-threatens-to-pull-us-troops-from-south-korea-over-trade-deficit?traffic_source=rss"&gt;Trump threatens to pull US troops from South Korea over trade deficit&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
