@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-31T17:19:08Z</updated>
+  <updated>2026-12-31T17:34:28Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>Russia-Ukraine New Year's truce appears to hold</title>
+    <id>urn:newsdigest:65847ae0ac738b8554829ab9319e3c63b5409098</id>
+    <link href="https://www.france24.com/en/video/20261231-russia-ukraine-new-year-s-truce-appears-to-hold" rel="alternate" />
+    <published>2026-12-31T17:34:28Z</published>
+    <updated>2026-12-31T17:34:28Z</updated>
+    <content type="html">&lt;p&gt;A 48‑hour New Year ceasefire between Russia and Ukraine began late Wednesday and ended after 48 hours. The truce was observed in Ukraine, with residents in Kyiv reporting a quiet morning. Some reports say the truce held, while others say it ended.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/video/20261231-russia-ukraine-new-year-s-truce-appears-to-hold"&gt;Russia-Ukraine New Year&amp;#x27;s truce appears to hold&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/video/20261231-ukrainians-welcome-48-hour-new-year-truce-but-fear-what-comes-next"&gt;Ukrainians welcome 48-hour New Year truce but fear what comes next&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/31/ukraine-new-year-power-outages-threat-attacks-ceasefire-ends"&gt;Ukrainians to enter new year with power outages and threat of attacks as ceasefire ends&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Trump signs bill banning Chinese car sales in US until at least 2042</title>
     <id>urn:newsdigest:90d4f8793688f6747a55c1eef647356741caf7b7</id>
@@ -1598,13 +1606,5 @@
     <published>2026-12-20T09:23:54Z</published>
     <updated>2026-12-20T09:23:54Z</updated>
     <content type="html">&lt;p&gt;Liverpool defeated Tottenham Hotspur 2-1 in a Premier League match, with Cody Gakpo scoring both goals for Liverpool and James Maddison scoring for Tottenham. The win moved Liverpool back up to third place in the league standings.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/sports/2026/12/19/liverpool-edge-tottenham-hotspur-2-1-thanks-to-gakpo-brace?traffic_source=rss"&gt;Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/tv-shows/sports/20261220-cody-gakpo-hits-brace-as-liverpool-return-to-winning-ways-against-spurs"&gt;Cody Gakpo hits brace as Liverpool return to winning ways against Spurs&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>Three survivors rescued after US boat strike in Pacific</title>
-    <id>urn:newsdigest:b2a36b8d66bcd291823533a8c9e10d585d9aef3a</id>
-    <link href="https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss" rel="alternate" />
-    <published>2026-12-20T07:06:38Z</published>
-    <updated>2026-12-20T07:06:38Z</updated>
-    <content type="html">&lt;p&gt;The US military struck a small vessel in the eastern Pacific Ocean allegedly linked to drug trafficking, an operation that left three survivors who were subsequently rescued. This incident is part of the Trump administration’s campaign against alleged drug traffickers.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/19/three-survivors-rescued-after-us-boat-strike-in-pacific?traffic_source=rss"&gt;Three survivors rescued after US boat strike in Pacific&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/us-news/2026/dec/19/us-strike-alleged-drug-vessel-survivors"&gt;US strike on alleged drug vessel in Pacific Ocean leaves three survivors&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
