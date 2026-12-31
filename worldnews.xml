@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-31T17:34:28Z</updated>
+  <updated>2026-12-31T17:49:39Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>Ten events that defined 2026: War in Iran, French student protests and the US midterms 'blunami'</title>
+    <id>urn:newsdigest:5f393981b4cf54c452871db8c318d1a2713ae8b4</id>
+    <link href="https://www.france24.com/en/americas/20261231-ten-events-that-defined-2026-war-in-iran-french-student-protests-and-the-us-midterms-blunami" rel="alternate" />
+    <published>2026-12-31T17:49:39Z</published>
+    <updated>2026-12-31T17:49:39Z</updated>
+    <content type="html">&lt;p&gt;News organizations have published year-in-review retrospectives of 2026 covering events in Venezuela, Iran, France, the United States, Gaza, and Ukraine. The events cited include the war involving Iran, the capture of Venezuelan President Nicolás Maduro in a US raid, French student protests, the US midterm elections, and the conflicts in Gaza and Ukraine, with one roundup also listing a US strike on Cuba. One retrospective identified ten events that shaped the year, including midterm results it said positioned Democrats to rein in President Donald Trump, while the other did not specify a number of events.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/americas/20261231-ten-events-that-defined-2026-war-in-iran-french-student-protests-and-the-us-midterms-blunami"&gt;Ten events that defined 2026: War in Iran, French student protests and the US midterms &amp;#x27;blunami&amp;#x27;&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/video/20261231-from-the-capture-of-maduro-to-french-students-protests-the-events-that-defined-2026"&gt;From the capture of Maduro to French students protests: The events that defined 2026&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/video/newsfeed/2026/12/31/2026-year-in-review-biggest-world-news-stories?traffic_source=rss"&gt;2026 in review: Wars, elections and the year’s biggest stories&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Russia-Ukraine New Year's truce appears to hold</title>
     <id>urn:newsdigest:65847ae0ac738b8554829ab9319e3c63b5409098</id>
@@ -1598,13 +1606,5 @@
     <published>2026-12-20T11:56:01Z</published>
     <updated>2026-12-21T05:53:42Z</updated>
     <content type="html">&lt;p&gt;Heavy rain triggered a mudslide in a coastal town in Ecuador, prompting rescue workers to search for survivors. President Daniel Noboa said the rains were intensified by a strong El Niño event.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/video/newsfeed/2026/12/20/heavy-rain-triggers-powerful-mudslide-in-ecuador?traffic_source=rss"&gt;Heavy rain triggers powerful mudslide in Ecuador&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/video/20261220-ecuador-searches-for-the-missing-after-heavy-rains-turbocharged-by-el-ni%C3%B1o"&gt;Ecuador searches for the missing after heavy rains turbocharged by El Niño&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/americas/20261221-ecuador-el-ni%C3%B1o-related-flood-death-toll-more-than-doubles-to-19"&gt;Ecuador&amp;#x27;s El Niño-related flood death toll more than doubles to 19&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/21/death-toll-rises-to-19-in-ecuador-floods-linked-to-el-nino?traffic_source=rss"&gt;Death toll rises to 19 in Ecuador floods linked to El Nino&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace</title>
-    <id>urn:newsdigest:80e0856861b21f6e39c3b6be8f12193a6e4ae14b</id>
-    <link href="https://www.aljazeera.com/sports/2026/12/19/liverpool-edge-tottenham-hotspur-2-1-thanks-to-gakpo-brace?traffic_source=rss" rel="alternate" />
-    <published>2026-12-20T09:23:54Z</published>
-    <updated>2026-12-20T09:23:54Z</updated>
-    <content type="html">&lt;p&gt;Liverpool defeated Tottenham Hotspur 2-1 in a Premier League match, with Cody Gakpo scoring both goals for Liverpool and James Maddison scoring for Tottenham. The win moved Liverpool back up to third place in the league standings.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/sports/2026/12/19/liverpool-edge-tottenham-hotspur-2-1-thanks-to-gakpo-brace?traffic_source=rss"&gt;Liverpool edge Tottenham Hotspur 2-1 thanks to Gakpo brace&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/tv-shows/sports/20261220-cody-gakpo-hits-brace-as-liverpool-return-to-winning-ways-against-spurs"&gt;Cody Gakpo hits brace as Liverpool return to winning ways against Spurs&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
