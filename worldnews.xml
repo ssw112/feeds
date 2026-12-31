@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-31T09:24:59Z</updated>
+  <updated>2026-12-31T11:12:05Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>New York gears up for iconic New Year’s Eve countdown</title>
+    <id>urn:newsdigest:acacf6fde5e4095341aecb5f42c1d2e3664935eb</id>
+    <link href="https://www.france24.com/en/new-york-gears-up-for-iconic-new-year-s-eve-countdown" rel="alternate" />
+    <published>2026-12-31T11:12:05Z</published>
+    <updated>2026-12-31T11:12:05Z</updated>
+    <content type="html">&lt;p&gt;New York City is preparing for the 2027 New Year’s Eve countdown in Times Square, with thousands of people expected to gather. Celebrations are also taking place worldwide, featuring fireworks and light shows.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/new-york-gears-up-for-iconic-new-year-s-eve-countdown"&gt;New York gears up for iconic New Year’s Eve countdown&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/gallery/2026/12/31/photos-new-year-2027-celebrations-around-the-world?traffic_source=rss"&gt;Photos: New Year 2027 celebrations around the world&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Trump reportedly mulling new attacks on Iran</title>
     <id>urn:newsdigest:5632c33ef519c51cad33d5fb4be35c1059401d4c</id>
@@ -1598,13 +1606,5 @@
     <published>2026-12-19T18:15:26Z</published>
     <updated>2026-12-19T18:15:26Z</updated>
     <content type="html">&lt;p&gt;Advance screenings of Dune: Part Three were cancelled in China after the film’s costume designer said an outfit worn by Timothée Chalamet was inspired by a previous Tibetan leader. Tickets remain on sale for the film’s nationwide release.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment"&gt;First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss"&gt;China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN</title>
-    <id>urn:newsdigest:34902b08e15b1c02a2d56eb80b02a6a6377a7662</id>
-    <link href="https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un?traffic_source=rss" rel="alternate" />
-    <published>2026-12-19T16:58:25Z</published>
-    <updated>2026-12-19T16:58:25Z</updated>
-    <content type="html">&lt;p&gt;Aid needs are rising in Chad as tens of thousands of people flee the ongoing conflict in Sudan, according to the United Nations Refugee Agency. Officials report that Chad has become the front line of what they describe as the world&amp;#x27;s largest displacement and humanitarian crisis, with no peace deal currently in sight.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/18/aid-needs-rising-in-chad-as-tens-of-thousands-flee-sudan-conflict-un?traffic_source=rss"&gt;Aid needs rising in Chad as tens of thousands flee Sudan conflict: UN&lt;/a&gt;&lt;/li&gt;&lt;li&gt;DW: &lt;a href="https://www.dw.com/en/sudan-war-still-world-s-largest-humanitarian-crisis/a-80263413?maca=en-rss-en-world-4025-rdf"&gt;Sudan war still world&amp;#x27;s largest humanitarian crisis&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
