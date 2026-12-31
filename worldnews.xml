@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-31T07:38:22Z</updated>
+  <updated>2026-12-31T08:39:13Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends</title>
+    <id>urn:newsdigest:24988db0425e9addb57768178a591f49f961544c</id>
+    <link href="https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss" rel="alternate" />
+    <published>2026-12-31T08:39:13Z</published>
+    <updated>2026-12-31T08:39:13Z</updated>
+    <content type="html">&lt;p&gt;UN Secretary-General Antonio Guterres on Wednesday praised the UN Interim Force in Lebanon (UNIFIL), saying the mission had &amp;quot;saved countless lives,&amp;quot; ahead of the peacekeepers&amp;#x27; mandate ending on Thursday. Despite the mandate&amp;#x27;s end, UNIFIL is to complete its withdrawal from Lebanon by the end of 2027.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/31/guterres-praises-unifil-mission-in-lebanon-as-peacekeepers-mandate-ends?traffic_source=rss"&gt;Guterres praises UNIFIL mission in Lebanon as peacekeepers’ mandate ends&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/middle-east/20261231-guterres-hails-un-peacekeepers-in-lebanon-before-mandate-expires"&gt;Guterres hails UN peacekeepers in Lebanon before mandate expires&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Russian attacks on Ukraine kill at least one, trap miners underground</title>
     <id>urn:newsdigest:b85b830d5b2585238e00b07add083acc235b747c</id>
@@ -1598,13 +1606,5 @@
     <published>2026-12-19T16:43:22Z</published>
     <updated>2026-12-19T16:43:22Z</updated>
     <content type="html">&lt;p&gt;The U.S. administration is advancing a proposed roughly $7 billion sale of offensive weapons to Israel, with the move reported to Congress. The effort is being coordinated from Washington as the Trump administration prepares to host Israel’s new prime minister.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/19/what-we-know-about-proposed-7bn-weapons-transfer-from-the-us-to-israel?traffic_source=rss"&gt;Proposed $7bn US weapons deal for Israel: What we know&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/us-news/2026/dec/19/trump-israel-weapons"&gt;Trump administration reportedly moves to send Israel $7bn in offensive weapons&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>Rubio clears way to deport Somali refugees without permanent residence</title>
-    <id>urn:newsdigest:b33225220ca135a2694668958793b1cf90e6bba1</id>
-    <link href="https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss" rel="alternate" />
-    <published>2026-12-19T16:28:14Z</published>
-    <updated>2026-12-19T17:13:43Z</updated>
-    <content type="html">&lt;p&gt;U.S. Secretary of State Marco Rubio has authorized the deportation of Somali refugees residing in the United States who do not hold permanent residence status. The State Department cited national security concerns as the basis for the decision, which allows the Department of Homeland Security to initiate removal proceedings.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss"&gt;Rubio clears way to deport Somali refugees without permanent residence&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss"&gt;Somali refugees in the US face deportation under new plans&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department"&gt;Rubio says Somali refugees in US without permanent residence status can be deported&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/us-says-somali-refugees-without-permanent-residence-can-be-deported"&gt;US says Somali refugees without permanent residence can be deported&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
