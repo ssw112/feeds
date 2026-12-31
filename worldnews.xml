@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-31T13:14:06Z</updated>
+  <updated>2026-12-31T13:29:50Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>Israel killed one Palestinian every six hours in 2026, B’Tselem says</title>
+    <id>urn:newsdigest:f34e641d0de278b0cfefbe8524278e4301a4dc78</id>
+    <link href="https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says?traffic_source=rss" rel="alternate" />
+    <published>2026-12-31T13:29:50Z</published>
+    <updated>2026-12-31T13:29:50Z</updated>
+    <content type="html">&lt;p&gt;In 2026, the Israeli human rights group B’Tselem reported that 1,535 Palestinians were killed in the occupied West Bank, while demolitions reached a 20-year high. Concurrently, a Palestinian-American citizen was reported to be on a hunger strike in an Israeli prison in the West Bank to protest his detention without charge and poor prison conditions.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/31/israel-killed-one-palestinian-every-six-hours-in-2026-btselem-says?traffic_source=rss"&gt;Israel killed one Palestinian every six hours in 2026, B’Tselem says&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/31/palestinian-american-goes-on-hunger-strike-in-israeli-detention"&gt;Palestinian-American goes on hunger strike in Israeli detention&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Heaviest snowfall in decades kills at least 25 people in Kashmir</title>
     <id>urn:newsdigest:dcd52f03c512836d3b6c6e83d541af998682d169</id>
@@ -1598,13 +1606,5 @@
     <published>2026-12-20T07:06:38Z</published>
     <updated>2026-12-20T13:43:59Z</updated>
     <content type="html">&lt;p&gt;US Vice President JD Vance delivered a speech at the Turning Point USA convention in Phoenix, Arizona, on Saturday, where he was met with boos and chants from attendees. The reports do not disagree on the location or the nature of the crowd&amp;#x27;s reaction, though one notes the use of pre-recorded cheers by organizers while the other highlights specific chants against Vance.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/us-news/2026/dec/19/jd-vance-turning-point-convention"&gt;Vance fights through jeers and boos to give populist speech at Turning Point convention&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/20/us-vice-president-jd-vance-jeered-at-conservative-convention?traffic_source=rss"&gt;US Vice President JD Vance jeered at conservative convention&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/video/newsfeed/2026/12/20/jd-vance-booed-and-heckled-at-conservative-conference-in-arizona?traffic_source=rss"&gt;JD Vance booed and heckled at conservative conference in Arizona&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/us-vice-president-jd-vance-booed-and-heckled-during-his-speech"&gt;US Vice President JD Vance booed and heckled during his speech&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more</title>
-    <id>urn:newsdigest:92b2df3c28a02829ae5da2ee553e7d3b7aa3d151</id>
-    <link href="https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more" rel="alternate" />
-    <published>2026-12-20T07:06:38Z</published>
-    <updated>2026-12-20T09:38:58Z</updated>
-    <content type="html">&lt;p&gt;Australia&amp;#x27;s Department of Home Affairs was hit by a cyberattack, prompting the agency to take several online forms and portals offline on Sunday. The incident also affected retailers including Aldi and Kmart.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/australia-news/2026/dec/20/home-affairs-aldi-kmart-among-latest-affected-by-cyber-attacks-as-australia-braces-for-more"&gt;Home affairs, Aldi, Kmart among latest affected by cyber-attacks as Australia braces for more&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/technology/2026/dec/20/australias-summer-of-cyber-attacks-why-there-may-be-no-end-in-sight-for-the-hackpocalypse"&gt;Australia’s summer of cyber-attacks: why there may be no end in sight for the hackpocalypse | Josh Taylor&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/video/newsfeed/2026/12/20/australias-department-of-home-affairs-hit-by-cyberattack?traffic_source=rss"&gt;Australia’s Department of Home Affairs hit by cyberattack&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/20/cyberattack-hits-australias-home-affairs-department?traffic_source=rss"&gt;Cyberattack hits Australia’s Home Affairs Department&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
