@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-31T07:07:45Z</updated>
+  <updated>2026-12-31T07:23:08Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>Russian attacks on Ukraine kill at least one, trap miners underground</title>
+    <id>urn:newsdigest:b85b830d5b2585238e00b07add083acc235b747c</id>
+    <link href="https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss" rel="alternate" />
+    <published>2026-12-31T07:23:08Z</published>
+    <updated>2026-12-31T07:23:08Z</updated>
+    <content type="html">&lt;p&gt;Russian attacks on Ukraine killed at least one person and trapped miners underground, while power cuts affected Kyiv and nine other regions. The attacks occurred hours before a New Year ceasefire between Russia and Ukraine went into effect. The ceasefire began early Thursday, following a prisoner exchange and continued blackouts caused by Russian strikes, with Ukraine also conducting retaliatory strikes.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/30/russian-attacks-on-ukraine-kill-at-least-one-trap-miners-underground?traffic_source=rss"&gt;Russian attacks on Ukraine kill at least one, trap miners underground&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/europe/20261231-live-new-year-s-ceasefire-between-ukraine-and-russia-begins-as-us-monitors"&gt;Live: Ceasefire in effect between Ukraine and Russia as US monitors&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Global temperatures rise again as record-breaking El Niño wreaks havoc</title>
     <id>urn:newsdigest:68bf0d34ec2749d077dbf5e20eacd902f8d99143</id>
@@ -1598,13 +1606,5 @@
     <published>2026-12-19T16:28:14Z</published>
     <updated>2026-12-19T17:13:43Z</updated>
     <content type="html">&lt;p&gt;U.S. Secretary of State Marco Rubio has authorized the deportation of Somali refugees residing in the United States who do not hold permanent residence status. The State Department cited national security concerns as the basis for the decision, which allows the Department of Homeland Security to initiate removal proceedings.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/19/rubio-clears-way-to-deport-somali-refugees-without-permanent-residence?traffic_source=rss"&gt;Rubio clears way to deport Somali refugees without permanent residence&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/video/newsfeed/2026/12/19/somali-refugees-in-the-us-face-deportation-under-new-plans?traffic_source=rss"&gt;Somali refugees in the US face deportation under new plans&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/us-news/2026/dec/19/somali-refugee-deportations-rubio-state-department"&gt;Rubio says Somali refugees in US without permanent residence status can be deported&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/us-says-somali-refugees-without-permanent-residence-can-be-deported"&gt;US says Somali refugees without permanent residence can be deported&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>US soldier who helped capture Maduro convicted for betting on ex-Venezuelan leader’s ouster</title>
-    <id>urn:newsdigest:fb18d0bd26f1cefa38617532602eeb266ba7465f</id>
-    <link href="https://www.france24.com/en/americas/20261219-us-soldier-who-helped-capture-maduro-convicted-for-betting-on-ex-venezuelan-leader-s-ouster" rel="alternate" />
-    <published>2026-12-19T15:38:01Z</published>
-    <updated>2026-12-19T15:38:01Z</updated>
-    <content type="html">&lt;p&gt;US soldier Gannon Van Dyke was convicted of wire fraud for online bets on the ouster of Nicolas Maduro of Venezuela and acquitted on other charges. Reports differ on whether he helped capture Maduro. Sentencing is set for June 25 before a federal judge.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/americas/20261219-us-soldier-who-helped-capture-maduro-convicted-for-betting-on-ex-venezuelan-leader-s-ouster"&gt;US soldier who helped capture Maduro convicted for betting on ex-Venezuelan leader’s ouster&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/19/us-soldier-convicted-over-nicolas-maduro-polymarket-bets-acquitted-on-others?traffic_source=rss"&gt;US soldier convicted over Nicolas Maduro Polymarket bets, acquitted on others&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
