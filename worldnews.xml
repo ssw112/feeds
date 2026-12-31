@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2026-12-31T11:27:20Z</updated>
+  <updated>2026-12-31T12:28:19Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>Tour bus cliff crash kills 23 tourists in eastern Turkey</title>
+    <id>urn:newsdigest:990b84120bbde5ab8f5227f39a87eb303df2cb73</id>
+    <link href="https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed" rel="alternate" />
+    <published>2026-12-31T12:28:19Z</published>
+    <updated>2026-12-31T12:28:19Z</updated>
+    <content type="html">&lt;p&gt;A tour bus carrying tourists from eastern Turkey to Georgia veered off an icy road in the Tortum district of Erzurum province, killing at least 23 people and injuring 25. Reports differ on whether the bus fell about 50 meters or overturned after plunging down a slope.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/food/2026/dec/31/turkey-bus-crash-tourists-killed"&gt;Tour bus cliff crash kills 23 tourists in eastern Turkey&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/31/bus-crash-in-eastern-turkiye-kills-at-least-23-people-injures-25?traffic_source=rss"&gt;Bus crash in eastern Turkiye kills at least 23 people, injures 25&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/video/newsfeed/2026/12/31/dozens-killed-after-tour-bus-plunges-down-slope-in-turkiye?traffic_source=rss"&gt;Dozens killed after tour bus plunges down slope in Turkiye&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>New York gears up for iconic New Year’s Eve countdown</title>
     <id>urn:newsdigest:acacf6fde5e4095341aecb5f42c1d2e3664935eb</id>
@@ -1598,13 +1606,5 @@
     <published>2026-12-19T19:00:42Z</published>
     <updated>2026-12-19T19:00:42Z</updated>
     <content type="html">&lt;p&gt;An Israeli strike on a United Nations post in southern Syria killed four Nepali peacekeepers. The families of the soldiers and Nepal’s foreign minister have called for accountability, while the Syrian government has joined the demand. Both Nepal and Syria are urging an independent United Nations investigation into the incident.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/features/2026/12/19/we-need-justice-families-mourn-nepali-troops-killed-by-israel-in-syria?traffic_source=rss"&gt;‘We need justice’: Families mourn Nepali soldiers killed by Israel in Syria&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/19/nepal-syria-want-accountability-after-israeli-strike-killed-peacekeepers?traffic_source=rss"&gt;Nepal, Syria want ‘accountability’ after Israeli strike killed peacekeepers&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/video/newsfeed/2026/12/19/nepal-syria-press-israel-for-accountability-over-peacekeepers-deaths?traffic_source=rss"&gt;Nepal, Syria press Israel for accountability over peacekeepers’ deaths&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/middle-east/20261219-nepal-syria-demand-independent-un-probe-of-israeli-strike-that-killed-four-peacekeepers"&gt;Nepal, Syria demand independent UN probe of Israeli strike that killed four peacekeepers&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment</title>
-    <id>urn:newsdigest:3f492de9154b1291552c7e892d5c98122d37aaed</id>
-    <link href="https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment" rel="alternate" />
-    <published>2026-12-19T18:15:26Z</published>
-    <updated>2026-12-19T18:15:26Z</updated>
-    <content type="html">&lt;p&gt;Advance screenings of Dune: Part Three were cancelled in China after the film’s costume designer said an outfit worn by Timothée Chalamet was inspired by a previous Tibetan leader. Tickets remain on sale for the film’s nationwide release.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/18/first-showings-of-dune-part-three-in-china-reportedly-cancelled-after-dalai-lama-comment"&gt;First showings of Dune: Part Three in China reportedly cancelled after Dalai Lama comment&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/19/china-scraps-dune-premiere-amid-dalai-lama-inspired-costume-controversy?traffic_source=rss"&gt;China scraps ‘Dune’ premiere amid Dalai Lama-inspired costume controversy&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
