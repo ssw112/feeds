@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2027-01-01T18:00:42Z</updated>
+  <updated>2027-01-01T20:33:08Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>Unifil begins final year in Lebanon</title>
+    <id>urn:newsdigest:bf974095ed614e87cb61604e5cbd343fc1d3587e</id>
+    <link href="https://www.france24.com/en/unifil-begins-final-year-in-lebanon" rel="alternate" />
+    <published>2027-01-01T20:33:08Z</published>
+    <updated>2027-01-01T20:33:08Z</updated>
+    <content type="html">&lt;p&gt;The United Nations peacekeeping force known as UNIFIL has begun its withdrawal from southern Lebanon following the conclusion of its mandate on December 31. Reports differ on whether the mission is entering its final year or ending its nearly 50-year presence in the region.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/unifil-begins-final-year-in-lebanon"&gt;Unifil begins final year in Lebanon&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2027/1/1/un-peacekeepers-begin-phased-withdrawal-from-lebanon-after-mandate-ends?traffic_source=rss"&gt;UN peacekeepers begin withdrawal from Lebanon after mandate ends&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Six civilians killed in Ukraine truce</title>
     <id>urn:newsdigest:406cf190ffc5b80823ebbb704ca247badc5c961a</id>
@@ -1598,13 +1606,5 @@
     <published>2026-12-21T14:59:18Z</published>
     <updated>2026-12-21T14:59:18Z</updated>
     <content type="html">&lt;p&gt;Ukraine reportedly struck the Kerch Bridge connecting Crimea to mainland Russia. In response, Russia suspended rail traffic across the bridge. The bridge, which spans the Kerch Strait between the Sea of Azov and the Black Sea, remains closed.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/ukraine-strikes-crimea-bridge-again"&gt;Ukraine strikes Crimea bridge again&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss"&gt;Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike"&gt;Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>Lebanon judge issues arrest warrant for ex-army chief over Beirut blast</title>
-    <id>urn:newsdigest:ebe4f41a5e9e9d6c7bf673b0b54a5a8a767f8286</id>
-    <link href="https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss" rel="alternate" />
-    <published>2026-12-21T14:13:28Z</published>
-    <updated>2026-12-21T14:13:28Z</updated>
-    <content type="html">&lt;p&gt;Senior officials in Lebanon, including former army chief General Jean Kahwaji, are facing enforcement actions related to the 2020 Beirut port explosion. Reports disagree on the exact status of the actions, stating either that a judge has issued arrest warrants for former military officials or that Kahwaji and three other senior officials have already been arrested.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss"&gt;Lebanon judge issues arrest warrant for ex-army chief over Beirut blast&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/middle-east/20261221-lebanon-arrests-ex-army-chief-three-senior-officials-over-2020-beirut-port-blast"&gt;Lebanon arrests ex-army chief, three senior officials over 2020 Beirut port blast&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
