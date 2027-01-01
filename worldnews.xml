@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2027-01-01T20:33:08Z</updated>
+  <updated>2027-01-01T21:34:45Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>California Supreme Court blocks Newsom’s bid to commute all death sentences</title>
+    <id>urn:newsdigest:85cdeb6648012e86b6496c17f42cd9c13931ff94</id>
+    <link href="https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences?traffic_source=rss" rel="alternate" />
+    <published>2027-01-01T21:34:45Z</published>
+    <updated>2027-01-01T21:34:45Z</updated>
+    <content type="html">&lt;p&gt;The California Supreme Court has blocked outgoing Governor Gavin Newsom from commuting the death sentences of all 548 inmates on the state’s death row.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2027/1/1/california-supreme-court-blocks-newsoms-bid-to-commute-all-death-sentences?traffic_source=rss"&gt;California Supreme Court blocks Newsom’s bid to commute all death sentences&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/us-news/2027/jan/01/california-supreme-court-gavin-newsom-mass-commutations-death-row"&gt;California supreme court blocks Newsom’s mass commutations for death row inmates&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Unifil begins final year in Lebanon</title>
     <id>urn:newsdigest:bf974095ed614e87cb61604e5cbd343fc1d3587e</id>
@@ -1598,13 +1606,5 @@
     <published>2026-12-21T15:29:28Z</published>
     <updated>2026-12-21T21:18:44Z</updated>
     <content type="html">&lt;p&gt;Egyptian singer Mohamed Mounir has died at the age of 72. The reports differ on the exact date of his death, with Al Jazeera reporting it as a breaking news story and The Guardian stating he died on Monday.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/21/egypts-iconic-singer-mohamed-mounir-dies-aged-72?traffic_source=rss"&gt;Egypt’s iconic singer Mohamed Mounir dies aged 72&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/21/mohamed-mounir-singer-king-of-egyptian-pop-dies"&gt;King of Egyptian pop Mohamed Mounir dies aged 72&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/video/newsfeed/2026/12/21/egyptian-music-legend-mohamed-mounir-dies-at-72?traffic_source=rss"&gt;Egyptian music legend Mohamed Mounir dies at 72&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>Ukraine strikes Crimea bridge again</title>
-    <id>urn:newsdigest:f398fc731ee685f5d4274897291a593a18818a5d</id>
-    <link href="https://www.france24.com/en/ukraine-strikes-crimea-bridge-again" rel="alternate" />
-    <published>2026-12-21T14:59:18Z</published>
-    <updated>2026-12-21T14:59:18Z</updated>
-    <content type="html">&lt;p&gt;Ukraine reportedly struck the Kerch Bridge connecting Crimea to mainland Russia. In response, Russia suspended rail traffic across the bridge. The bridge, which spans the Kerch Strait between the Sea of Azov and the Black Sea, remains closed.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/ukraine-strikes-crimea-bridge-again"&gt;Ukraine strikes Crimea bridge again&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/21/how-and-why-is-ukraine-striking-the-kerch-bridge-again?traffic_source=rss"&gt;Russia’s Crimea crisis: How is Ukraine striking the Kerch Bridge again?&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/21/russia-suspends-rail-traffic-kerch-bridge-ukraine-strike"&gt;Russia suspends rail traffic on Kerch bridge after Ukraine’s latest strike&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
