@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2027-01-01T14:42:24Z</updated>
+  <updated>2027-01-01T14:57:37Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>Floods, mudslides and a tornado: New Year's storms cause chaos across California</title>
+    <id>urn:newsdigest:4ee0f64bc14cdaec22de4a5baf890f5a8676cf84</id>
+    <link href="https://www.france24.com/en/americas/20261231-floods-mudslides-and-a-tornado-new-year-s-storms-cause-chaos-across-california" rel="alternate" />
+    <published>2027-01-01T14:57:37Z</published>
+    <updated>2027-01-01T14:57:37Z</updated>
+    <content type="html">&lt;p&gt;A powerful winter storm struck California on New Year’s Day, causing heavy rain, flooding, and mudslides in the southern regions while bringing blizzard conditions to the mountains. The severe weather, which included a tornado in southern California, was expected to continue through Friday.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/americas/20261231-floods-mudslides-and-a-tornado-new-year-s-storms-cause-chaos-across-california"&gt;Floods, mudslides and a tornado: New Year&amp;#x27;s storms cause chaos across California&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/powerful-storm-batters-california"&gt;Powerful storm batters California&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/us-news/2027/jan/01/california-storm-rain"&gt;California starts new year drenched by powerful winter storm&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Crans Montana: Swiss bar fire remembered one year on</title>
     <id>urn:newsdigest:daa9564e41ba3ec4492a753bc9326cae3aac6f88</id>
@@ -92,8 +100,8 @@
     <id>urn:newsdigest:c7af3ed0467848c07128e94e0f04d69734b0cd3a</id>
     <link href="https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts" rel="alternate" />
     <published>2027-01-01T07:03:49Z</published>
-    <updated>2027-01-01T07:03:49Z</updated>
-    <content type="html">&lt;p&gt;The White House announced on Thursday that the United States has increased tariffs on Canadian passenger vehicles and automotive parts from 25% to 35%. The move marks an escalation in trade tensions between the two countries.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"&gt;Trump raises tariffs on Canadian cars and auto parts to 35%&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss"&gt;US raises tariffs on Canadian autos from 25 to 35 percent&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+    <updated>2027-01-01T14:57:37Z</updated>
+    <content type="html">&lt;p&gt;The White House announced on Thursday that the United States has increased tariffs on Canadian passenger vehicles and automotive parts from 25% to 35%. The move marks an escalation in trade tensions between the two countries.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/31/trump-raises-tariffs-canadian-cars-auto-parts"&gt;Trump raises tariffs on Canadian cars and auto parts to 35%&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2027/1/1/us-raises-tariffs-on-canadian-autos-from-25-to-35-percent?traffic_source=rss"&gt;US raises tariffs on Canadian autos from 25 to 35 percent&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2027/1/1/trump-raises-canada-car-tariffs-why-its-a-major-escalation-of-trade-war?traffic_source=rss"&gt;Trump raises Canada car tariffs: Why it’s a major escalation of trade war&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
   <entry>
     <title>Trump seeks use of 1950s anti-communist law to target supporters of Cuban government</title>
@@ -1598,13 +1606,5 @@
     <published>2026-12-21T11:57:45Z</published>
     <updated>2026-12-21T11:57:45Z</updated>
     <content type="html">&lt;p&gt;Thousands of protesters gathered outside Victoria’s parliament in Melbourne’s CBD on the first day of the new parliament to oppose the Coalition government&amp;#x27;s plan to repeal the First Nations treaty. The protest was organized in response to Premier Jess Wilson’s pledge to scrap the treaty. The demonstration took place in front of the Victorian Parliament House.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb"&gt;Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/21/australians-rally-against-state-govt-plan-to-scrap-first-nations-treaty?traffic_source=rss"&gt;Australians rally against state gov’t plan to scrap First Nations treaty&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>China confirms first Mers virus cases since 2015, including one death</title>
-    <id>urn:newsdigest:11a216ae8453a516a9738c5456589180147d84f8</id>
-    <link href="https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death" rel="alternate" />
-    <published>2026-12-21T11:27:37Z</published>
-    <updated>2026-12-21T11:27:37Z</updated>
-    <content type="html">&lt;p&gt;China has confirmed three cases of Middle East respiratory syndrome coronavirus (MERS‑CoV), including one death, in Urumqi. The National Disease Control and Prevention Administration notified the World Health Organization. The cases involve patients over 50 with underlying medical conditions.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2026/dec/21/china-confirms-mers-virus-cases-one-death"&gt;China confirms first Mers virus cases since 2015, including one death&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/21/china-confirms-three-mers-cases-to-who?traffic_source=rss"&gt;China confirms three MERS cases to WHO&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
