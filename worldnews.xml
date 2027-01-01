@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2027-01-01T17:45:31Z</updated>
+  <updated>2027-01-01T18:00:42Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>Six civilians killed in Ukraine truce</title>
+    <id>urn:newsdigest:406cf190ffc5b80823ebbb704ca247badc5c961a</id>
+    <link href="https://www.france24.com/en/six-civilians-killed-in-ukraine-truce" rel="alternate" />
+    <published>2027-01-01T18:00:42Z</published>
+    <updated>2027-01-01T18:00:42Z</updated>
+    <content type="html">&lt;p&gt;Six civilians were killed in Ukraine during a US-mediated New Year ceasefire, with Ukrainian authorities stating that Russia violated the truce through attacks across the frontline. Both Russia and Ukraine accused each other of violating the temporary holiday pause.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/six-civilians-killed-in-ukraine-truce"&gt;Six civilians killed in Ukraine truce&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2027/1/1/russia-bookends-ceasefires-with-attacks-so-ukraine-gets-no-respite?traffic_source=rss"&gt;Russia bookends ceasefires with attacks so Ukraine gets no respite&lt;/a&gt;&lt;/li&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/world/2027/jan/01/russia-violated-new-year-ceasefire-killing-six-people-says-ukraine"&gt;Russia violated New Year ceasefire killing six people, says Ukraine&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/russia-ukraine-accuse-each-other-of-ceasefire-violations"&gt;Russia, Ukraine accuse each other of ceasefire violations&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>Floods, mudslides and a tornado: New Year's storms cause chaos across California</title>
     <id>urn:newsdigest:4ee0f64bc14cdaec22de4a5baf890f5a8676cf84</id>
@@ -1598,13 +1606,5 @@
     <published>2026-12-21T14:13:28Z</published>
     <updated>2026-12-21T14:13:28Z</updated>
     <content type="html">&lt;p&gt;Senior officials in Lebanon, including former army chief General Jean Kahwaji, are facing enforcement actions related to the 2020 Beirut port explosion. Reports disagree on the exact status of the actions, stating either that a judge has issued arrest warrants for former military officials or that Kahwaji and three other senior officials have already been arrested.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/21/lebanon-judge-issues-arrest-warrant-for-ex-army-chief-over-beirut-blast?traffic_source=rss"&gt;Lebanon judge issues arrest warrant for ex-army chief over Beirut blast&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/middle-east/20261221-lebanon-arrests-ex-army-chief-three-senior-officials-over-2020-beirut-port-blast"&gt;Lebanon arrests ex-army chief, three senior officials over 2020 Beirut port blast&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people</title>
-    <id>urn:newsdigest:df87418d8c47fef7a81af759e4908b863d90bd3a</id>
-    <link href="https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb" rel="alternate" />
-    <published>2026-12-21T11:57:45Z</published>
-    <updated>2026-12-21T11:57:45Z</updated>
-    <content type="html">&lt;p&gt;Thousands of protesters gathered outside Victoria’s parliament in Melbourne’s CBD on the first day of the new parliament to oppose the Coalition government&amp;#x27;s plan to repeal the First Nations treaty. The protest was organized in response to Premier Jess Wilson’s pledge to scrap the treaty. The demonstration took place in front of the Victorian Parliament House.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/australia-news/2026/dec/21/treaty-rally-protest-melbourne-victoria-ntwnfb"&gt;Thousands protest against Victorian Coalition’s plan to tear up Australia’s first treaty with Indigenous people&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/21/australians-rally-against-state-govt-plan-to-scrap-first-nations-treaty?traffic_source=rss"&gt;Australians rally against state gov’t plan to scrap First Nations treaty&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
