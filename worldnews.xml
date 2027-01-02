@@ -3,10 +3,18 @@
   <title>World News Digest</title>
   <id>https://ssw112.github.io/feeds/worldnews.xml</id>
   <link href="https://ssw112.github.io/feeds/worldnews.xml" rel="self" />
-  <updated>2027-01-02T07:45:14Z</updated>
+  <updated>2027-01-02T08:46:04Z</updated>
   <author>
     <name>World News Digest</name>
   </author>
+  <entry>
+    <title>France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power</title>
+    <id>urn:newsdigest:ef6dfc5d0467ccb237e072cd5817c3937af54e3f</id>
+    <link href="https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss" rel="alternate" />
+    <published>2027-01-02T08:46:04Z</published>
+    <updated>2027-01-02T08:46:04Z</updated>
+    <content type="html">&lt;p&gt;Storm Eric brought strong winds, heavy rain, and snow to France, leaving 550,000 people without power and injuring three people, two of them seriously. The country lifted its highest-level weather alerts in two southwestern departments on Saturday after the storm triggered flooding and evacuations.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2027/1/2/france-reels-as-unprecedented-storm-eric-leaves-550000-without-power?traffic_source=rss"&gt;France reels as ‘unprecedented’ Storm Eric leaves 550,000 without power&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/france/20270102-storm-eric-france-lifts-red-flood-alerts-as-heavy-rain-and-snow-persist"&gt;Storm Eric: France lifts red flood alerts as heavy rain and snow persist&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
+  </entry>
   <entry>
     <title>From Havana: Cuba on edge amid fears of another US attack</title>
     <id>urn:newsdigest:d521c3fb3246ef630b9f2462715fd23dcf0d3673</id>
@@ -1598,13 +1606,5 @@
     <published>2026-12-22T07:14:11Z</published>
     <updated>2026-12-22T07:14:11Z</updated>
     <content type="html">&lt;p&gt;Payton Gendron, 23, was convicted of racial hate crimes for the 2022 killing of 10 people at a grocery store in Buffalo, New York. The conviction exposes him to the death penalty, although he is already serving a life sentence for the murders.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;The Guardian: &lt;a href="https://www.theguardian.com/us-news/2026/dec/21/payton-gendron-hate-crime-buffalo-shooting"&gt;Man who killed 10 people at Buffalo grocery store convicted of racial hate crimes&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/22/new-york-mass-shooter-convicted-of-hate-crimes-may-face-death-penalty?traffic_source=rss"&gt;New York mass shooter convicted of hate crimes, may face death penalty&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
-  </entry>
-  <entry>
-    <title>🔴 Security Council picks Guyana's Catherine Pollard as interim UN secretary-general</title>
-    <id>urn:newsdigest:748f09ce8f91f45a5e8b1ab62e1adc4cf7eb7647</id>
-    <link href="https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief" rel="alternate" />
-    <published>2026-12-22T07:14:11Z</published>
-    <updated>2026-12-22T10:01:36Z</updated>
-    <content type="html">&lt;p&gt;The United Nations Security Council voted on Monday to appoint Catherine Pollard as interim secretary‑general of the UN, to serve as caretaker chief beginning Jan. 1, after the council failed to select a permanent successor to Antonio Guterres. The decision was made at the UN headquarters in New York.&lt;/p&gt;&lt;p&gt;Sources:&lt;/p&gt;&lt;ul&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/americas/20261221-security-council-picks-top-official-catherine-pollard-as-interim-un-chief"&gt;🔴 Security Council picks Guyana&amp;#x27;s Catherine Pollard as interim UN secretary-general&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/video/20261221-security-council-picks-top-official-pollard-as-interim-un-chief"&gt;Security Council picks top official Pollard as interim UN chief&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/22/un-security-council-recommends-catherine-pollard-as-interim-chief?traffic_source=rss"&gt;UN Security Council recommends Catherine Pollard as interim chief&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/video/newsfeed/2026/12/22/un-appoints-caretaker-chief-as-search-for-guterres-successor-stalls?traffic_source=rss"&gt;UN appoints caretaker chief as search for Guterres successor stalls&lt;/a&gt;&lt;/li&gt;&lt;li&gt;Al Jazeera: &lt;a href="https://www.aljazeera.com/news/2026/12/22/who-is-catherine-pollard-the-interim-un-chief-and-what-happens-next?traffic_source=rss"&gt;Who is Catherine Pollard, the interim UN chief, and what happens next?&lt;/a&gt;&lt;/li&gt;&lt;li&gt;France 24: &lt;a href="https://www.france24.com/en/un-security-council-picks-interim-chief"&gt;UN Security Council picks interim chief&lt;/a&gt;&lt;/li&gt;&lt;/ul&gt;</content>
   </entry>
 </feed>
